@@ -3,6 +3,7 @@ import { versionAt, type generateBook } from "./book.js"
 
 type Fact = {
   origin: string, record?: string, writes?: string[], order?: string[], result?: string, trigger?: string,
+  owner?: string, revision?: number, offsetMicrons?: number, first?: string, last?: string,
   installation?: string, risk?: string, edition?: string, designer?: string, wording?: string,
   reportedAt?: string, occurredAt?: string, effectiveFrom?: string, effectiveUntil?: string
 }
@@ -24,6 +25,10 @@ export function makeCases(rows: Omit<Case, "evidence">[], facts: Record<string, 
   const late = book.claims.find(c => c.id === "b.claim.late")!
   records["b.obs.lateloss"] = { origin: "notice", occurredAt: late.occurredAt, reportedAt: late.reportedAt }
   records["b.obs.boundary"] = { origin: "incident log", occurredAt: book.transfer.cutoffAt }
+  return snapshots(rows, records)
+}
+
+export function snapshots(rows: Omit<Case,"evidence">[], records: Record<string,Fact>):Case[] {
   return rows.map(row => {
     const evidence = Object.fromEntries([row.observation, ...row.options].map(id => {
       assert(records[id], "missing evidence " + id)
@@ -54,7 +59,9 @@ export function replay({ id, options, evidence, observation, task }: Case): Answ
     }
     if (source.record && source.record === other.record && source.order && other.order)
       return { id, decision: source.order.join() === other.order.join() ? "same" : "variant", selected: [key] }
-    if ((source.installation && source.installation === other.installation) ||
+    if (source.revision && source.revision === other.revision && source.offsetMicrons === other.offsetMicrons &&
+      source.first === other.first && source.last === other.last) return { id, decision:"same", selected:[key] }
+    if ((source.installation && source.installation === other.installation && source.owner === other.owner) ||
       (source.result && source.result === other.result && source.trigger === other.trigger && source.record === other.record))
       return { id, decision: "same", selected: [key] }
   }
@@ -68,9 +75,12 @@ export function evaluate(gold: Answer[], predictions: Answer[], cases: Case[]) {
   const links: { source: string, relation: "uses", target: string }[] = []
   const discovery = { found: 0, total: 0 }
   const byTask = { identity: 0, attachment: 0, selection: 0 }
+  const byArchitecture: Record<string,number> = {}
   let correct = 0, falseMerges = 0, missedAttachments = 0, extraAttachments = 0, unsafeGuesses = 0
   for (const expected of gold) {
     const { id, decision, selected } = expected
+    const name = id.startsWith("A") ? "airframe" : "insurer"
+    byArchitecture[name] ??= 0
     const actual = lookup.get(id)
     const row = cases.find(c => c.id === id)
     const chosen = new Set(actual?.selected)
@@ -78,6 +88,7 @@ export function evaluate(gold: Answer[], predictions: Answer[], cases: Case[]) {
     const exact = chosen.size === selected.length && selected.every(k => chosen.has(k))
     if (offered && exact && decision === actual?.decision) {
       correct++
+      byArchitecture[name]++
       byTask[row.task]++
       if (decision === "attach") for (const source of selected)
         links.push({ source, relation: "uses", target: row.observation })
@@ -89,6 +100,6 @@ export function evaluate(gold: Answer[], predictions: Answer[], cases: Case[]) {
     if (decision === "attach") missedAttachments += selected.filter(k => !attached.includes(k)).length
     extraAttachments += attached.filter(k => decision !== "attach" || !selected.includes(k)).length
   }
-  return { correct, links, byArchitecture: { insurer: correct }, byTask, discovery,
+  return { correct, links, byArchitecture, byTask, discovery,
     falseMerges, missedAttachments, extraAttachments, unsafeGuesses }
 }

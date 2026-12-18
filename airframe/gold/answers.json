@@ -1,0 +1,10 @@
+[
+  {"id":"A01","decision":"same","selected":["a.proc.approvefit"],"explanation":"The same trial packet and methods signature release the route."},
+  {"id":"A02","decision":"same","selected":["a.app.velltine"],"explanation":"The vault shares both the installation mark and its owner with Velltine."},
+  {"id":"A03","decision":"distinct","selected":[],"explanation":"The hole offsets and initial serial ranges changed despite the identical stop label."},
+  {"id":"A04","decision":"distinct","selected":[],"explanation":"Dispatching a sealed crate grants no authority to release the aircraft build."},
+  {"id":"A05","decision":"variant","selected":["a.proc.reworkplant"],"explanation":"Both repairs close a discrepancy. The island requires an operator witness and the cell requires an inspector."},
+  {"id":"A06","decision":"attach","selected":["a.proc.inspect"],"explanation":"Sealquay records the disposition and sends a cost event. It cannot release payment."},
+  {"id":"A07","decision":"attach","selected":["a.proc.buy","a.proc.pay"],"explanation":"The finance audit records both order creation and matched payment release. Installation belongs to the shop floor."},
+  {"id":"A08","decision":"defer","selected":[],"explanation":"A shared scanner name cannot establish its station or packet. Request a write trace."}
+]

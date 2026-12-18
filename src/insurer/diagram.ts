@@ -4,6 +4,8 @@ import type { Edge, RecordNode } from "./graph.js"
 // The public examples have no runtime dependency on the DS. These are the
 // wire types and presentation pin verified with diagram-core 0.8.0.
 const types: Record<string, [string, string, number]> = {
+  GatewayQueue: ["node","technology",3], ServiceCase: ["data-object","application",2],
+  Change: ["data-object","application",2], Task: ["data-object","application",2],
   Driver: ["driver","motivation",0], Goal: ["goal","motivation",0], Constraint: ["constraint","motivation",0],
   Capability: ["capability","strategy",0], Actor: ["business-role","business",1],
   Process: ["business-process","business",1], Component: ["application-component","application",2],

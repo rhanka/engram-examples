@@ -1,0 +1,487 @@
+{
+  "format": "loomyard-pair/1",
+  "release": "1.0.0",
+  "digestEncoding": "sha256-hex",
+  "manifests": {
+    "airframe": "airframe/release/manifest.json",
+    "insurer": "insurer/release/manifest.json"
+  },
+  "files": {
+    "NOTICES.md": {
+      "bytes": 509,
+      "digest": "38a1e340615fc8229095ddeb940ae3b0948606237e895d15608e58fe6ac00588"
+    },
+    "RELEASE.md": {
+      "bytes": 1098,
+      "digest": "a9de3b775f23331ecd2480f97c8386e01319904bc622f0903032009eaecdb792"
+    },
+    "airframe/release/.engram/architecture/architecture.mmd": {
+      "bytes": 48365,
+      "digest": "b1516bc7261b3d47b6dc0114d35b962181902fa7821151606bb702c090c16c61"
+    },
+    "airframe/release/airframe-logical-model.erd.json": {
+      "bytes": 74834,
+      "digest": "aee89b89aad7a4e19e076e736de6617d9dfddaed614fc7a57efaeeda894103e5"
+    },
+    "airframe/release/cases.json": {
+      "bytes": 3956,
+      "digest": "4d066cd89081c2fe6311eb7a6a2e4f687776a947aac7d8be7a8cdaaeaa6c49ab"
+    },
+    "airframe/release/engram.yaml": {
+      "bytes": 1052,
+      "digest": "2bc0e860b46f4663b91206ba5b7fdd54fb8bddab7949044b318c7204b47894bf"
+    },
+    "airframe/release/erd-profile.json": {
+      "bytes": 46819,
+      "digest": "8714771c5dd04c94af43fba3013982fa5f2aa8b3d126de6259773b27c2bc0d29"
+    },
+    "airframe/release/extraction.json": {
+      "bytes": 918244,
+      "digest": "7304eafb20a00e25bac0c2d35a10bf19952f2146dda80585ea90887774b64a86"
+    },
+    "airframe/release/index.json": {
+      "bytes": 269150,
+      "digest": "d5641722713b3061e8b1061e0050ae86706d85ba72098f5dea35bf434b585016"
+    },
+    "airframe/release/lineage.json": {
+      "bytes": 65777,
+      "digest": "8f35a4e956c076b40c517b3aa790a27506bd1e756fa4751e6151a0c994092407"
+    },
+    "airframe/release/manifest.json": {
+      "bytes": 13274,
+      "digest": "07f0b9f789632180caeaa5d18dcf247c8140a5dbe22a18b65241bc1aa56f7e3a"
+    },
+    "airframe/release/production.json": {
+      "bytes": 12481,
+      "digest": "d10fe3db65b396d683ed1995dd3eff9587eb7489dc334fdb520757f654a57610"
+    },
+    "airframe/release/profile.yaml": {
+      "bytes": 13651,
+      "digest": "5564c81bc457bd144e6b1f370cd9f01bf18fcd64238b3551f075377bcc38e44b"
+    },
+    "airframe/release/promises.json": {
+      "bytes": 8439,
+      "digest": "e165fbf6a9b9578bb3ce6b70a8dd5281aab362a3973145a6a3395f9fa4e7f24b"
+    },
+    "airframe/release/purchasing.json": {
+      "bytes": 3577,
+      "digest": "3a4bba4a1fc9fd2bac87a8154f8ab123478427ecb6e599379ceffb1b82dc4530"
+    },
+    "airframe/release/registry/acknowledgement.json": {
+      "bytes": 226,
+      "digest": "541216d3bdf3fa8843dc2f4a5edf76d97364e5f31a3afc461e3aee9520320b2b"
+    },
+    "airframe/release/registry/actor.json": {
+      "bytes": 1792,
+      "digest": "54b6f8fc477da3fa3279fa4369d59e292648c92aac1425cd07286a693bdffcd0"
+    },
+    "airframe/release/registry/capabilities.json": {
+      "bytes": 3222,
+      "digest": "e31725c1b6b07ffd2e708b3fcdc08615946210e6ab8ccf9141a1a31f470b35fa"
+    },
+    "airframe/release/registry/change.json": {
+      "bytes": 131,
+      "digest": "7d244afc9cc24ec8b198e398cb2997e5e71a5c44b68d12f85dc2184dd595abf8"
+    },
+    "airframe/release/registry/components.json": {
+      "bytes": 2318,
+      "digest": "60afc8382abe6cc8a205dc516ea6f996444d1c0dcd2a01e1b66ae6238a1b449e"
+    },
+    "airframe/release/registry/constraint.json": {
+      "bytes": 900,
+      "digest": "b5d73afaa22589b7c186e8bb25379126c1ad505103ba834b64259ee78ce07503"
+    },
+    "airframe/release/registry/data_attributes.json": {
+      "bytes": 75620,
+      "digest": "855492fbcfd1e840c87a8d3ce8ed80c7d61cc820a15a579ed0bf6076f86f430a"
+    },
+    "airframe/release/registry/data_entities.json": {
+      "bytes": 4253,
+      "digest": "ea56581a876af9c5322e9580c4942a41119f31f12f8fadb17f2f5da5ab559fef"
+    },
+    "airframe/release/registry/delivery.json": {
+      "bytes": 238,
+      "digest": "eea760902ad25c1b8b36b59529c6220331f1223eb7976515d7090d37d37c0d54"
+    },
+    "airframe/release/registry/drawing.json": {
+      "bytes": 240,
+      "digest": "fad57bcc501eb471e4a7e969629a39f14b52190b044bb38301f4f3ebc212ea7f"
+    },
+    "airframe/release/registry/driver.json": {
+      "bytes": 378,
+      "digest": "376803f3b0ace2c831df0ac489ebefe8bfabf409d061b3e8b95f6e633bb0b196"
+    },
+    "airframe/release/registry/fit.json": {
+      "bytes": 3626,
+      "digest": "6884df82bcba5b62714d3f05fb8becdc3667a6cd647d7a473acfcd841bbfd16a"
+    },
+    "airframe/release/registry/gatewayqueue.json": {
+      "bytes": 666,
+      "digest": "f2bb6f80e36785b6b5ca120e12f335343c4b8551664c1c297c0d4f9c2db0806b"
+    },
+    "airframe/release/registry/goal.json": {
+      "bytes": 577,
+      "digest": "b4401acc0d3fdbad051e5713c1023c3cf93f70449c0ce4eae096e425fe76fdbe"
+    },
+    "airframe/release/registry/host.json": {
+      "bytes": 1012,
+      "digest": "f021aefba25916230f230cfe00519b82fcdd8a636bfd67cbb392be9c42cd0b37"
+    },
+    "airframe/release/registry/inspection.json": {
+      "bytes": 4714,
+      "digest": "1922d67de6f085fdd96bc3871059deda876f5531ff77e710e2053c3cfdf86069"
+    },
+    "airframe/release/registry/interface.json": {
+      "bytes": 21166,
+      "digest": "71f173a6afa9097f7a6c1442f5501e04d2d06b60829cc77d4ad351c9ea0351e6"
+    },
+    "airframe/release/registry/invoiceline.json": {
+      "bytes": 356,
+      "digest": "b9d4e0352ad3f7c618922a7ba830f70160d4c8e2925addcc177cb9533d26d299"
+    },
+    "airframe/release/registry/message_objects.json": {
+      "bytes": 2510,
+      "digest": "f4b8f5e7327e77bc625de3fc4f598628d98e5675f67e4111cc9f2d84ab38c154"
+    },
+    "airframe/release/registry/part.json": {
+      "bytes": 220,
+      "digest": "741f3f26c529816195220d572df0d841db14b3b8ac6d029d1fc7e106e1e8d128"
+    },
+    "airframe/release/registry/posting.json": {
+      "bytes": 4394,
+      "digest": "b16342f9719c99aed337373cb21f00b35fd6d47d542585c8d3ddbb8e4e87f6ec"
+    },
+    "airframe/release/registry/processes.json": {
+      "bytes": 27113,
+      "digest": "2b37cfdd4fe8b6ac518d97c3030fdc1a2c366fbd25b52c955c08c3f35d047772"
+    },
+    "airframe/release/registry/promise.json": {
+      "bytes": 644,
+      "digest": "3046529d203621632daa8e7625c71b5e48b6bed30932343b0b504b7aceffa602"
+    },
+    "airframe/release/registry/purchaseline.json": {
+      "bytes": 325,
+      "digest": "923f0e246859462d5054892a75a8152e0ddd077351dd9fe0d45b69896522fbc5"
+    },
+    "airframe/release/registry/receipt.json": {
+      "bytes": 334,
+      "digest": "5837553339e8bd1692397530b14ff7ef675b2405a07340cb6cd42fa5b67dff51"
+    },
+    "airframe/release/registry/requirement.json": {
+      "bytes": 151,
+      "digest": "32594aa9e5d8ff6e9f8cbbc7e888726dfc3732ec00e39d6fe1f7faff1f3b02af"
+    },
+    "airframe/release/registry/route.json": {
+      "bytes": 216,
+      "digest": "bb49d3c6e892e259e41b77b7907de4414208537a6cdb3e10481d02e517651e22"
+    },
+    "airframe/release/registry/service.json": {
+      "bytes": 4008,
+      "digest": "c7f03647c8af8921b03b3f9eb1f51891b86e15e6e7c3693400c2b59dd3ac8a75"
+    },
+    "airframe/release/registry/servicecase.json": {
+      "bytes": 137,
+      "digest": "81ede5a2d05b0215165c8a85e31eb1d276f7fb519fce3b47cd91bbed1be3ddb0"
+    },
+    "airframe/release/registry/shipset.json": {
+      "bytes": 2570,
+      "digest": "a8406481a8681ed196a4f54a0c84b278ce69f38e31ce4afe3b86a895ea40cba6"
+    },
+    "airframe/release/registry/source_components.json": {
+      "bytes": 258,
+      "digest": "51d839d24ea4eab1b370ec626cf4cc905ca5f94005f7a10d86e2d8e040ad9c4b"
+    },
+    "airframe/release/registry/source_part.json": {
+      "bytes": 110,
+      "digest": "56e043ab386bc13c71aededc79dc5b6eef7f63139e374ec8da09d3e9cb8aa49c"
+    },
+    "airframe/release/registry/source_processes.json": {
+      "bytes": 443,
+      "digest": "0a1d9eaca05b2fe0db29935f57a7518244d121d4e2183d76e448603f9addbd34"
+    },
+    "airframe/release/registry/store.json": {
+      "bytes": 998,
+      "digest": "49e9172c9cd6b2dd86d7f9c4696cee8304caf369087b5476382a7d786c93dfe6"
+    },
+    "airframe/release/registry/task.json": {
+      "bytes": 712,
+      "digest": "1f341c8ec869705952429a64aa25d8f8ab6c739ae37963cc956e25558b9ca99d"
+    },
+    "airframe/release/registry/workorder.json": {
+      "bytes": 3882,
+      "digest": "784ea9087051725c2224e41f7c0bd0a725bb5bd63c3f34de7cf101cc0da9c225"
+    },
+    "airframe/release/support.json": {
+      "bytes": 2109,
+      "digest": "2fba79d507499093ea849b2503f0c7fe6a393221fb16baab1fe9d342ad0053eb"
+    },
+    "airframe/release/systems.json": {
+      "bytes": 5320,
+      "digest": "a496264de383ad2af7710b28c5e7141ea63e656aa81de7aca5caf2bca95c481f"
+    },
+    "airframe/release/views/build-data.json": {
+      "bytes": 14343,
+      "digest": "39427ba0344830fe680fb474e7725be6d8c57f96feaf690485620e368849369a"
+    },
+    "airframe/release/views/cost-posting.json": {
+      "bytes": 18343,
+      "digest": "9bc19507d7911a7317c2666ba3aa8cb3a1f90a2a33c95b51aaef625fe64312a1"
+    },
+    "airframe/release/views/design-handoff.json": {
+      "bytes": 18643,
+      "digest": "641912ecc00b23d90af13dbb09b364311856182c9c8d29ca3c7930645bd735c8"
+    },
+    "airframe/release/views/dispatch.json": {
+      "bytes": 17869,
+      "digest": "e1b2493ad19187cf91037bb05edce01eb4d020b20cb6eeaa2e4a0315c525e8aa"
+    },
+    "airframe/release/views/handover.json": {
+      "bytes": 27093,
+      "digest": "cb038faa613d96c77bfc0e5f46cb2eb6b08420b7d1b1e9c54ee62f4e50c4180b"
+    },
+    "airframe/release/views/measurement.json": {
+      "bytes": 18505,
+      "digest": "e575b3b496ce2ef58efcae72cb983be6dc210b4762ba5f52d9a182087b3d8dbb"
+    },
+    "airframe/release/views/payment.json": {
+      "bytes": 23292,
+      "digest": "e377abd19dcf7143ca34d252745f2a86ab8770189c035963d101700d2ee2937d"
+    },
+    "airframe/release/views/proof.json": {
+      "bytes": 25873,
+      "digest": "5b4a6eb43a6e64cfa8ce0268fc7778c769b48ca727f44d2c5f83935be219f6d3"
+    },
+    "airframe/release/views/retrofit-review.json": {
+      "bytes": 23859,
+      "digest": "34e5bbab90d82cc49e8fb9f8d221568332fd334c8dbd7b1d02ebed398ad18243"
+    },
+    "airframe/release/views/route-control.json": {
+      "bytes": 22385,
+      "digest": "bd8bebf66fb0b6cb3622292033d985c4294d2e73304ee679886b123b109692d0"
+    },
+    "airframe/release/views/service-data.json": {
+      "bytes": 10785,
+      "digest": "cf38c37f0d62f52b45a0a8f79708ff6d4e7ccef87c47c9fbdf9ceaac57abc83e"
+    },
+    "airframe/release/views/stock-data.json": {
+      "bytes": 10750,
+      "digest": "37d1bfae640eefafc529f9916aa1c2b002bdc37f782957a8249bd8bc24a3db43"
+    },
+    "insurer/CC0-1.0.txt": {
+      "bytes": 7048,
+      "digest": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "insurer/release/.engram/architecture/architecture.mmd": {
+      "bytes": 53706,
+      "digest": "c0ba5ac2e1c87e4da14f7b4c94c334bf468d7a3b9af0eca0de7534557275d7f7"
+    },
+    "insurer/release/billing.json": {
+      "bytes": 1666,
+      "digest": "33daab4fb9829582322f917431de79504ea68923e753c2f14cf9e1fa404b9bb3"
+    },
+    "insurer/release/cases.json": {
+      "bytes": 8160,
+      "digest": "3e52049a0d6f655b09ae710410d8f3171ac41055a2d0544223fbf9f68d9c7b07"
+    },
+    "insurer/release/claims.json": {
+      "bytes": 905,
+      "digest": "0095546c84b28f588ca444b2f046201f1c6a982c5a7b0b8efc3258f0c12018c0"
+    },
+    "insurer/release/core-policy.erd.json": {
+      "bytes": 19592,
+      "digest": "db145e1cc0b8b9b5f0a1aee5368cc9ad789f2cd3c83910f89e9a69ccf8ed5a4b"
+    },
+    "insurer/release/engram.yaml": {
+      "bytes": 730,
+      "digest": "f3620eee9abd0b7eac641e87d06cb828a20c8b56b0f8ed6de45714bd5bb21c39"
+    },
+    "insurer/release/erd-profile.json": {
+      "bytes": 64961,
+      "digest": "62ee26bd7ce6edf432aaf5a85c0eaf7467fec3726b865493d5337673e0c52c8f"
+    },
+    "insurer/release/extraction.json": {
+      "bytes": 856150,
+      "digest": "b98eac9f452502e2bcc64a5b9dd360ae44a66c9c6e27fd7c224297a00eb398db"
+    },
+    "insurer/release/index.json": {
+      "bytes": 295877,
+      "digest": "f196f0324c4b83b612e1ffc9f24638a2b673ed8f82eab7f4e293671b0ab1bc97"
+    },
+    "insurer/release/insurer-logical-model.erd.json": {
+      "bytes": 100500,
+      "digest": "eacf08ebc9a091f7517e70ab401eaa8e0d8c2fa645d2de87cc456620ba99a12e"
+    },
+    "insurer/release/lineage.json": {
+      "bytes": 1951,
+      "digest": "2cd13e5cee5daedc86e945a29a3f39f536a0e40c53b9169e73254a09c1db7483"
+    },
+    "insurer/release/manifest.json": {
+      "bytes": 11648,
+      "digest": "0ee27ddf424afe03c966eed120afb00760f7432e28c1bafc35c668ef1583645a"
+    },
+    "insurer/release/profile.yaml": {
+      "bytes": 7670,
+      "digest": "fdafd23524129d2ce51c71cad7b56a928e13925cc0a6208b5e489904a31527eb"
+    },
+    "insurer/release/promises.json": {
+      "bytes": 7749,
+      "digest": "1da5f9be4f26b4a14873de382065feac6c50259a9151b27b4f7f1a3781d74ee2"
+    },
+    "insurer/release/registry/actor.json": {
+      "bytes": 2047,
+      "digest": "cb7b75fe99e149fea00c33057f443df7c42de1d577a00837dc0b4cfff4cf7878"
+    },
+    "insurer/release/registry/capabilities.json": {
+      "bytes": 3066,
+      "digest": "2abd3b13a07c61befee86e1a2e1b8a432943e2447a95d740f314d575ee3aa65b"
+    },
+    "insurer/release/registry/components.json": {
+      "bytes": 2603,
+      "digest": "2734d66a17d33edd6072d0c228147eb1117189a6325dfeab94b5d6230bac5cbe"
+    },
+    "insurer/release/registry/constraint.json": {
+      "bytes": 1019,
+      "digest": "151abdc5ab4f6ceac842e158912195b6737f24e5fa83fbc269fe4ee95096cb39"
+    },
+    "insurer/release/registry/data_attributes.json": {
+      "bytes": 104075,
+      "digest": "ebad3c70fa57f33617ac1c5c59516cf6424d15ebeb7b5ee3b4da2091034910ba"
+    },
+    "insurer/release/registry/data_entities.json": {
+      "bytes": 4946,
+      "digest": "fa32250efc9bd0f3452f8360f207ffd297d345b01b3391bb8c15cb19e7b149f9"
+    },
+    "insurer/release/registry/driver.json": {
+      "bytes": 385,
+      "digest": "fa8c2dd4232d425c85f6e63c0f011a92accca076097ebbf4932efd542700c8de"
+    },
+    "insurer/release/registry/gatewayqueue.json": {
+      "bytes": 717,
+      "digest": "66c5dcd8d006d06212dbae206ff5f3d68b0f843fa50343f3dfa5a5ea3a4eccd1"
+    },
+    "insurer/release/registry/goal.json": {
+      "bytes": 721,
+      "digest": "41d8bdb38f246c363cd6e4195de7310fd0f22ff61468b501aea60be64c05ecc2"
+    },
+    "insurer/release/registry/host.json": {
+      "bytes": 926,
+      "digest": "12553aaf5c7f66f319073c5a51c1339fd9167085a571c4d5304828471d10496a"
+    },
+    "insurer/release/registry/interface.json": {
+      "bytes": 17351,
+      "digest": "89c3d6ce1ab3e42c0eb4cf0e83f967c852beda0a312c49e36f59f98938b5018a"
+    },
+    "insurer/release/registry/message_objects.json": {
+      "bytes": 2518,
+      "digest": "c5edf0ac363011958486fa7edf1010e3b867d48e5e82c240754de0bba0f8e8af"
+    },
+    "insurer/release/registry/processes.json": {
+      "bytes": 30459,
+      "digest": "cefa2c906c66709ca9b0d6d4afbd802232fc48fcfbfd0e72b4c511e5de14fc14"
+    },
+    "insurer/release/registry/product_elements.json": {
+      "bytes": 515,
+      "digest": "dfcb39b11ff44b240f0b41aa601ddf6eac00461f26505aa3dbe6ff18d6e289a6"
+    },
+    "insurer/release/registry/promise.json": {
+      "bytes": 1072,
+      "digest": "5be5fc6f8ec5d1136485af9c433713c72ccca7993cd627395737474bd30d5ccc"
+    },
+    "insurer/release/registry/service.json": {
+      "bytes": 4622,
+      "digest": "7624a59ff51239a0249d39107e68db2998dac1204550008d673a00b5f0898945"
+    },
+    "insurer/release/registry/source_components.json": {
+      "bytes": 373,
+      "digest": "73b1ba874a09d00a464a1fa064e8aac634247a1696a0727de5e9686c15b49e32"
+    },
+    "insurer/release/registry/source_observation.json": {
+      "bytes": 231,
+      "digest": "987998d57a89f987730fc721a5f91f200c0f2c745c5c35749b535a8be41b6826"
+    },
+    "insurer/release/registry/source_processes.json": {
+      "bytes": 261,
+      "digest": "14522adb5a2dcb519c791991864e8b2bb546567d208a432bcf14eeb3e7e74786"
+    },
+    "insurer/release/registry/source_product_elements.json": {
+      "bytes": 136,
+      "digest": "9f9ac358e067e38498245be19ebc4808b6b646181719e1cff46c6539607d5a19"
+    },
+    "insurer/release/registry/store.json": {
+      "bytes": 1170,
+      "digest": "9926d703d398341ee13082ca84e3c192a7eb96e3a34042c391aa027e67295da4"
+    },
+    "insurer/release/registry/version.json": {
+      "bytes": 1763,
+      "digest": "86e2e1d75cffe11d88836f30683ac358cfb021914e426097a67010e34ee61a98"
+    },
+    "insurer/release/subject-areas.json": {
+      "bytes": 957,
+      "digest": "ee9c797984314a612cc98a2f32616d3f3af753728d738a33864befa077e6915d"
+    },
+    "insurer/release/systems.json": {
+      "bytes": 4798,
+      "digest": "6aa4db1e5f3d29aa836963d8a1b0c728725cd962c3f8b51c37dfadcd22638353"
+    },
+    "insurer/release/transfer.json": {
+      "bytes": 14312,
+      "digest": "4f79c64e0ce192f03d6af07a8023086e117cee8b31e75e295dda4925014feab8"
+    },
+    "insurer/release/views/billing-data.json": {
+      "bytes": 6623,
+      "digest": "8d274d2d1b513ca461e75566ac15d8a9fd2af4967bd9567f8fc54b681289e8b9"
+    },
+    "insurer/release/views/cash.json": {
+      "bytes": 10283,
+      "digest": "d92969b55c519b90fcfc7c1c83a8eb10dbeb867f4fb5250cce1025adcac46b47"
+    },
+    "insurer/release/views/claims-data.json": {
+      "bytes": 9027,
+      "digest": "c260030f786a64f02c6a3e4a71b3290cc81d0c1dfb21d5aa8439ede910502559"
+    },
+    "insurer/release/views/collections.json": {
+      "bytes": 14778,
+      "digest": "d9feb5552f1b1569f6cff35e677002ee632368b7b624b3d1de1e4ffede7fb428"
+    },
+    "insurer/release/views/consent.json": {
+      "bytes": 10544,
+      "digest": "7d357a0834ad6a5f19346a0a7f022e9f3a6e98e10d57c087537042e685c4cad3"
+    },
+    "insurer/release/views/legacy.json": {
+      "bytes": 11811,
+      "digest": "47fa9afc66bb1edd8756ab57af6baa00f176520905d560cf1d1c060994752707"
+    },
+    "insurer/release/views/loss-review.json": {
+      "bytes": 16769,
+      "digest": "f57ad1c62ef26025a942f59c1dd87260b9d3cb9bfd731586f43acaec4d6a5c50"
+    },
+    "insurer/release/views/policy-data.json": {
+      "bytes": 9618,
+      "digest": "3f4c7f89f3f366574e60bcdf71df833346300eff26c016f5073ec296df4e6708"
+    },
+    "insurer/release/views/reinsurance.json": {
+      "bytes": 13781,
+      "digest": "9bd03a107ec3e16ec5c7de25857882a05157e374c4ad5d137cebd18b78cbd8f2"
+    },
+    "insurer/release/views/retention.json": {
+      "bytes": 15873,
+      "digest": "64d0442328375d670b598b1d5de7431dd359ff2c712eb719ed784dd968c3b979"
+    },
+    "insurer/release/views/submission.json": {
+      "bytes": 15541,
+      "digest": "fa1608e34d31960bf5afb94bfa3d729d8aa7e70edaf96195803669566051b64f"
+    },
+    "insurer/release/views/transfer-data.json": {
+      "bytes": 10681,
+      "digest": "58895e7c58ba428f0dd1f272e8542b5617c5ef1671e83de273bf15c34cac2d04"
+    },
+    "insurer/release/views/transfer-review.json": {
+      "bytes": 28341,
+      "digest": "67463a88d0928292f8dd41c12bea6cb0fc0bdb0b69b7d45f19d204aa87bdbd8d"
+    },
+    "insurer/release/views/underwriting.json": {
+      "bytes": 13115,
+      "digest": "16e0d7cddaf92c25c62dda578d91aa9a031901ea675ecc6bbe54581e2daca248"
+    }
+  }
+}

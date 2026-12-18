@@ -1,5 +1,5 @@
 import assert from "node:assert/strict"
-import type { Scene } from "./schema.js"
+import type { Scene, SeedScene } from "./schema.js"
 import type { Case } from "./evaluate.js"
 import type { generateBook } from "./book.js"
 
@@ -15,8 +15,7 @@ export type RecordNode = { id: string, label: string, type: string, evidence: st
 export type Edge = { source: string, target: string, relation: string }
 export type Graph = { nodes: Record<string, RecordNode>, edges: Edge[] }
 export const appId = (name: string) => "b.app." + name.toLowerCase()
-export function graph(scene: Scene, book: ReturnType<typeof generateBook>, cases: Case[],
-                      promises: Record<string, PromiseSeed>, systems: Systems): Graph {
+export function startGraph(scene:SeedScene, schema:string, prefix:string) {
   const nodes: Graph["nodes"] = {}, edges: Edge[] = []
   function add(type: string, id: string, label: string, evidence: string, meta = {}) {
     const node = { type, id, label, evidence, ...meta }
@@ -26,18 +25,37 @@ export function graph(scene: Scene, book: ReturnType<typeof generateBook>, cases
   }
   function link(source: string, relation: string, target: string) { edges.push({ source, relation, target }) }
   for (const { name, fields } of scene.classes) {
-    const proof = "insurer-logical-model.erd.json#" + name
-    const entity = add("DataEntity", "b.data." + name, name, proof)
+    const proof = schema + "#" + name
+    const entity = add("DataEntity", prefix + "data." + name, name, proof)
     for (const f of fields) {
       const attr = add("DataAttribute", entity + "." + f.name, name + "." + f.name, proof + "." + f.name, { field: f })
       link(entity, "has_attribute", attr)
       if (f.fk) {
-        const parent = "b.data." + f.fk.class
+        const parent = prefix + "data." + f.fk.class
         if (f.pk) link(entity, "specializes", parent)
         link(attr, "references", parent + "." + f.fk.field)
       }
     }
   }
+  function observations(cases:Case[]) {
+    for (const row of cases) {
+      for (const key of row.options) assert(nodes[key], "unknown candidate " + key)
+      if (!nodes[row.observation]) {
+        const type = row.task === "attachment" ? "Component" : row.task === "identity" ? nodes[row.options[0]].type : "Observation"
+        add(type, row.observation, row.label, "cases.json#" + row.id, { observed: true })
+      }
+      for (const [key, fact] of Object.entries(row.evidence)) {
+        const mark = fact.wording ?? fact.installation ?? (fact.result && [fact.trigger, fact.result].join(" / "))
+        if (mark) nodes[key].sourceMark = mark
+      }
+    }
+  }
+  return { nodes, edges, add, link, observations }
+}
+
+export function graph(scene: Scene, book: ReturnType<typeof generateBook>, cases: Case[],
+                      promises: Record<string, PromiseSeed>, systems: Systems): Graph {
+  const { nodes, edges, add, link, observations } = startGraph(scene,"insurer-logical-model.erd.json","b.")
   const infra = "systems.json"
   for (const [group, type] of [["drivers","Driver"],["goals","Goal"],["constraints","Constraint"],["routes","GatewayQueue"]] as const)
     for (const [key,label] of Object.entries(systems[group])) add(type, "b." + type.toLowerCase() + "." + key, label, infra)
@@ -107,17 +125,7 @@ export function graph(scene: Scene, book: ReturnType<typeof generateBook>, cases
     link(v.id, "covers_under", v.productId)
     if (v.previousVersionId) link(v.previousVersionId, "succeeded_by", v.id)
   }
-  for (const row of cases) {
-    for (const key of row.options) assert(nodes[key], "unknown candidate " + key)
-    if (!nodes[row.observation]) {
-      const type = row.task === "attachment" ? "Component" : row.task === "identity" ? nodes[row.options[0]].type : "Observation"
-      add(type, row.observation, row.label, "cases.json#" + row.id, { observed: true })
-    }
-    for (const [key, fact] of Object.entries(row.evidence)) {
-      const mark = fact.wording ?? fact.installation ?? (fact.result && [fact.trigger, fact.result].join(" / "))
-      if (mark) nodes[key].sourceMark = mark
-    }
-  }
+  observations(cases)
   link("b.driver.continuity", "influences", "b.goal.complete")
   link("b.constraint.consent", "influences", "b.proc.decide")
   link("b.cap.review", "supports", "b.goal.complete")

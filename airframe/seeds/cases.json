@@ -1,0 +1,10 @@
+[
+  {"id":"A01","observation":"a.obs.fitpass","options":["a.proc.approvefit"],"label":"Pass the first fit","task":"identity"},
+  {"id":"A02","observation":"a.obs.velltine","options":["a.app.velltine"],"label":"Drawing vault","task":"identity"},
+  {"id":"A03","observation":"a.obs.stopseven","options":["a.part.stopsix"],"label":"Aft hatch stop","task":"identity"},
+  {"id":"A04","observation":"a.obs.supplierrelease","options":["a.proc.releasebuild"],"label":"Release","task":"identity"},
+  {"id":"A05","observation":"a.obs.reworkremote","options":["a.proc.reworkplant"],"label":"Witness field repair","task":"identity"},
+  {"id":"A06","observation":"a.app.sealquay","options":["a.proc.inspect","a.proc.pay"],"label":"Sealquay","task":"attachment"},
+  {"id":"A07","observation":"a.app.cofferbay","options":["a.proc.buy","a.proc.pay","a.proc.fit"],"label":"Cofferbay","task":"attachment"},
+  {"id":"A08","observation":"a.obs.stationpad","options":["a.proc.receive","a.proc.fit"],"label":"Station pad","task":"attachment"}
+]

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict"
 import type { Graph, RecordNode } from "./graph.js"
-import type { Scene } from "./schema.js"
+import type { SeedScene } from "./schema.js"
 
 export type Emit = (id: string, path: string, purpose: string, value: unknown) => void
 const names: Record<string,string> = {
@@ -8,17 +8,17 @@ const names: Record<string,string> = {
   Process: "processes", Component: "components", ProductElement: "product_elements", MessageObject: "message_objects",
 }
 function registry(type: string) { return names[type] ?? type.toLowerCase() }
-const safe = (id: string) => id.normalize("NFKC").replace(/[^\p{L}\p{N}]+/gu, "_").replace(/^_|_$/g, "")
+export const safe = (id: string) => id.normalize("NFKC").replace(/[^\p{L}\p{N}]+/gu, "_").replace(/^_|_$/g, "")
 
 // Local references from the DS converter are projection details only.
 const local = (text: string) => "x" + Array.from(text, c => c.codePointAt(0)!.toString(16)).join("-")
 function diagramRef(id: string) {
-  if (!id.startsWith("b.data.")) return "entity:" + id
+  if (!id.match(/^[ab]\.data\./)) return "entity:" + id
   const [owner, field] = id.slice(7).split(".")
   return field ? "port:" + local(owner) + "." + local(field) : "entity:" + local(owner)
 }
 
-export function importer(graph: Graph, scene: Scene, core: Scene, emit: Emit) {
+export function importer(graph: Graph, scene: SeedScene, core: SeedScene | null, emit: Emit, prefix = "b.") {
   // Keep unreviewed sources in separate registries even when their types match.
   const groups: Record<string, RecordNode[]> = {}
   const index: Record<string, object> = {}, ids = new Map<string, string>()
@@ -41,13 +41,13 @@ export function importer(graph: Graph, scene: Scene, core: Scene, emit: Emit) {
       evidence_refs: [n.evidence], citations: [{ source_file: path }], confidence: "EXTRACTED" }
   })
   for (const [i,r] of scene.relations.entries()) {
-    const subset = core.relations.findIndex(entry => entry.name === r.name)
-    const source = "b.data." + r.from.class + "." + r.from.role
-    index["b.fk." + r.from.class + "." + r.from.role] = {
+    const subset = core?.relations.findIndex(entry => entry.name === r.name) ?? -1
+    const source = prefix + "data." + r.from.class + "." + r.from.role
+    index[prefix + "fk." + r.from.class + "." + r.from.role] = {
       ...index[source], type: "ForeignKey", label: r.roleLabel, source,
       diagram: "relation:r." + String(i).padStart(4, "0") + "." + local(r.name),
       coreDiagram: subset < 0 ? undefined : "relation:r." + String(subset).padStart(4, "0") + "." + local(r.name),
-      target: "b.data." + r.to.class + "." + r.to.role,
+      target: prefix + "data." + r.to.class + "." + r.to.role,
     }
   }
   emit("index", "index.json", "Shared keys and diagram references", index)
@@ -75,11 +75,11 @@ export function importer(graph: Graph, scene: Scene, core: Scene, emit: Emit) {
     registries[key] = { source: key, id_column: "id", label_column: "label", node_type: type }
   }
   emit("profile", "profile.yaml", "Dataset ontology v1", {
-    id: "velquill-book", version: 1, default_language: "en", node_types, relation_types: endpoints, registries,
+    id: scene.id, version: 1, default_language: "en", node_types, relation_types: endpoints, registries,
     citation_policy: { minimum_granularity: "file", require_source_file: true, allow_bbox: false },
     hardening: { statuses: ["reference", "candidate", "validated", "superseded"], default_status: "reference", promotion_requires: [] },
     outputs: { ontology: { enabled: true, artifact_schema: "engram_ontology_outputs_v1",
-      canonical_node_types: Object.keys(node_types), source_node_types: ["Observation"],
+      canonical_node_types: Object.keys(node_types), source_node_types: node_types.Observation ? ["Observation"] : [],
       occurrence_node_types: [], relation_exports: Object.keys(endpoints) } },
   })
   emit("config", "engram.yaml", "Local registry bindings", { version: 1, profile: { path: "profile.yaml" },

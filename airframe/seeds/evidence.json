@@ -1,0 +1,18 @@
+{
+  "a.obs.fitpass":{"origin":"station log","trigger":"pilot packet","record":"PilotFit.signature","result":"methods signed route"},
+  "a.proc.approvefit":{"origin":"methods ledger","trigger":"pilot packet","record":"PilotFit.signature","result":"methods signed route"},
+  "a.obs.velltine":{"origin":"plant roster","installation":"Mosswick vell mark","owner":"Ulvaryn Airframes"},
+  "a.app.velltine":{"origin":"design inventory","installation":"Mosswick vell mark","owner":"Ulvaryn Airframes"},
+  "a.obs.supplierrelease":{"origin":"Nemmoric Works docket","trigger":"crate sealed","record":"dispatch","result":"crate left works"},
+  "a.proc.releasebuild":{"origin":"plant ledger","trigger":"inspection signed","record":"BuildRecord.seal","result":"build locked"},
+  "a.obs.reworkremote":{"origin":"island repair log","record":"Discrepancy.remedy","order":["operator witness","close discrepancy"]},
+  "a.proc.reworkplant":{"origin":"plant repair log","record":"Discrepancy.remedy","order":["cell inspector","close discrepancy"]},
+  "a.app.sealquay":{"origin":"quality journal","writes":["Inspection.disposition"],"sends":["LabourCost"]},
+  "a.app.cofferbay":{"origin":"finance audit","writes":["PurchaseLine.ordered","InvoiceLine.released"],"receives":["LabourCost"]},
+  "a.proc.inspect":{"origin":"inspection signature","record":"Inspection.disposition"},
+  "a.proc.pay":{"origin":"invoice approval","record":"InvoiceLine.released"},
+  "a.proc.buy":{"origin":"order approval","record":"PurchaseLine.ordered"},
+  "a.proc.fit":{"origin":"installation log","record":"Fit.attempt"},
+  "a.proc.receive":{"origin":"receiving log","record":"Receipt.received"},
+  "a.obs.stationpad":{"origin":"shared scanner roster"}
+}

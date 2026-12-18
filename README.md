@@ -2,7 +2,7 @@
 
 - [Mystery sagas pack](#public-domain-mystery-sagas-pack) includes five public-domain series and the existing GitHub Pages studio.
 - [Synthetic insurer](insurer/) follows a book transfer with two ERD sizes and 13 scored cases. The [data](insurer/LICENSES.md) is CC0-1.0.
-- Synthetic aircraft programme (coming in lot 2).
+- [Veyrill Nine](airframe/) follows a hatch change from design through purchasing, assembly and service, with eight scored cases. [One release index](release-index.json) pins both synthetic examples.
 
 ## Public Domain Mystery Sagas Pack
 
