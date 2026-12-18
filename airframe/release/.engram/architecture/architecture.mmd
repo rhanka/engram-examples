@@ -1,0 +1,1316 @@
+flowchart LR
+%% @dl format engram.archi-mermaid/1
+%% @dl document veyrill
+%% @dl schema 1.1
+%% @dl revision 1
+%% @dl language en
+%% @dl owning-repo e_repo_book
+%% @dl profile archi@1
+%% @dl pin profile archi 1.0.0 81ed1a11925f9bb1d644a839cad788555ffeea876c8c09d2d0a34d6981e8b344
+%% @dl pin cards archi-cards 1 7de031e42469eb426cd520fab2f390e33ec62fca374d224b463bbe9d70cb1246
+%% @dl pin view-schema diagram-view-schema 2 50c97fc87a9546facff86f2deab8fdb99073419f43eef09958b96225367037ef
+%% @dl entity repo
+%% @dl role "Plant register"
+%% @dl evidence "systems.json"
+subgraph e_repo_book["Veyrill Nine"]
+end
+%% @dl entity actor human
+%% @dl evidence "systems.json"
+e_actor_owner["Etra Nelven"]
+%% @dl entity actor org
+%% @dl evidence "systems.json"
+e_actor_buyer["Ulvaryn Airframes"]
+%% @dl entity system
+%% @dl role "Manage Requirement"
+%% @dl evidence "systems.json"
+subgraph e_sys_yarnspire["Yarnspire"]
+%% @dl entity service
+%% @dl role "Record Requirement"
+%% @dl evidence "systems.json"
+%% @dl nest part-yarnspire
+%% @dl evidence "systems.json"
+e_svc_yarnspire["Yarnspire worker"]
+%% @dl entity service
+%% @dl role "Read Requirement"
+%% @dl evidence "systems.json"
+%% @dl nest part-yarnspire-read
+%% @dl evidence "systems.json"
+e_svc_yarnspire_read["Yarnspire lookup"]
+end
+%% @dl entity host cluster
+%% @dl role "Run plant services"
+%% @dl evidence "systems.json"
+subgraph e_host_draftrill["Draftrill"]
+end
+%% @dl entity store database
+%% @dl role "Keep Requirement"
+%% @dl evidence "systems.json"
+%% @dl writerPolicy multi-writer
+e_store_intent["intent"]
+%% @dl entity system
+%% @dl role "Manage Drawing"
+%% @dl evidence "systems.json"
+subgraph e_sys_velltine["Velltine"]
+%% @dl entity service
+%% @dl role "Record Drawing"
+%% @dl evidence "systems.json"
+%% @dl nest part-velltine
+%% @dl evidence "systems.json"
+e_svc_velltine["Velltine worker"]
+%% @dl entity service
+%% @dl role "Read Drawing"
+%% @dl evidence "systems.json"
+%% @dl nest part-velltine-read
+%% @dl evidence "systems.json"
+e_svc_velltine_read["Velltine lookup"]
+end
+%% @dl entity store database
+%% @dl role "Keep Drawing"
+%% @dl evidence "systems.json"
+%% @dl writerPolicy multi-writer
+e_store_drawings["drawings"]
+%% @dl entity system
+%% @dl role "Manage LoadCase"
+%% @dl evidence "systems.json"
+subgraph e_sys_arcweft["Arcweft"]
+%% @dl entity service
+%% @dl role "Record LoadCase"
+%% @dl evidence "systems.json"
+%% @dl nest part-arcweft
+%% @dl evidence "systems.json"
+e_svc_arcweft["Arcweft worker"]
+%% @dl entity service
+%% @dl role "Read LoadCase"
+%% @dl evidence "systems.json"
+%% @dl nest part-arcweft-read
+%% @dl evidence "systems.json"
+e_svc_arcweft_read["Arcweft lookup"]
+end
+%% @dl entity host cluster
+%% @dl role "Run plant services"
+%% @dl evidence "systems.json"
+subgraph e_host_awnrack["Awnrack"]
+end
+%% @dl entity system
+%% @dl role "Manage Route"
+%% @dl evidence "systems.json"
+subgraph e_sys_jigmere["Jigmere"]
+%% @dl entity service
+%% @dl role "Record Route"
+%% @dl evidence "systems.json"
+%% @dl nest part-jigmere
+%% @dl evidence "systems.json"
+e_svc_jigmere["Jigmere worker"]
+%% @dl entity service
+%% @dl role "Read Route"
+%% @dl evidence "systems.json"
+%% @dl nest part-jigmere-read
+%% @dl evidence "systems.json"
+e_svc_jigmere_read["Jigmere lookup"]
+end
+%% @dl entity host cluster
+%% @dl role "Run plant services"
+%% @dl evidence "systems.json"
+subgraph e_host_toolwick["Toolwick"]
+end
+%% @dl entity store database
+%% @dl role "Keep Route"
+%% @dl evidence "systems.json"
+%% @dl writerPolicy single-writer
+e_store_methods["methods"]
+%% @dl entity system
+%% @dl role "Manage Tool"
+%% @dl evidence "systems.json"
+subgraph e_sys_pinfen["Pinfen"]
+%% @dl entity service
+%% @dl role "Record Tool"
+%% @dl evidence "systems.json"
+%% @dl nest part-pinfen
+%% @dl evidence "systems.json"
+e_svc_pinfen["Pinfen worker"]
+%% @dl entity service
+%% @dl role "Read Tool"
+%% @dl evidence "systems.json"
+%% @dl nest part-pinfen-read
+%% @dl evidence "systems.json"
+e_svc_pinfen_read["Pinfen lookup"]
+end
+%% @dl entity store database
+%% @dl role "Keep Tool"
+%% @dl evidence "systems.json"
+%% @dl writerPolicy single-writer
+e_store_tooling["tooling"]
+%% @dl entity system
+%% @dl role "Manage Bid"
+%% @dl evidence "systems.json"
+subgraph e_sys_lotveil["Lotveil"]
+%% @dl entity service
+%% @dl role "Record Bid"
+%% @dl evidence "systems.json"
+%% @dl nest part-lotveil
+%% @dl evidence "systems.json"
+e_svc_lotveil["Lotveil worker"]
+%% @dl entity service
+%% @dl role "Read Bid"
+%% @dl evidence "systems.json"
+%% @dl nest part-lotveil-read
+%% @dl evidence "systems.json"
+e_svc_lotveil_read["Lotveil lookup"]
+end
+%% @dl entity host cluster
+%% @dl role "Run plant services"
+%% @dl evidence "systems.json"
+subgraph e_host_bidkeep["Bidkeep"]
+end
+%% @dl entity store database
+%% @dl role "Keep Bid"
+%% @dl evidence "systems.json"
+%% @dl writerPolicy single-writer
+e_store_bids["bids"]
+%% @dl entity system
+%% @dl role "Manage InvoiceLine"
+%% @dl evidence "systems.json"
+subgraph e_sys_cofferbay["Cofferbay"]
+%% @dl entity service
+%% @dl role "Record InvoiceLine"
+%% @dl evidence "systems.json"
+%% @dl nest part-cofferbay
+%% @dl evidence "systems.json"
+e_svc_cofferbay["Cofferbay worker"]
+%% @dl entity service
+%% @dl role "Read InvoiceLine"
+%% @dl evidence "systems.json"
+%% @dl nest part-cofferbay-read
+%% @dl evidence "systems.json"
+e_svc_cofferbay_read["Cofferbay lookup"]
+end
+%% @dl entity host cluster
+%% @dl role "Run plant services"
+%% @dl evidence "systems.json"
+subgraph e_host_coinloom["Coinloom"]
+end
+%% @dl entity store database
+%% @dl role "Keep InvoiceLine"
+%% @dl evidence "systems.json"
+%% @dl writerPolicy single-writer
+e_store_ledger["ledger"]
+%% @dl entity system
+%% @dl role "Manage Receipt"
+%% @dl evidence "systems.json"
+subgraph e_sys_cratewynd["Cratewynd"]
+%% @dl entity service
+%% @dl role "Record Receipt"
+%% @dl evidence "systems.json"
+%% @dl nest part-cratewynd
+%% @dl evidence "systems.json"
+e_svc_cratewynd["Cratewynd worker"]
+%% @dl entity service
+%% @dl role "Read Receipt"
+%% @dl evidence "systems.json"
+%% @dl nest part-cratewynd-read
+%% @dl evidence "systems.json"
+e_svc_cratewynd_read["Cratewynd lookup"]
+end
+%% @dl entity host cluster
+%% @dl role "Run plant services"
+%% @dl evidence "systems.json"
+subgraph e_host_baynest["Baynest"]
+end
+%% @dl entity store database
+%% @dl role "Keep Receipt"
+%% @dl evidence "systems.json"
+%% @dl writerPolicy multi-writer
+e_store_inventory["inventory"]
+%% @dl entity system
+%% @dl role "Manage Fit"
+%% @dl evidence "systems.json"
+subgraph e_sys_junthoist["Junthoist"]
+%% @dl entity service
+%% @dl role "Record Fit"
+%% @dl evidence "systems.json"
+%% @dl nest part-junthoist
+%% @dl evidence "systems.json"
+e_svc_junthoist["Junthoist worker"]
+%% @dl entity service
+%% @dl role "Read Fit"
+%% @dl evidence "systems.json"
+%% @dl nest part-junthoist-read
+%% @dl evidence "systems.json"
+e_svc_junthoist_read["Junthoist lookup"]
+end
+%% @dl entity host cluster
+%% @dl role "Run plant services"
+%% @dl evidence "systems.json"
+subgraph e_host_cellwin["Cellwin"]
+end
+%% @dl entity store database
+%% @dl role "Keep Fit"
+%% @dl evidence "systems.json"
+%% @dl writerPolicy single-writer
+e_store_builds["builds"]
+%% @dl entity system
+%% @dl role "Manage Measurement"
+%% @dl evidence "systems.json"
+subgraph e_sys_gaugerill["Gaugerill"]
+%% @dl entity service
+%% @dl role "Record Measurement"
+%% @dl evidence "systems.json"
+%% @dl nest part-gaugerill
+%% @dl evidence "systems.json"
+e_svc_gaugerill["Gaugerill worker"]
+%% @dl entity service
+%% @dl role "Read Measurement"
+%% @dl evidence "systems.json"
+%% @dl nest part-gaugerill-read
+%% @dl evidence "systems.json"
+e_svc_gaugerill_read["Gaugerill lookup"]
+end
+%% @dl entity store database
+%% @dl role "Keep Measurement"
+%% @dl evidence "systems.json"
+%% @dl writerPolicy single-writer
+e_store_gauges["gauges"]
+%% @dl entity system
+%% @dl role "Manage Inspection"
+%% @dl evidence "systems.json"
+subgraph e_sys_sealquay["Sealquay"]
+%% @dl entity service
+%% @dl role "Record Inspection"
+%% @dl evidence "systems.json"
+%% @dl nest part-sealquay
+%% @dl evidence "systems.json"
+e_svc_sealquay["Sealquay worker"]
+%% @dl entity service
+%% @dl role "Read Inspection"
+%% @dl evidence "systems.json"
+%% @dl nest part-sealquay-read
+%% @dl evidence "systems.json"
+e_svc_sealquay_read["Sealquay lookup"]
+end
+%% @dl entity host cluster
+%% @dl role "Run plant services"
+%% @dl evidence "systems.json"
+subgraph e_host_sealbank["Sealbank"]
+end
+%% @dl entity store database
+%% @dl role "Keep Inspection"
+%% @dl evidence "systems.json"
+%% @dl writerPolicy multi-writer
+e_store_quality["quality"]
+%% @dl entity system
+%% @dl role "Manage Trial"
+%% @dl evidence "systems.json"
+subgraph e_sys_testmere["Testmere"]
+%% @dl entity service
+%% @dl role "Record Trial"
+%% @dl evidence "systems.json"
+%% @dl nest part-testmere
+%% @dl evidence "systems.json"
+e_svc_testmere["Testmere worker"]
+%% @dl entity service
+%% @dl role "Read Trial"
+%% @dl evidence "systems.json"
+%% @dl nest part-testmere-read
+%% @dl evidence "systems.json"
+e_svc_testmere_read["Testmere lookup"]
+end
+%% @dl entity host cluster
+%% @dl role "Run plant services"
+%% @dl evidence "systems.json"
+subgraph e_host_skyfold["Skyfold"]
+end
+%% @dl entity system
+%% @dl role "Manage Delivery"
+%% @dl evidence "systems.json"
+subgraph e_sys_handtarn["Handtarn"]
+%% @dl entity service
+%% @dl role "Record Delivery"
+%% @dl evidence "systems.json"
+%% @dl nest part-handtarn
+%% @dl evidence "systems.json"
+e_svc_handtarn["Handtarn worker"]
+%% @dl entity service
+%% @dl role "Read Delivery"
+%% @dl evidence "systems.json"
+%% @dl nest part-handtarn-read
+%% @dl evidence "systems.json"
+e_svc_handtarn_read["Handtarn lookup"]
+end
+%% @dl entity host cluster
+%% @dl role "Run plant services"
+%% @dl evidence "systems.json"
+subgraph e_host_quaylog["Quaylog"]
+end
+%% @dl entity store database
+%% @dl role "Keep Delivery"
+%% @dl evidence "systems.json"
+%% @dl writerPolicy single-writer
+e_store_custody["custody"]
+%% @dl entity system
+%% @dl role "Manage ServiceCase"
+%% @dl evidence "systems.json"
+subgraph e_sys_hushspar["Hushspar"]
+%% @dl entity service
+%% @dl role "Record ServiceCase"
+%% @dl evidence "systems.json"
+%% @dl nest part-hushspar
+%% @dl evidence "systems.json"
+e_svc_hushspar["Hushspar worker"]
+%% @dl entity service
+%% @dl role "Read ServiceCase"
+%% @dl evidence "systems.json"
+%% @dl nest part-hushspar-read
+%% @dl evidence "systems.json"
+e_svc_hushspar_read["Hushspar lookup"]
+end
+%% @dl entity store database
+%% @dl role "Keep ServiceCase"
+%% @dl evidence "systems.json"
+%% @dl writerPolicy single-writer
+e_store_fleet["fleet"]
+%% @dl entity system
+%% @dl role "Manage Spare"
+%% @dl evidence "systems.json"
+subgraph e_sys_vanefold["Vanefold"]
+%% @dl entity service
+%% @dl role "Record Spare"
+%% @dl evidence "systems.json"
+%% @dl nest part-vanefold
+%% @dl evidence "systems.json"
+e_svc_vanefold["Vanefold worker"]
+%% @dl entity service
+%% @dl role "Read Spare"
+%% @dl evidence "systems.json"
+%% @dl nest part-vanefold-read
+%% @dl evidence "systems.json"
+e_svc_vanefold_read["Vanefold lookup"]
+end
+%% @dl entity system
+%% @dl role "Manage Change"
+%% @dl evidence "systems.json"
+subgraph e_sys_rivetloch["Rivetloch"]
+%% @dl entity service
+%% @dl role "Record Change"
+%% @dl evidence "systems.json"
+%% @dl nest part-rivetloch
+%% @dl evidence "systems.json"
+e_svc_rivetloch["Rivetloch worker"]
+%% @dl entity service
+%% @dl role "Read Change"
+%% @dl evidence "systems.json"
+%% @dl nest part-rivetloch-read
+%% @dl evidence "systems.json"
+e_svc_rivetloch_read["Rivetloch lookup"]
+end
+%% @dl entity api http
+%% @dl role "Deliver LoadBrief"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_needs["LoadBrief to Arcweft"]
+%% @dl entity api http
+%% @dl role "Deliver LoadProof"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_proof["LoadProof to Velltine"]
+%% @dl entity api http
+%% @dl role "Deliver LoadProof"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_failed["LoadProof to Yarnspire"]
+%% @dl entity api http
+%% @dl role "Deliver DrawingRelease"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_release["DrawingRelease to Jigmere"]
+%% @dl entity api http
+%% @dl role "Deliver PartsList"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_list["PartsList to Jigmere"]
+%% @dl entity api http
+%% @dl role "Deliver KitPlan"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_tools["KitPlan to Pinfen"]
+%% @dl entity api http
+%% @dl role "Deliver PilotResult"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_pilot["PilotResult to Jigmere"]
+%% @dl entity api http
+%% @dl role "Deliver PilotResult"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_return["PilotResult to Velltine"]
+%% @dl entity api http
+%% @dl role "Deliver RoutePacket"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_route["RoutePacket to Junthoist"]
+%% @dl entity api http
+%% @dl role "Deliver PartsList"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_demand["PartsList to Cofferbay"]
+%% @dl entity api http
+%% @dl role "Deliver FundLimit"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_budget["FundLimit to Lotveil"]
+%% @dl entity api http
+%% @dl role "Deliver BidAward"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_offer["BidAward to Cofferbay"]
+%% @dl entity api http
+%% @dl role "Deliver OrderLine"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_order["OrderLine to Cratewynd"]
+%% @dl entity api http
+%% @dl role "Deliver BatchReceipt"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_receipt["BatchReceipt to Cofferbay"]
+%% @dl entity api http
+%% @dl role "Deliver StockMark"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_stock["StockMark to Junthoist"]
+%% @dl entity api http
+%% @dl role "Deliver FitAttempt"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_issue["FitAttempt to Gaugerill"]
+%% @dl entity api http
+%% @dl role "Deliver OffsetReading"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_measure["OffsetReading to Sealquay"]
+%% @dl entity api http
+%% @dl role "Deliver Disposition"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_result["Disposition to Junthoist"]
+%% @dl entity api http
+%% @dl role "Deliver LabourCost"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_cost["LabourCost to Cofferbay"]
+%% @dl entity api http
+%% @dl role "Deliver Disposition"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_clearance["Disposition to Handtarn"]
+%% @dl entity api http
+%% @dl role "Deliver BuildSeal"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_history["BuildSeal to Testmere"]
+%% @dl entity api http
+%% @dl role "Deliver TrialResult"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_flight["TrialResult to Handtarn"]
+%% @dl entity api http
+%% @dl role "Deliver Custody"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_delivery["Custody to Cofferbay"]
+%% @dl entity api http
+%% @dl role "Deliver Custody"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_fleet["Custody to Hushspar"]
+%% @dl entity api http
+%% @dl role "Deliver ServiceNotice"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_case["ServiceNotice to Rivetloch"]
+%% @dl entity api http
+%% @dl role "Deliver FleetScope"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_spares["FleetScope to Vanefold"]
+%% @dl entity api http
+%% @dl role "Deliver Reservation"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_reserve["Reservation to Rivetloch"]
+%% @dl entity api http
+%% @dl role "Deliver StockMark"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_stop["StockMark to Vanefold"]
+%% @dl entity api http
+%% @dl role "Deliver ChangeOrder"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_change["ChangeOrder to Velltine"]
+%% @dl entity api http
+%% @dl role "Deliver RepairTask"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_rework["RepairTask to Junthoist"]
+%% @dl entity api http
+%% @dl role "Deliver RepairTask"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_retrofit["RepairTask to Hushspar"]
+%% @dl entity api http
+%% @dl role "Deliver WitnessMark"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_ack["WitnessMark to Rivetloch"]
+%% @dl entity api http
+%% @dl role "Deliver CreditReview"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_credit["CreditReview to Lotveil"]
+%% @dl entity api http
+%% @dl role "Deliver FitAttempt"
+%% @dl evidence "systems.json"
+%% @dl access read-only
+e_api_maintenance["FitAttempt to Hushspar"]
+%% @dl rel run-yarnspire runsOn e_svc_yarnspire e_host_draftrill
+%% @dl evidence "systems.json"
+%% @dl rel lookup-yarnspire runsOn e_svc_yarnspire_read e_host_draftrill
+%% @dl evidence "systems.json"
+%% @dl rel read-yarnspire accesses e_svc_yarnspire_read e_store_intent
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl edge write-yarnspire accesses
+%% @dl evidence "systems.json"
+%% @dl mode write
+e_svc_yarnspire -->|"writes"| e_store_intent
+%% @dl rel run-velltine runsOn e_svc_velltine e_host_draftrill
+%% @dl evidence "systems.json"
+%% @dl rel lookup-velltine runsOn e_svc_velltine_read e_host_draftrill
+%% @dl evidence "systems.json"
+%% @dl rel read-velltine accesses e_svc_velltine_read e_store_drawings
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl edge write-velltine accesses
+%% @dl evidence "systems.json"
+%% @dl mode write
+e_svc_velltine -->|"writes"| e_store_drawings
+%% @dl rel run-arcweft runsOn e_svc_arcweft e_host_awnrack
+%% @dl evidence "systems.json"
+%% @dl rel lookup-arcweft runsOn e_svc_arcweft_read e_host_awnrack
+%% @dl evidence "systems.json"
+%% @dl rel read-arcweft accesses e_svc_arcweft_read e_store_intent
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl edge write-arcweft accesses
+%% @dl evidence "systems.json"
+%% @dl mode write
+e_svc_arcweft -->|"writes"| e_store_intent
+%% @dl rel run-jigmere runsOn e_svc_jigmere e_host_toolwick
+%% @dl evidence "systems.json"
+%% @dl rel lookup-jigmere runsOn e_svc_jigmere_read e_host_toolwick
+%% @dl evidence "systems.json"
+%% @dl rel read-jigmere accesses e_svc_jigmere_read e_store_methods
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl rel write-jigmere accesses e_svc_jigmere e_store_methods
+%% @dl evidence "systems.json"
+%% @dl mode write
+%% @dl rel run-pinfen runsOn e_svc_pinfen e_host_toolwick
+%% @dl evidence "systems.json"
+%% @dl rel lookup-pinfen runsOn e_svc_pinfen_read e_host_toolwick
+%% @dl evidence "systems.json"
+%% @dl rel read-pinfen accesses e_svc_pinfen_read e_store_tooling
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl rel write-pinfen accesses e_svc_pinfen e_store_tooling
+%% @dl evidence "systems.json"
+%% @dl mode write
+%% @dl rel run-lotveil runsOn e_svc_lotveil e_host_bidkeep
+%% @dl evidence "systems.json"
+%% @dl rel lookup-lotveil runsOn e_svc_lotveil_read e_host_bidkeep
+%% @dl evidence "systems.json"
+%% @dl rel read-lotveil accesses e_svc_lotveil_read e_store_bids
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl rel write-lotveil accesses e_svc_lotveil e_store_bids
+%% @dl evidence "systems.json"
+%% @dl mode write
+%% @dl rel run-cofferbay runsOn e_svc_cofferbay e_host_coinloom
+%% @dl evidence "systems.json"
+%% @dl rel lookup-cofferbay runsOn e_svc_cofferbay_read e_host_coinloom
+%% @dl evidence "systems.json"
+%% @dl rel read-cofferbay accesses e_svc_cofferbay_read e_store_ledger
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl rel write-cofferbay accesses e_svc_cofferbay e_store_ledger
+%% @dl evidence "systems.json"
+%% @dl mode write
+%% @dl rel run-cratewynd runsOn e_svc_cratewynd e_host_baynest
+%% @dl evidence "systems.json"
+%% @dl rel lookup-cratewynd runsOn e_svc_cratewynd_read e_host_baynest
+%% @dl evidence "systems.json"
+%% @dl rel read-cratewynd accesses e_svc_cratewynd_read e_store_inventory
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl edge write-cratewynd accesses
+%% @dl evidence "systems.json"
+%% @dl mode write
+e_svc_cratewynd -->|"writes"| e_store_inventory
+%% @dl rel run-junthoist runsOn e_svc_junthoist e_host_cellwin
+%% @dl evidence "systems.json"
+%% @dl rel lookup-junthoist runsOn e_svc_junthoist_read e_host_cellwin
+%% @dl evidence "systems.json"
+%% @dl rel read-junthoist accesses e_svc_junthoist_read e_store_builds
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl rel write-junthoist accesses e_svc_junthoist e_store_builds
+%% @dl evidence "systems.json"
+%% @dl mode write
+%% @dl rel run-gaugerill runsOn e_svc_gaugerill e_host_cellwin
+%% @dl evidence "systems.json"
+%% @dl rel lookup-gaugerill runsOn e_svc_gaugerill_read e_host_cellwin
+%% @dl evidence "systems.json"
+%% @dl rel read-gaugerill accesses e_svc_gaugerill_read e_store_gauges
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl rel write-gaugerill accesses e_svc_gaugerill e_store_gauges
+%% @dl evidence "systems.json"
+%% @dl mode write
+%% @dl rel run-sealquay runsOn e_svc_sealquay e_host_sealbank
+%% @dl evidence "systems.json"
+%% @dl rel lookup-sealquay runsOn e_svc_sealquay_read e_host_sealbank
+%% @dl evidence "systems.json"
+%% @dl rel read-sealquay accesses e_svc_sealquay_read e_store_quality
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl edge write-sealquay accesses
+%% @dl evidence "systems.json"
+%% @dl mode write
+e_svc_sealquay -->|"writes"| e_store_quality
+%% @dl rel run-testmere runsOn e_svc_testmere e_host_skyfold
+%% @dl evidence "systems.json"
+%% @dl rel lookup-testmere runsOn e_svc_testmere_read e_host_skyfold
+%% @dl evidence "systems.json"
+%% @dl rel read-testmere accesses e_svc_testmere_read e_store_quality
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl edge write-testmere accesses
+%% @dl evidence "systems.json"
+%% @dl mode write
+e_svc_testmere -->|"writes"| e_store_quality
+%% @dl rel run-handtarn runsOn e_svc_handtarn e_host_quaylog
+%% @dl evidence "systems.json"
+%% @dl rel lookup-handtarn runsOn e_svc_handtarn_read e_host_quaylog
+%% @dl evidence "systems.json"
+%% @dl rel read-handtarn accesses e_svc_handtarn_read e_store_custody
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl rel write-handtarn accesses e_svc_handtarn e_store_custody
+%% @dl evidence "systems.json"
+%% @dl mode write
+%% @dl rel run-hushspar runsOn e_svc_hushspar e_host_quaylog
+%% @dl evidence "systems.json"
+%% @dl rel lookup-hushspar runsOn e_svc_hushspar_read e_host_quaylog
+%% @dl evidence "systems.json"
+%% @dl rel read-hushspar accesses e_svc_hushspar_read e_store_fleet
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl rel write-hushspar accesses e_svc_hushspar e_store_fleet
+%% @dl evidence "systems.json"
+%% @dl mode write
+%% @dl rel run-vanefold runsOn e_svc_vanefold e_host_baynest
+%% @dl evidence "systems.json"
+%% @dl rel lookup-vanefold runsOn e_svc_vanefold_read e_host_baynest
+%% @dl evidence "systems.json"
+%% @dl rel read-vanefold accesses e_svc_vanefold_read e_store_inventory
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl edge write-vanefold accesses
+%% @dl evidence "systems.json"
+%% @dl mode write
+e_svc_vanefold -->|"writes"| e_store_inventory
+%% @dl rel run-rivetloch runsOn e_svc_rivetloch e_host_draftrill
+%% @dl evidence "systems.json"
+%% @dl rel lookup-rivetloch runsOn e_svc_rivetloch_read e_host_draftrill
+%% @dl evidence "systems.json"
+%% @dl rel read-rivetloch accesses e_svc_rivetloch_read e_store_drawings
+%% @dl evidence "systems.json"
+%% @dl mode read
+%% @dl edge write-rivetloch accesses
+%% @dl evidence "systems.json"
+%% @dl mode write
+e_svc_rivetloch -->|"writes"| e_store_drawings
+%% @dl rel use-review uses e_actor_owner e_sys_rivetloch
+%% @dl evidence "systems.json"
+%% @dl rel provide-needs providesApi e_svc_yarnspire_read e_api_needs
+%% @dl evidence "systems.json"
+%% @dl edge consume-needs consumesApi
+%% @dl evidence "systems.json"
+e_svc_arcweft -->|"calls"| e_api_needs
+%% @dl rel provide-proof providesApi e_svc_arcweft_read e_api_proof
+%% @dl evidence "systems.json"
+%% @dl edge consume-proof consumesApi
+%% @dl evidence "systems.json"
+e_svc_velltine -->|"calls"| e_api_proof
+%% @dl rel provide-failed providesApi e_svc_arcweft_read e_api_failed
+%% @dl evidence "systems.json"
+%% @dl edge consume-failed consumesApi
+%% @dl evidence "systems.json"
+e_svc_yarnspire -->|"calls"| e_api_failed
+%% @dl rel provide-release providesApi e_svc_velltine_read e_api_release
+%% @dl evidence "systems.json"
+%% @dl edge consume-release consumesApi
+%% @dl evidence "systems.json"
+e_svc_jigmere -->|"calls"| e_api_release
+%% @dl rel provide-list providesApi e_svc_velltine_read e_api_list
+%% @dl evidence "systems.json"
+%% @dl edge consume-list consumesApi
+%% @dl evidence "systems.json"
+e_svc_jigmere -->|"calls"| e_api_list
+%% @dl rel provide-tools providesApi e_svc_jigmere_read e_api_tools
+%% @dl evidence "systems.json"
+%% @dl edge consume-tools consumesApi
+%% @dl evidence "systems.json"
+e_svc_pinfen -->|"calls"| e_api_tools
+%% @dl rel provide-pilot providesApi e_svc_pinfen_read e_api_pilot
+%% @dl evidence "systems.json"
+%% @dl edge consume-pilot consumesApi
+%% @dl evidence "systems.json"
+e_svc_jigmere -->|"calls"| e_api_pilot
+%% @dl rel provide-return providesApi e_svc_pinfen_read e_api_return
+%% @dl evidence "systems.json"
+%% @dl edge consume-return consumesApi
+%% @dl evidence "systems.json"
+e_svc_velltine -->|"calls"| e_api_return
+%% @dl rel provide-route providesApi e_svc_jigmere_read e_api_route
+%% @dl evidence "systems.json"
+%% @dl edge consume-route consumesApi
+%% @dl evidence "systems.json"
+e_svc_junthoist -->|"calls"| e_api_route
+%% @dl rel provide-demand providesApi e_svc_velltine_read e_api_demand
+%% @dl evidence "systems.json"
+%% @dl edge consume-demand consumesApi
+%% @dl evidence "systems.json"
+e_svc_cofferbay -->|"calls"| e_api_demand
+%% @dl rel provide-budget providesApi e_svc_cofferbay_read e_api_budget
+%% @dl evidence "systems.json"
+%% @dl edge consume-budget consumesApi
+%% @dl evidence "systems.json"
+e_svc_lotveil -->|"calls"| e_api_budget
+%% @dl rel provide-offer providesApi e_svc_lotveil_read e_api_offer
+%% @dl evidence "systems.json"
+%% @dl edge consume-offer consumesApi
+%% @dl evidence "systems.json"
+e_svc_cofferbay -->|"calls"| e_api_offer
+%% @dl rel provide-order providesApi e_svc_cofferbay_read e_api_order
+%% @dl evidence "systems.json"
+%% @dl edge consume-order consumesApi
+%% @dl evidence "systems.json"
+e_svc_cratewynd -->|"calls"| e_api_order
+%% @dl rel provide-receipt providesApi e_svc_cratewynd_read e_api_receipt
+%% @dl evidence "systems.json"
+%% @dl edge consume-receipt consumesApi
+%% @dl evidence "systems.json"
+e_svc_cofferbay -->|"calls"| e_api_receipt
+%% @dl rel provide-stock providesApi e_svc_cratewynd_read e_api_stock
+%% @dl evidence "systems.json"
+%% @dl edge consume-stock consumesApi
+%% @dl evidence "systems.json"
+e_svc_junthoist -->|"calls"| e_api_stock
+%% @dl rel provide-issue providesApi e_svc_junthoist_read e_api_issue
+%% @dl evidence "systems.json"
+%% @dl edge consume-issue consumesApi
+%% @dl evidence "systems.json"
+e_svc_gaugerill -->|"calls"| e_api_issue
+%% @dl rel provide-measure providesApi e_svc_gaugerill_read e_api_measure
+%% @dl evidence "systems.json"
+%% @dl edge consume-measure consumesApi
+%% @dl evidence "systems.json"
+e_svc_sealquay -->|"calls"| e_api_measure
+%% @dl rel provide-result providesApi e_svc_sealquay_read e_api_result
+%% @dl evidence "systems.json"
+%% @dl edge consume-result consumesApi
+%% @dl evidence "systems.json"
+e_svc_junthoist -->|"calls"| e_api_result
+%% @dl rel provide-cost providesApi e_svc_sealquay_read e_api_cost
+%% @dl evidence "systems.json"
+%% @dl edge consume-cost consumesApi
+%% @dl evidence "systems.json"
+e_svc_cofferbay -->|"calls"| e_api_cost
+%% @dl rel provide-clearance providesApi e_svc_sealquay_read e_api_clearance
+%% @dl evidence "systems.json"
+%% @dl edge consume-clearance consumesApi
+%% @dl evidence "systems.json"
+e_svc_handtarn -->|"calls"| e_api_clearance
+%% @dl rel provide-history providesApi e_svc_junthoist_read e_api_history
+%% @dl evidence "systems.json"
+%% @dl edge consume-history consumesApi
+%% @dl evidence "systems.json"
+e_svc_testmere -->|"calls"| e_api_history
+%% @dl rel provide-flight providesApi e_svc_testmere_read e_api_flight
+%% @dl evidence "systems.json"
+%% @dl edge consume-flight consumesApi
+%% @dl evidence "systems.json"
+e_svc_handtarn -->|"calls"| e_api_flight
+%% @dl rel provide-delivery providesApi e_svc_handtarn_read e_api_delivery
+%% @dl evidence "systems.json"
+%% @dl edge consume-delivery consumesApi
+%% @dl evidence "systems.json"
+e_svc_cofferbay -->|"calls"| e_api_delivery
+%% @dl rel provide-fleet providesApi e_svc_handtarn_read e_api_fleet
+%% @dl evidence "systems.json"
+%% @dl edge consume-fleet consumesApi
+%% @dl evidence "systems.json"
+e_svc_hushspar -->|"calls"| e_api_fleet
+%% @dl rel provide-case providesApi e_svc_hushspar_read e_api_case
+%% @dl evidence "systems.json"
+%% @dl edge consume-case consumesApi
+%% @dl evidence "systems.json"
+e_svc_rivetloch -->|"calls"| e_api_case
+%% @dl rel provide-spares providesApi e_svc_hushspar_read e_api_spares
+%% @dl evidence "systems.json"
+%% @dl edge consume-spares consumesApi
+%% @dl evidence "systems.json"
+e_svc_vanefold -->|"calls"| e_api_spares
+%% @dl rel provide-reserve providesApi e_svc_vanefold_read e_api_reserve
+%% @dl evidence "systems.json"
+%% @dl edge consume-reserve consumesApi
+%% @dl evidence "systems.json"
+e_svc_rivetloch -->|"calls"| e_api_reserve
+%% @dl rel provide-stop providesApi e_svc_cratewynd_read e_api_stop
+%% @dl evidence "systems.json"
+%% @dl edge consume-stop consumesApi
+%% @dl evidence "systems.json"
+e_svc_vanefold -->|"calls"| e_api_stop
+%% @dl rel provide-change providesApi e_svc_rivetloch_read e_api_change
+%% @dl evidence "systems.json"
+%% @dl edge consume-change consumesApi
+%% @dl evidence "systems.json"
+e_svc_velltine -->|"calls"| e_api_change
+%% @dl rel provide-rework providesApi e_svc_rivetloch_read e_api_rework
+%% @dl evidence "systems.json"
+%% @dl edge consume-rework consumesApi
+%% @dl evidence "systems.json"
+e_svc_junthoist -->|"calls"| e_api_rework
+%% @dl rel provide-retrofit providesApi e_svc_rivetloch_read e_api_retrofit
+%% @dl evidence "systems.json"
+%% @dl edge consume-retrofit consumesApi
+%% @dl evidence "systems.json"
+e_svc_hushspar -->|"calls"| e_api_retrofit
+%% @dl rel provide-ack providesApi e_svc_hushspar_read e_api_ack
+%% @dl evidence "systems.json"
+%% @dl edge consume-ack consumesApi
+%% @dl evidence "systems.json"
+e_svc_rivetloch -->|"calls"| e_api_ack
+%% @dl rel provide-credit providesApi e_svc_cofferbay_read e_api_credit
+%% @dl evidence "systems.json"
+%% @dl edge consume-credit consumesApi
+%% @dl evidence "systems.json"
+e_svc_lotveil -->|"calls"| e_api_credit
+%% @dl rel provide-maintenance providesApi e_svc_junthoist_read e_api_maintenance
+%% @dl evidence "systems.json"
+%% @dl edge consume-maintenance consumesApi
+%% @dl evidence "systems.json"
+e_svc_hushspar -->|"calls"| e_api_maintenance
+%% @dl rel own-repo-book ownedBy e_repo_book e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-yarnspire ownedBy e_sys_yarnspire e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-yarnspire ownedBy e_svc_yarnspire e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-yarnspire operatedBy e_svc_yarnspire e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-yarnspire-read ownedBy e_svc_yarnspire_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-yarnspire-read operatedBy e_svc_yarnspire_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-host-draftrill ownedBy e_host_draftrill e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-host-draftrill operatedBy e_host_draftrill e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-store-intent ownedBy e_store_intent e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-velltine ownedBy e_sys_velltine e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-velltine ownedBy e_svc_velltine e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-velltine operatedBy e_svc_velltine e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-velltine-read ownedBy e_svc_velltine_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-velltine-read operatedBy e_svc_velltine_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-store-drawings ownedBy e_store_drawings e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-arcweft ownedBy e_sys_arcweft e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-arcweft ownedBy e_svc_arcweft e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-arcweft operatedBy e_svc_arcweft e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-arcweft-read ownedBy e_svc_arcweft_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-arcweft-read operatedBy e_svc_arcweft_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-host-awnrack ownedBy e_host_awnrack e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-host-awnrack operatedBy e_host_awnrack e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-jigmere ownedBy e_sys_jigmere e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-jigmere ownedBy e_svc_jigmere e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-jigmere operatedBy e_svc_jigmere e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-jigmere-read ownedBy e_svc_jigmere_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-jigmere-read operatedBy e_svc_jigmere_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-host-toolwick ownedBy e_host_toolwick e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-host-toolwick operatedBy e_host_toolwick e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-store-methods ownedBy e_store_methods e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-pinfen ownedBy e_sys_pinfen e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-pinfen ownedBy e_svc_pinfen e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-pinfen operatedBy e_svc_pinfen e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-pinfen-read ownedBy e_svc_pinfen_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-pinfen-read operatedBy e_svc_pinfen_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-store-tooling ownedBy e_store_tooling e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-lotveil ownedBy e_sys_lotveil e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-lotveil ownedBy e_svc_lotveil e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-lotveil operatedBy e_svc_lotveil e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-lotveil-read ownedBy e_svc_lotveil_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-lotveil-read operatedBy e_svc_lotveil_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-host-bidkeep ownedBy e_host_bidkeep e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-host-bidkeep operatedBy e_host_bidkeep e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-store-bids ownedBy e_store_bids e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-cofferbay ownedBy e_sys_cofferbay e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-cofferbay ownedBy e_svc_cofferbay e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-cofferbay operatedBy e_svc_cofferbay e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-cofferbay-read ownedBy e_svc_cofferbay_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-cofferbay-read operatedBy e_svc_cofferbay_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-host-coinloom ownedBy e_host_coinloom e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-host-coinloom operatedBy e_host_coinloom e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-store-ledger ownedBy e_store_ledger e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-cratewynd ownedBy e_sys_cratewynd e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-cratewynd ownedBy e_svc_cratewynd e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-cratewynd operatedBy e_svc_cratewynd e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-cratewynd-read ownedBy e_svc_cratewynd_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-cratewynd-read operatedBy e_svc_cratewynd_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-host-baynest ownedBy e_host_baynest e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-host-baynest operatedBy e_host_baynest e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-store-inventory ownedBy e_store_inventory e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-junthoist ownedBy e_sys_junthoist e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-junthoist ownedBy e_svc_junthoist e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-junthoist operatedBy e_svc_junthoist e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-junthoist-read ownedBy e_svc_junthoist_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-junthoist-read operatedBy e_svc_junthoist_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-host-cellwin ownedBy e_host_cellwin e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-host-cellwin operatedBy e_host_cellwin e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-store-builds ownedBy e_store_builds e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-gaugerill ownedBy e_sys_gaugerill e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-gaugerill ownedBy e_svc_gaugerill e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-gaugerill operatedBy e_svc_gaugerill e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-gaugerill-read ownedBy e_svc_gaugerill_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-gaugerill-read operatedBy e_svc_gaugerill_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-store-gauges ownedBy e_store_gauges e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-sealquay ownedBy e_sys_sealquay e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-sealquay ownedBy e_svc_sealquay e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-sealquay operatedBy e_svc_sealquay e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-sealquay-read ownedBy e_svc_sealquay_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-sealquay-read operatedBy e_svc_sealquay_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-host-sealbank ownedBy e_host_sealbank e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-host-sealbank operatedBy e_host_sealbank e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-store-quality ownedBy e_store_quality e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-testmere ownedBy e_sys_testmere e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-testmere ownedBy e_svc_testmere e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-testmere operatedBy e_svc_testmere e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-testmere-read ownedBy e_svc_testmere_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-testmere-read operatedBy e_svc_testmere_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-host-skyfold ownedBy e_host_skyfold e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-host-skyfold operatedBy e_host_skyfold e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-handtarn ownedBy e_sys_handtarn e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-handtarn ownedBy e_svc_handtarn e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-handtarn operatedBy e_svc_handtarn e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-handtarn-read ownedBy e_svc_handtarn_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-handtarn-read operatedBy e_svc_handtarn_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-host-quaylog ownedBy e_host_quaylog e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-host-quaylog operatedBy e_host_quaylog e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-store-custody ownedBy e_store_custody e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-hushspar ownedBy e_sys_hushspar e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-hushspar ownedBy e_svc_hushspar e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-hushspar operatedBy e_svc_hushspar e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-hushspar-read ownedBy e_svc_hushspar_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-hushspar-read operatedBy e_svc_hushspar_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-store-fleet ownedBy e_store_fleet e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-vanefold ownedBy e_sys_vanefold e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-vanefold ownedBy e_svc_vanefold e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-vanefold operatedBy e_svc_vanefold e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-vanefold-read ownedBy e_svc_vanefold_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-vanefold-read operatedBy e_svc_vanefold_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-sys-rivetloch ownedBy e_sys_rivetloch e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-rivetloch ownedBy e_svc_rivetloch e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-rivetloch operatedBy e_svc_rivetloch e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-svc-rivetloch-read ownedBy e_svc_rivetloch_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel run-by-svc-rivetloch-read operatedBy e_svc_rivetloch_read e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-needs ownedBy e_api_needs e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-proof ownedBy e_api_proof e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-failed ownedBy e_api_failed e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-release ownedBy e_api_release e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-list ownedBy e_api_list e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-tools ownedBy e_api_tools e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-pilot ownedBy e_api_pilot e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-return ownedBy e_api_return e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-route ownedBy e_api_route e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-demand ownedBy e_api_demand e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-budget ownedBy e_api_budget e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-offer ownedBy e_api_offer e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-order ownedBy e_api_order e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-receipt ownedBy e_api_receipt e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-stock ownedBy e_api_stock e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-issue ownedBy e_api_issue e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-measure ownedBy e_api_measure e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-result ownedBy e_api_result e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-cost ownedBy e_api_cost e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-clearance ownedBy e_api_clearance e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-history ownedBy e_api_history e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-flight ownedBy e_api_flight e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-delivery ownedBy e_api_delivery e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-fleet ownedBy e_api_fleet e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-case ownedBy e_api_case e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-spares ownedBy e_api_spares e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-reserve ownedBy e_api_reserve e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-stop ownedBy e_api_stop e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-change ownedBy e_api_change e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-rework ownedBy e_api_rework e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-retrofit ownedBy e_api_retrofit e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-ack ownedBy e_api_ack e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-credit ownedBy e_api_credit e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl rel own-api-maintenance ownedBy e_api_maintenance e_actor_buyer
+%% @dl evidence "systems.json"
+%% @dl view plant archi-deployment
+%% @dl draw e_repo_book
+%% @dl draw e_actor_owner
+%% @dl draw e_actor_buyer
+%% @dl draw e_sys_yarnspire
+%% @dl draw e_svc_yarnspire
+%% @dl draw e_svc_yarnspire_read
+%% @dl draw e_host_draftrill
+%% @dl draw e_store_intent
+%% @dl draw e_sys_velltine
+%% @dl draw e_svc_velltine
+%% @dl draw e_svc_velltine_read
+%% @dl draw e_store_drawings
+%% @dl draw e_sys_arcweft
+%% @dl draw e_svc_arcweft
+%% @dl draw e_svc_arcweft_read
+%% @dl draw e_host_awnrack
+%% @dl draw e_sys_jigmere
+%% @dl draw e_svc_jigmere
+%% @dl draw e_svc_jigmere_read
+%% @dl draw e_host_toolwick
+%% @dl draw e_store_methods
+%% @dl draw e_sys_pinfen
+%% @dl draw e_svc_pinfen
+%% @dl draw e_svc_pinfen_read
+%% @dl draw e_store_tooling
+%% @dl draw e_sys_lotveil
+%% @dl draw e_svc_lotveil
+%% @dl draw e_svc_lotveil_read
+%% @dl draw e_host_bidkeep
+%% @dl draw e_store_bids
+%% @dl draw e_sys_cofferbay
+%% @dl draw e_svc_cofferbay
+%% @dl draw e_svc_cofferbay_read
+%% @dl draw e_host_coinloom
+%% @dl draw e_store_ledger
+%% @dl draw e_sys_cratewynd
+%% @dl draw e_svc_cratewynd
+%% @dl draw e_svc_cratewynd_read
+%% @dl draw e_host_baynest
+%% @dl draw e_store_inventory
+%% @dl draw e_sys_junthoist
+%% @dl draw e_svc_junthoist
+%% @dl draw e_svc_junthoist_read
+%% @dl draw e_host_cellwin
+%% @dl draw e_store_builds
+%% @dl draw e_sys_gaugerill
+%% @dl draw e_svc_gaugerill
+%% @dl draw e_svc_gaugerill_read
+%% @dl draw e_store_gauges
+%% @dl draw e_sys_sealquay
+%% @dl draw e_svc_sealquay
+%% @dl draw e_svc_sealquay_read
+%% @dl draw e_host_sealbank
+%% @dl draw e_store_quality
+%% @dl draw e_sys_testmere
+%% @dl draw e_svc_testmere
+%% @dl draw e_svc_testmere_read
+%% @dl draw e_host_skyfold
+%% @dl draw e_sys_handtarn
+%% @dl draw e_svc_handtarn
+%% @dl draw e_svc_handtarn_read
+%% @dl draw e_host_quaylog
+%% @dl draw e_store_custody
+%% @dl draw e_sys_hushspar
+%% @dl draw e_svc_hushspar
+%% @dl draw e_svc_hushspar_read
+%% @dl draw e_store_fleet
+%% @dl draw e_sys_vanefold
+%% @dl draw e_svc_vanefold
+%% @dl draw e_svc_vanefold_read
+%% @dl draw e_sys_rivetloch
+%% @dl draw e_svc_rivetloch
+%% @dl draw e_svc_rivetloch_read
+%% @dl draw e_api_needs
+%% @dl draw e_api_proof
+%% @dl draw e_api_failed
+%% @dl draw e_api_release
+%% @dl draw e_api_list
+%% @dl draw e_api_tools
+%% @dl draw e_api_pilot
+%% @dl draw e_api_return
+%% @dl draw e_api_route
+%% @dl draw e_api_demand
+%% @dl draw e_api_budget
+%% @dl draw e_api_offer
+%% @dl draw e_api_order
+%% @dl draw e_api_receipt
+%% @dl draw e_api_stock
+%% @dl draw e_api_issue
+%% @dl draw e_api_measure
+%% @dl draw e_api_result
+%% @dl draw e_api_cost
+%% @dl draw e_api_clearance
+%% @dl draw e_api_history
+%% @dl draw e_api_flight
+%% @dl draw e_api_delivery
+%% @dl draw e_api_fleet
+%% @dl draw e_api_case
+%% @dl draw e_api_spares
+%% @dl draw e_api_reserve
+%% @dl draw e_api_stop
+%% @dl draw e_api_change
+%% @dl draw e_api_rework
+%% @dl draw e_api_retrofit
+%% @dl draw e_api_ack
+%% @dl draw e_api_credit
+%% @dl draw e_api_maintenance

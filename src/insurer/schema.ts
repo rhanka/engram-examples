@@ -20,7 +20,7 @@ function shape(record: object, keys: string) {
   assert.deepEqual(Object.keys(record).sort(), keys.split(" ").sort())
   for (const value of Object.values(record)) if (typeof value === "string") assert(value.trim(), "blank name or role")
 }
-export function validateScene(scene: SeedScene | Scene) {
+export function validateScene(scene: SeedScene | Scene, root = "Party") {
   shape(scene, "id container classes relations")
   const classes = new Map(scene.classes.map(c => [c.name, c]))
   assert.equal(classes.size, scene.classes.length)
@@ -66,7 +66,7 @@ export function validateScene(scene: SeedScene | Scene) {
     anchors.delete(key)
   }
   assert.equal(anchors.size, 0, "missing FK anchor")
-  const seen = new Set(["Party"])
+  const seen = new Set([root])
   for (const key of seen) for (const { from, to } of scene.relations) {
     if (key === from.class) seen.add(to.class)
     if (key === to.class) seen.add(from.class)
@@ -84,19 +84,20 @@ export function corePolicy(scene: Scene) {
   return core
 }
 
-export function erdProfile(scene: Scene, fingerprint: string, revision: string) {
+export function erdProfile(scene: SeedScene, fingerprint: string, revision: string,
+                           prefix = "b.", entry = "insurer-logical-model.erd.json") {
   return {
     format: "engram.erd-profile/0.1.0",
-    source: { entry: "insurer-logical-model.erd.json", fingerprint, documentId: scene.id, revision },
+    source: { entry, fingerprint, documentId: scene.id, revision },
     entities: scene.classes.map(({ name, fields }) => ({
-      entity: "b.data." + name, name, columns: fields.map(f => ({
-        column: "b.data." + name + "." + f.name, name: f.name, datatype: f.type, nullable: f.nullable,
-      })), keys: [{ key: "pk", primary: true, columns: ["b.data." + name + "." + fields.find(f => f.pk)!.name] }],
+      entity: prefix + "data." + name, name, columns: fields.map(f => ({
+        column: prefix + "data." + name + "." + f.name, name: f.name, datatype: f.type, nullable: f.nullable,
+      })), keys: [{ key: "pk", primary: true, columns: [prefix + "data." + name + "." + fields.find(f => f.pk)!.name] }],
     })),
     foreignKeys: scene.relations.map(({ name, from, to }) => ({
-      foreignKey: "b.fk." + from.class + "." + from.role, name,
-      from: { entity: "b.data." + from.class, columns: ["b.data." + from.class + "." + from.role] },
-      to: { entity: "b.data." + to.class, key: "pk" },
+      foreignKey: prefix + "fk." + from.class + "." + from.role, name,
+      from: { entity: prefix + "data." + from.class, columns: [prefix + "data." + from.class + "." + from.role] },
+      to: { entity: prefix + "data." + to.class, key: "pk" },
     })),
   }
 }

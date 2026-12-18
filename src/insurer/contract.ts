@@ -94,7 +94,8 @@ export function verify(files: Files) {
     entryBytes = Math.max(entryBytes, bytes)
   }
   const { nodes, edges } = JSON.parse(get("extraction"))
-  const transactions = ["transfer", "claims", "billing"].reduce((sum, id) => {
+  const tables = m.modelId === "veyrill-nine" ? ["production","support","purchasing"] : ["transfer", "claims", "billing"]
+  const transactions = tables.reduce((sum, id) => {
     const rows = Object.entries(JSON.parse(get(id)))
     return sum + rows.reduce((count, [name, value]) => {
       if (Array.isArray(value)) return count + value.length

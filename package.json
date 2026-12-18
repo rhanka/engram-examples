@@ -15,7 +15,11 @@
     "build:pages": "npm run build && node dist/scripts/build-pages.js",
     "fetch": "npm run build && node dist/scripts/fetch-corpus.js",
     "check": "npm run build && node dist/scripts/check-corpus.js",
-    "refresh": "npm run fetch && npm run check"
+    "refresh": "npm run fetch && npm run check",
+    "airframe:build": "npm run build && node dist/scripts/examples.js airframe",
+    "airframe:evaluate": "npm run build && node dist/scripts/examples.js evaluate",
+    "examples:build": "npm run build && node dist/scripts/examples.js build",
+    "examples:check": "npm run build && node dist/scripts/examples.js check"
   },
   "exports": {
     ".": "./dist/index.js",
