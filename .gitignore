@@ -32,3 +32,8 @@ coverage/
 
 # GH Pages build output
 docs/
+
+# Local review material and interrupted fixture tests
+/.tmp/
+/.insurer-build-*/
+/.examples-deny-list

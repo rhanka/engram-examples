@@ -1,4 +1,10 @@
-# Public Domain Mystery Sagas Pack
+# Engram examples
+
+- [Mystery sagas pack](#public-domain-mystery-sagas-pack) includes five public-domain series and the existing GitHub Pages studio.
+- [Synthetic insurer](insurer/) follows a book transfer with two ERD sizes and 13 scored cases. The [data](insurer/LICENSES.md) is CC0-1.0.
+- Synthetic aircraft programme (coming in lot 2).
+
+## Public Domain Mystery Sagas Pack
 
 Open corpus pack for Graphify ontology and LLM-wiki UATs.
 

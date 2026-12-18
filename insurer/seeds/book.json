@@ -1,0 +1,26 @@
+{
+  "transfer": {
+    "id": "b.transfer.fenroost", "sourcePortfolioId": "b.book.clayhollow",
+    "targetPortfolioId": "b.book.loftwater", "cutoffAt": "2044-07-01T00:00:00",
+    "approver": "Nerri Oltane", "district": "Fenroost", "expectedCount": 12
+  },
+  "start": "2044-01-01T00:00:00", "expiry": "2045-01-01T00:00:00",
+  "products": {
+    "benchwing": {"edition":"BW2","designer":"Velquill Mutual","wording":"kit-2","risk":"kit","covers":["theft"],"deductible":5000},
+    "glazewick": {"edition":"GW4","designer":"Dorswynn Cover","wording":"shop-4","risk":"workshop","covers":["fire","transit"],"deductible":10000},
+    "emberloft": {"edition":"EL5","designer":"Velquill Mutual","wording":"shop-5","risk":"workshop","covers":["fire"],"deductible":25000},
+    "caskflight": {"edition":"CF1","designer":"Dorswynn Cover","wording":"kiln-1","risk":"travelling kiln","covers":["fire"],"deductible":20000}
+  },
+  "cohorts": {
+    "benchwing": {"target":"benchwing","approved":true,"consentNeeded":false,"policies":["cove","bay","tarn","elm"]},
+    "glazewick": {"target":"emberloft","approved":true,"consentNeeded":true,"policies":["wren","finch","rook","tern","gull","kite"]},
+    "caskflight": {"target":null,"approved":false,"consentNeeded":false,"policies":["mill","vale"]}
+  },
+  "consents": {"wren":"2044-06-20","finch":"2044-06-21","rook":"2044-06-22"},
+  "losses": [
+    {"id":"b.claim.late","occurredAt":"2044-06-28T12:00:00","reportedAt":"2044-07-03T09:00:00"},
+    {"id":"b.claim.fresh","occurredAt":"2044-07-02T12:00:00","reportedAt":"2044-07-03T10:00:00"}
+  ],
+  "assessed":160000, "shareDenominator":5,
+  "receipt":{"id":"b.payment.split","amount":12000}, "invoices":{"b.invoice.first":7000,"b.invoice.second":5000}
+}

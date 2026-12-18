@@ -1,0 +1,101 @@
+[
+  {
+    "id": "B01",
+    "decision": "same",
+    "selected": [
+      "b.prod.benchwing"
+    ],
+    "explanation": "The Satchel Day sales card and Benchwing schedule share edition, designer and wording mark."
+  },
+  {
+    "id": "B02",
+    "decision": "overlap",
+    "selected": [
+      "b.prod.emberloft"
+    ],
+    "explanation": "Similar workshop cover. Different transit scope and deductible require a reviewed replacement mapping."
+  },
+  {
+    "id": "B03",
+    "decision": "distinct",
+    "selected": [],
+    "explanation": "Neither candidate accepts travelling kilns. Keep a mapping with no destination and retain the contracts."
+  },
+  {
+    "id": "B04",
+    "decision": "same",
+    "selected": [
+      "b.proc.reportloss"
+    ],
+    "explanation": "“Open a mishap” and “Record first loss” both create a Claim from an initial call and issue a claim mark."
+  },
+  {
+    "id": "B05",
+    "decision": "variant",
+    "selected": [
+      "b.proc.bind"
+    ],
+    "explanation": "The seller binds on broker authority before payment. The buyer requires a cleared deposit first, allocated when billed. Preserve both control orders."
+  },
+  {
+    "id": "B06",
+    "decision": "distinct",
+    "selected": [],
+    "explanation": "Duplicate policy functions, separate installations and different writing rights. Link the planned migration without merging installations."
+  },
+  {
+    "id": "B07",
+    "decision": "same",
+    "selected": [
+      "b.app.claybind"
+    ],
+    "explanation": "The service desk alias points to the policy writer's installation mark. The other installation reads frozen transfer rows."
+  },
+  {
+    "id": "B08",
+    "decision": "attach",
+    "selected": [
+      "b.proc.quote"
+    ],
+    "explanation": "Tollivern writes an offered Quote. Only Bindwillow signs the Agreement in this buyer flow."
+  },
+  {
+    "id": "B09",
+    "decision": "attach",
+    "selected": [
+      "b.proc.consent",
+      "b.proc.lossnotice"
+    ],
+    "explanation": "It records delivery of consent requests and claim acknowledgements. It never approves a settlement."
+  },
+  {
+    "id": "B10",
+    "decision": "defer",
+    "selected": [],
+    "explanation": "“Adjustment desk” alone could mean changing policy terms or assessing a loss. A record type or event is missing."
+  },
+  {
+    "id": "B11",
+    "decision": "attach",
+    "selected": [
+      "b.proc.assess"
+    ],
+    "explanation": "The same desk now has a write trace on ClaimLine.assessed. The term version is unchanged."
+  },
+  {
+    "id": "B12",
+    "decision": "select",
+    "selected": [
+      "b.ver.wren4"
+    ],
+    "explanation": "The incident precedes cutover. Report time and current application ownership do not move the loss."
+  },
+  {
+    "id": "B13",
+    "decision": "select",
+    "selected": [
+      "b.ver.wren5"
+    ],
+    "explanation": "An incident exactly at cutover uses the new interval. Term selection precedes the cover decision."
+  }
+]
