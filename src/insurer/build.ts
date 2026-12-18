@@ -4,7 +4,7 @@ import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs"
 import { dirname, join } from "node:path"
 import { generateBook } from "./book.js"
 import { digest, scan, verify, type Files, type Manifest } from "./contract.js"
-import { corePolicy, erdProfile, validateScene, type Scene } from "./schema.js"
+import { corePolicy, erdProfile, validateScene, type Scene, type SeedScene, type SubjectArea } from "./schema.js"
 import { graph, type Systems } from "./graph.js"
 import { importer, type Emit } from "./importer.js"
 import { projectViews } from "./views.js"
@@ -31,22 +31,24 @@ function loadInputs() {
 export function build(): Files {
   const { seeds, seedDigest, seedBytes, approved } = loadInputs()
   const schema = "insurer-logical-model.erd.json"
-  const scene: Scene = JSON.parse(seeds[schema])
+  const seed: SeedScene = JSON.parse(seeds[schema])
+  const areas: Record<string, SubjectArea> = JSON.parse(seeds["subject-areas.json"])
+  assert.equal(Object.keys(areas).length, seed.classes.length)
+  const scene: Scene = {
+    ...seed, classes: seed.classes.map(c => ({ ...c, subjectArea: areas[c.name] })),
+  }
   validateScene(scene)
   const fields = scene.classes.flatMap(c => c.fields)
   assert.deepEqual([scene.classes.length, fields.length, scene.relations.length, fields.filter(f => f.fk && f.nullable).length,
     fields.filter(f => f.type.startsWith("enum(")).length], [40,408,82,25,67])
-  const areas = JSON.parse(seeds["subject-areas.json"])
-  const allowed = ["party","product","policy","billing","claims","distribution","portfolio-transfer"]
-  assert.equal(Object.keys(areas).length, 40)
-  assert(scene.classes.every(c => allowed.includes(areas[c.name])))
   const book = generateBook(JSON.parse(seeds["book.json"]))
   validateBook(book)
   const cases = makeCases(JSON.parse(seeds["cases.json"]), JSON.parse(seeds["evidence.json"]), book)
   const systems: Systems = JSON.parse(seeds["systems.json"])
   const promises = JSON.parse(seeds["promises.json"])
   const model = graph(scene, book, cases, promises, systems)
-  const pin = { modelId: scene.id, release: "1.0.0", schemaDigest: digest(seeds[schema]) }
+  const schemaText = JSON.stringify(scene, null, 2) + "\n"
+  const pin = { modelId: scene.id, release: "1.0.0", schemaDigest: digest(schemaText) }
   const views = projectViews(model, scene, JSON.parse(seeds["views.json"]), pin)
   const files: Files = {}
   const manifest: Manifest = { format: "loomyard/1", digestEncoding: "sha256-hex", ...pin, seedDigest, seedBytes,
@@ -57,7 +59,7 @@ export function build(): Files {
     manifest.files[id] = { path, bytes: Buffer.byteLength(text), digest: digest(text), purpose }
     files[path] = text
   }
-  emit("schema", schema, "Full logical model", seeds[schema])
+  emit("schema", schema, "Full logical model", schemaText)
   const core = corePolicy(scene)
   emit("core", "core-policy.erd.json", "Core policy model", core)
   emit("areas", "subject-areas.json", "Subject area by class name", areas)

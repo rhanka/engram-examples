@@ -1,10 +1,10 @@
 import { readFileSync } from "node:fs"
 import { expect, test } from "vitest"
-import { validateScene, type Scene } from "../src/insurer/schema.js"
+import { validateScene, type SeedScene } from "../src/insurer/schema.js"
 import { checkMove, allocate, versionAt } from "../src/insurer/book.js"
 import { verifyAsset, scan } from "../src/insurer/contract.js"
 
-function scene(): Scene {
+function scene(): SeedScene {
   return JSON.parse(readFileSync("insurer/seeds/insurer-logical-model.erd.json", "utf8"))
 }
 
