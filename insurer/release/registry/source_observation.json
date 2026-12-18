@@ -1,0 +1,1 @@
+[{"type":"Observation","id":"b.obs.lateloss","label":"Transit theft","evidence":"cases.json#B12","observed":true},{"type":"Observation","id":"b.obs.boundary","label":"Cutover incident","evidence":"cases.json#B13","observed":true}]

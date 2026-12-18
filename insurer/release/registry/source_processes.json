@@ -1,0 +1,1 @@
+[{"type":"Process","id":"b.obs.opennotice","label":"Open a mishap","evidence":"cases.json#B04","observed":true,"sourceMark":"initial call / claim mark"},{"type":"Process","id":"b.obs.fastbind","label":"Seller bind","evidence":"cases.json#B05","observed":true}]

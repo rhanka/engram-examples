@@ -1,0 +1,16 @@
+{
+  "transfer-review":["Which replacements are on hold?","layered","data.TransferItem","driver.continuity goal.complete constraint.consent cap.review proc.mapping proc.evidence proc.decide proc.submit app.loftbridge app.loftbridge.write host.mireloom data.ProductMapping data.Document","schema areas transfer cases"],
+  "loss-review":["Which terms applied at loss time?","layered","proc.route","cap.notify proc.reportloss proc.lossnotice proc.checkcover app.ashnotice data.PolicyVersion data.Claim data.ClaimLine","schema transfer claims"],
+  "collections":["Where is a receipt allocated?","layered","proc.allocate","proc.receive proc.clear cap.receive app.tillroost data.Payment data.PaymentAllocation","schema billing"],
+  "underwriting":["Who can bind an offer?","layered","proc.bind","proc.quote proc.refer cap.underwrite role.underwriter data.Quote data.Agreement","schema"],
+  "retention":["When is disposal blocked?","layered","proc.hold","cap.retain role.archivist proc.expiry proc.dispose app.letterkiln data.Document","schema"],
+  "reinsurance":["How is the share recovered?","layered","proc.recover","cap.recover proc.paid proc.match app.reedshare data.Cession data.JournalEntry","schema claims"],
+  "submission":["Who writes destination terms?","application","api.submit","app.loftbridge app.loftbridge.read host.mireloom store.moves msg.Move app.bindwillow.write app.bindwillow store.terms host.loftdock data.PolicyVersion","systems transfer"],
+  "legacy":["Where can an old term be read?","application","api.prior","app.claybind.read host.claypost store.oldterms msg.Terms app.ashnotice.write host.ashbank store.claims data.PolicyVersion","systems claims"],
+  "consent":["Who supplies proof?","application","api.consent","app.letterkiln.read host.inkbank store.letters msg.Proof app.loftbridge.write host.mireloom store.moves","systems"],
+  "cash":["Which service posts the receipt?","application","api.cash","app.tillroost.read store.receipts host.coinfall msg.Receipt app.sumhollow.write store.ledger host.reedbank","systems billing"],
+  "transfer-data":["Where do the two anchors lead?","data","data.TransferItem","data.PolicyVersion data.ProductMapping data.PortfolioTransfer data.Document","schema areas transfer"],
+  "policy-data":["What identifies a policy?","data","data.Policy","data.Agreement data.Quote data.PolicyVersion data.PolicyRole data.PartyRole data.Portfolio","core areas"],
+  "claims-data":["Which claim line has a reserve?","data","data.Claim","data.PolicyVersion data.ClaimLine data.Reserve data.Settlement data.Coverage","schema areas claims"],
+  "billing-data":["How do invoices and payments meet?","data","data.Invoice","data.Payment data.PaymentAllocation data.InvoiceLine data.Premium","schema areas billing"]
+}

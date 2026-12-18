@@ -7,6 +7,8 @@
   "license": "MIT",
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "insurer:build": "npm run build && node dist/scripts/insurer.js build",
+    "insurer:evaluate": "npm run build && node dist/scripts/insurer.js evaluate",
     "test": "vitest run",
     "graphify:deepen": "npm run build && node dist/scripts/deepen-graphify-semantic.js",
     "graphify:descriptions": "npm run build && node dist/scripts/generate-graphify-descriptions.js",

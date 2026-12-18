@@ -1,0 +1,21 @@
+{
+  "b.obs.satchel": {"origin":"sales card","edition":"BW2","designer":"Velquill Mutual","wording":"kit-2","risk":"kit"},
+  "b.obs.opennotice": {"origin":"call log","trigger":"initial call","record":"Claim","result":"claim mark"},
+  "b.proc.reportloss": {"origin":"claims guide","trigger":"initial call","record":"Claim","result":"claim mark"},
+  "b.proc.settle": {"origin":"claims guide","record":"Settlement","trigger":"offer accepted","result":"payment mark"},
+  "b.obs.fastbind": {"origin":"seller controls","record":"Agreement","order":["authority","bind","deposit"]},
+  "b.proc.bind": {"origin":"buyer controls","record":"Agreement","order":["authority","deposit","bind"]},
+  "b.app.claybind": {"origin":"seller roster","installation":"claypost-writer","writes":["PolicyVersion"]},
+  "b.app.bindwillow": {"origin":"buyer roster","installation":"loftwater-writer","writes":["Agreement","PolicyVersion"]},
+  "b.app.clayindex": {"origin":"extract register","installation":"claypost-reader","reads":["Portfolio"]},
+  "b.obs.claydesk": {"origin":"service ticket","installation":"claypost-writer"},
+  "b.app.tollivern": {"origin":"offer trace","writes":["Quote"]},
+  "b.proc.quote": {"origin":"rating guide","record":"Quote"},
+  "b.app.letterkiln": {"origin":"outbox","writes":["Communication.consent","Communication.acknowledgement"]},
+  "b.proc.consent": {"origin":"correspondence guide","record":"Communication.consent"},
+  "b.proc.lossnotice": {"origin":"claim guide","record":"Communication.acknowledgement"},
+  "b.obs.adjustdesk": {"origin":"desk roster","recordedAt":"2044-07-03T08:00:00"},
+  "b.obs.adjusttrace": {"origin":"desk log","recordedAt":"2044-07-03T09:00:00","writes":["ClaimLine.assessed"]},
+  "b.proc.change": {"origin":"policy guide","record":"PolicyVersion"},
+  "b.proc.assess": {"origin":"claim guide","record":"ClaimLine.assessed"}
+}
