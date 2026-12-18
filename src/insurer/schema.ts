@@ -2,10 +2,16 @@ import assert from "node:assert/strict"
 
 type Field = { name: string, type: string, pk: boolean, nullable: boolean, fk: null | { class: string, field: string } }
 type End = { class: string, role: string, cardinality: string }
-export type Scene = {
-  id: string, container: string, classes: { name: string, fields: Field[] }[],
+const subjectAreas = ["party", "product", "policy", "billing", "claims", "distribution", "portfolio-transfer"] as const
+export type SubjectArea = typeof subjectAreas[number]
+type Entity = { name: string, fields: Field[] }
+type Model<T> = {
+  id: string, container: string, classes: T[],
   relations: { name: string, roleLabel: string, from: End, to: End }[]
 }
+export type SeedScene = Model<Entity>
+export type Scene = Model<Entity & { subjectArea: SubjectArea }>
+
 const unique = ["Policy.quoteId", "PolicyVersion.previousVersionId", "TransferItem.targetVersionId", "JournalEntry.reversalOfId"]
 const required = ["ProductCoverage.productId", "PolicyVersion.policyId", "PolicyRole.versionId",
   "Coverage.versionId", "InvoiceLine.invoiceId", "TransferItem.transferId"]
@@ -14,13 +20,16 @@ function shape(record: object, keys: string) {
   assert.deepEqual(Object.keys(record).sort(), keys.split(" ").sort())
   for (const value of Object.values(record)) if (typeof value === "string") assert(value.trim(), "blank name or role")
 }
-export function validateScene(scene: Scene) {
+export function validateScene(scene: SeedScene | Scene) {
   shape(scene, "id container classes relations")
   const classes = new Map(scene.classes.map(c => [c.name, c]))
   assert.equal(classes.size, scene.classes.length)
   const anchors = new Map<string, Field>()
-  for (const { name, fields } of classes.values()) {
-    shape(classes.get(name)!, "name fields")
+  const hasAreas = scene.classes.some(c => Object.hasOwn(c, "subjectArea"))
+  for (const entity of classes.values()) {
+    const { name, fields } = entity
+    shape(entity, hasAreas ? "name fields subjectArea" : "name fields")
+    if ("subjectArea" in entity) assert(subjectAreas.some(area => area === entity.subjectArea), "invalid subject area")
     assert(fields.length >= 8 && fields.length <= 17, "field limit")
     assert.equal(new Set(fields.map(f => f.name)).size, fields.length)
     assert.equal(fields.filter(f => f.pk).length, 1)

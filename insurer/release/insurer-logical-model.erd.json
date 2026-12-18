@@ -81,7 +81,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "party"
     },
     {
       "name": "Person",
@@ -152,7 +153,8 @@
           "fk": null,
           "nullable": false
         }
-      ]
+      ],
+      "subjectArea": "party"
     },
     {
       "name": "Organisation",
@@ -233,7 +235,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "party"
     },
     {
       "name": "PartyRole",
@@ -304,7 +307,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "party"
     },
     {
       "name": "Address",
@@ -379,7 +383,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "party"
     },
     {
       "name": "Location",
@@ -457,7 +462,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "party"
     },
     {
       "name": "RiskObject",
@@ -538,7 +544,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "policy"
     },
     {
       "name": "Workshop",
@@ -616,7 +623,8 @@
           "fk": null,
           "nullable": false
         }
-      ]
+      ],
+      "subjectArea": "policy"
     },
     {
       "name": "MobileKit",
@@ -687,7 +695,8 @@
           "fk": null,
           "nullable": false
         }
-      ]
+      ],
+      "subjectArea": "policy"
     },
     {
       "name": "Intermediary",
@@ -761,7 +770,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "distribution"
     },
     {
       "name": "DistributionChannel",
@@ -832,7 +842,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "distribution"
     },
     {
       "name": "Product",
@@ -917,7 +928,8 @@
           "fk": null,
           "nullable": false
         }
-      ]
+      ],
+      "subjectArea": "product"
     },
     {
       "name": "CoverageDefinition",
@@ -992,7 +1004,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "product"
     },
     {
       "name": "ProductCoverage",
@@ -1080,7 +1093,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "product"
     },
     {
       "name": "Quote",
@@ -1198,7 +1212,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "distribution"
     },
     {
       "name": "Agreement",
@@ -1279,7 +1294,8 @@
           "fk": null,
           "nullable": false
         }
-      ]
+      ],
+      "subjectArea": "policy"
     },
     {
       "name": "Policy",
@@ -1356,7 +1372,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "policy"
     },
     {
       "name": "ReinsuranceTreaty",
@@ -1427,7 +1444,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "policy"
     },
     {
       "name": "PolicyVersion",
@@ -1521,7 +1539,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "policy"
     },
     {
       "name": "PolicyRole",
@@ -1595,7 +1614,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "policy"
     },
     {
       "name": "Coverage",
@@ -1672,7 +1692,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "policy"
     },
     {
       "name": "CoverageLimit",
@@ -1743,7 +1764,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "policy"
     },
     {
       "name": "Deductible",
@@ -1814,7 +1836,8 @@
           "fk": null,
           "nullable": false
         }
-      ]
+      ],
+      "subjectArea": "policy"
     },
     {
       "name": "Premium",
@@ -1913,7 +1936,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "billing"
     },
     {
       "name": "Invoice",
@@ -1991,7 +2015,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "billing"
     },
     {
       "name": "InvoiceLine",
@@ -2072,7 +2097,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "billing"
     },
     {
       "name": "Payment",
@@ -2150,7 +2176,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "billing"
     },
     {
       "name": "PaymentAllocation",
@@ -2227,7 +2254,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "billing"
     },
     {
       "name": "Claim",
@@ -2325,7 +2353,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "claims"
     },
     {
       "name": "ClaimLine",
@@ -2413,7 +2442,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "claims"
     },
     {
       "name": "Reserve",
@@ -2491,7 +2521,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "claims"
     },
     {
       "name": "Settlement",
@@ -2579,7 +2610,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "claims"
     },
     {
       "name": "Cession",
@@ -2660,7 +2692,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "claims"
     },
     {
       "name": "Document",
@@ -2758,7 +2791,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "party"
     },
     {
       "name": "Communication",
@@ -2849,7 +2883,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "party"
     },
     {
       "name": "Portfolio",
@@ -2920,7 +2955,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "portfolio-transfer"
     },
     {
       "name": "PortfolioTransfer",
@@ -3011,7 +3047,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "portfolio-transfer"
     },
     {
       "name": "ProductMapping",
@@ -3098,7 +3135,8 @@
           "fk": null,
           "nullable": false
         }
-      ]
+      ],
+      "subjectArea": "portfolio-transfer"
     },
     {
       "name": "TransferItem",
@@ -3188,7 +3226,8 @@
           "fk": null,
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "portfolio-transfer"
     },
     {
       "name": "JournalEntry",
@@ -3302,7 +3341,8 @@
           },
           "nullable": true
         }
-      ]
+      ],
+      "subjectArea": "billing"
     }
   ],
   "relations": [

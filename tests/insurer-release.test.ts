@@ -6,16 +6,42 @@ import { validateScene, type Scene } from "../src/insurer/schema.js"
 import { verify, digest, scan, limits, checkLimits } from "../src/insurer/contract.js"
 
 const files = build()
+const allowed = ["party", "product", "policy", "billing", "claims", "distribution", "portfolio-transfer"]
 function read<T>(path: string): T { return JSON.parse(files[path]) }
+
+test.each(["insurer-logical-model.erd.json", "core-policy.erd.json"])(
+  "%s carries a valid subjectArea matching the sidecar on every class", path => {
+    const areas = read<Record<string, string>>("subject-areas.json")
+    for (const { name, subjectArea } of read<Scene>(path).classes) {
+      expect(allowed, name).toContain(subjectArea)
+      expect(subjectArea, name).toBe(areas[name])
+    }
+  },
+)
+
+test("the full scene preserves the seed except for class subjectArea", () => {
+  const path = "insurer-logical-model.erd.json"
+  const full = read<Scene>(path)
+  const classes = full.classes.map(({ subjectArea, ...entity }) => entity)
+  expect(JSON.stringify({ ...full, classes }, null, 2) + "\n").toBe(readFileSync(join("insurer/seeds", path), "utf8"))
+})
+
+test("scene validation rejects partial or unknown subject areas", () => {
+  const core = read<Scene>("core-policy.erd.json")
+  const first = core.classes[0]
+  const { subjectArea, ...unclassified } = first
+  expect(() => validateScene({ ...core, classes: [unclassified, ...core.classes.slice(1)] })).toThrow(/subjectArea/)
+  Object.assign(first, { subjectArea: "other" })
+  expect(() => validateScene(core)).toThrow(/invalid subject area/)
+})
 
 test("measured reference and closed policy graph with sidecar coverage", () => {
   const full = read<Scene>("insurer-logical-model.erd.json")
   const core = read<Scene>("core-policy.erd.json")
   const areas = read<Record<string,string>>("subject-areas.json")
+  expect(areas).toEqual(JSON.parse(readFileSync("insurer/seeds/subject-areas.json", "utf8")))
   expect(Object.keys(areas).sort()).toEqual(full.classes.map(c => c.name).sort())
-  expect(new Set(Object.values(areas))).toEqual(new Set([
-    "party", "product", "policy", "billing", "claims", "distribution", "portfolio-transfer",
-  ]))
+  expect(new Set(Object.values(areas))).toEqual(new Set(allowed))
   for (const scene of [full, core]) {
     validateScene(scene)
     expect(Object.keys(scene).sort()).toEqual(["classes", "container", "id", "relations"])
