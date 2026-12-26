@@ -1,0 +1,3510 @@
+{
+  "id": "veyrill-nine",
+  "container": "Ulvaryn Airframes",
+  "classes": [
+    {
+      "name": "Requirement",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(open,allocated,reopened)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "operator",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "station",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "loadN",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "retentionMs",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "capturedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "priority",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "source",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "LoadCase",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(trial,passed,failed)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "requirementId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Requirement",
+            "field": "id"
+          }
+        },
+        {
+          "name": "caseName",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "peakN",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "margin",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "solver",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "testedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "report",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Concept",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(candidate,chosen,rejected)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "loadCaseId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "LoadCase",
+            "field": "id"
+          }
+        },
+        {
+          "name": "sketch",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "massMg",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "clearance",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "material",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "engineer",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "ranking",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Drawing",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(draft,approved,superseded)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "conceptId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Concept",
+            "field": "id"
+          }
+        },
+        {
+          "name": "revision",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "offsetMicrons",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "firstSerial",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "lastSerial",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "signedBy",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "approvedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Part",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(planned,released,withdrawn)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "drawingId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Drawing",
+            "field": "id"
+          }
+        },
+        {
+          "name": "mark",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "finish",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "supplier",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "specification",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "traceCode",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "unitMass",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "EngineeringList",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(working,frozen)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "drawingId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Drawing",
+            "field": "id"
+          }
+        },
+        {
+          "name": "partId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Part",
+            "field": "id"
+          }
+        },
+        {
+          "name": "quantity",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "position",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "releasedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "configuration",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "author",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Kit",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(planned,ready,issued)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "engineeringListId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "EngineeringList",
+            "field": "id"
+          }
+        },
+        {
+          "name": "serialRange",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "fasteners",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "station",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "packedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "packet",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "planner",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Tool",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(ready,locked,expired)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "kitId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Kit",
+            "field": "id"
+          }
+        },
+        {
+          "name": "station",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "vendor",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "gaugeMark",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "checkedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "dueAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "keeper",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Route",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(trial,released,revoked)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "kitId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Kit",
+            "field": "id"
+          }
+        },
+        {
+          "name": "toolId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Tool",
+            "field": "id"
+          }
+        },
+        {
+          "name": "drawingId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Drawing",
+            "field": "id"
+          }
+        },
+        {
+          "name": "firstSerial",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "lastSerial",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "packet",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "effective",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "PilotFit",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(pending,signed,returned)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "routeId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Route",
+            "field": "id"
+          }
+        },
+        {
+          "name": "trialPacket",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "operator",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "deviation",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "signature",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "timestamp",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "testStand",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Forecast",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(provisional,funded)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "partId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Part",
+            "field": "id"
+          }
+        },
+        {
+          "name": "quantity",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "dueAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "currency",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "ceiling",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "planner",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "leadDays",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Supplier",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(pending,qualified,suspended)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "partId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Part",
+            "field": "id"
+          }
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "auditMark",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "reviewedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "certificate",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "auditor",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "expiry",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Bid",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(open,awarded,declined)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "supplierId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Supplier",
+            "field": "id"
+          }
+        },
+        {
+          "name": "forecastId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Forecast",
+            "field": "id"
+          }
+        },
+        {
+          "name": "quantity",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "unitCost",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "dueAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "buyer",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "offerMark",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "PurchaseLine",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(placed,received,cancelled)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "bidId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Bid",
+            "field": "id"
+          }
+        },
+        {
+          "name": "partId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Part",
+            "field": "id"
+          }
+        },
+        {
+          "name": "supplierId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Supplier",
+            "field": "id"
+          }
+        },
+        {
+          "name": "ordered",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "unitCost",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "requestedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "buyer",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Receipt",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(accepted,quarantined)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "purchaseLineId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "PurchaseLine",
+            "field": "id"
+          }
+        },
+        {
+          "name": "batch",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "received",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "depot",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "scannedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "seal",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "clerk",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "InvoiceLine",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(blocked,released,paid)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "receiptId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Receipt",
+            "field": "id"
+          }
+        },
+        {
+          "name": "purchaseLineId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "PurchaseLine",
+            "field": "id"
+          }
+        },
+        {
+          "name": "invoiced",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "paid",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "disputed",
+          "type": "bool",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "released",
+          "type": "bool",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "currency",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Stock",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(usable,stopped,exhausted)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "receiptId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Receipt",
+            "field": "id"
+          }
+        },
+        {
+          "name": "batch",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "unused",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "bin",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "stopped",
+          "type": "bool",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "reason",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "countedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Shipset",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(planned,installed,complete)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "kitId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Kit",
+            "field": "id"
+          }
+        },
+        {
+          "name": "serial",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "plant",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "line",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "startedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "buildMark",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "foreman",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "WorkOrder",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(queued,active,closed)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "shipsetId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Shipset",
+            "field": "id"
+          }
+        },
+        {
+          "name": "routeId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Route",
+            "field": "id"
+          }
+        },
+        {
+          "name": "stockId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Stock",
+            "field": "id"
+          }
+        },
+        {
+          "name": "step",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "plant",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "dueAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "assignee",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Fit",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(initial,rework,removed)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "workOrderId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "WorkOrder",
+            "field": "id"
+          }
+        },
+        {
+          "name": "serial",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "step",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "attempt",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "partId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Part",
+            "field": "id"
+          }
+        },
+        {
+          "name": "fittedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "cached",
+          "type": "bool",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Measurement",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(fresh,cached,verified)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "fitId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Fit",
+            "field": "id"
+          }
+        },
+        {
+          "name": "toolId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Tool",
+            "field": "id"
+          }
+        },
+        {
+          "name": "microns",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "tolerance",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "measuredAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "probe",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "technician",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Inspection",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(accepted,hold,reinspect)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "measurementId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Measurement",
+            "field": "id"
+          }
+        },
+        {
+          "name": "fitId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Fit",
+            "field": "id"
+          }
+        },
+        {
+          "name": "hold",
+          "type": "bool",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "inspector",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "disposition",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "checkedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "signoff",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Discrepancy",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(reported,concession,repaired)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "inspectionId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Inspection",
+            "field": "id"
+          }
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "severity",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "reporter",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "openedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "remedy",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "owner",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Posting",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(pending,posted,reversed)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "inspectionId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Inspection",
+            "field": "id"
+          }
+        },
+        {
+          "name": "amount",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "account",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "currency",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "postedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "labourMinutes",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "eventMark",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "BuildRecord",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(assembling,locked)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "shipsetId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Shipset",
+            "field": "id"
+          }
+        },
+        {
+          "name": "fitId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Fit",
+            "field": "id"
+          }
+        },
+        {
+          "name": "inspectionId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Inspection",
+            "field": "id"
+          }
+        },
+        {
+          "name": "postingId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Posting",
+            "field": "id"
+          }
+        },
+        {
+          "name": "drawingId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Drawing",
+            "field": "id"
+          }
+        },
+        {
+          "name": "sealedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "seal",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Trial",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(scheduled,pass,fail)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "buildRecordId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "BuildRecord",
+            "field": "id"
+          }
+        },
+        {
+          "name": "testKind",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "pilot",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "condition",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "findings",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "loggedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "runMark",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Acceptance",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(offered,accepted,held)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "trialId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Trial",
+            "field": "id"
+          }
+        },
+        {
+          "name": "buildRecordId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "BuildRecord",
+            "field": "id"
+          }
+        },
+        {
+          "name": "operator",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "signedBy",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "acceptedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "certificate",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "remarks",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Delivery",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(scheduled,transferred)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "acceptanceId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Acceptance",
+            "field": "id"
+          }
+        },
+        {
+          "name": "shipsetId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Shipset",
+            "field": "id"
+          }
+        },
+        {
+          "name": "operator",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "custodyMark",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "place",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "dispatcher",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Milestone",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(due,billed,cleared)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "deliveryId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Delivery",
+            "field": "id"
+          }
+        },
+        {
+          "name": "amount",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "currency",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "billedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "payer",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "reference",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "terms",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "ServiceCase",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(open,assessed,closed)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "deliveryId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Delivery",
+            "field": "id"
+          }
+        },
+        {
+          "name": "serial",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "operator",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "report",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "mechanic",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "priority",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "FleetCheck",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(requested,observed,cleared)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "serviceCaseId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "ServiceCase",
+            "field": "id"
+          }
+        },
+        {
+          "name": "shipsetId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Shipset",
+            "field": "id"
+          }
+        },
+        {
+          "name": "observedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "finding",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "witness",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "location",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "exposureHours",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Spare",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(free,reserved,consumed)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "stockId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Stock",
+            "field": "id"
+          }
+        },
+        {
+          "name": "fleetCheckId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "FleetCheck",
+            "field": "id"
+          }
+        },
+        {
+          "name": "quantity",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "depot",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "reservedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "requester",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "expiry",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Change",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(proposed,approved,rejected)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "serviceCaseId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "ServiceCase",
+            "field": "id"
+          }
+        },
+        {
+          "name": "drawingId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Drawing",
+            "field": "id"
+          }
+        },
+        {
+          "name": "risk",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "chair",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "action",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "approvedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "estimate",
+          "type": "int",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Task",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(plant,retrofit,complete)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "changeId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Change",
+            "field": "id"
+          }
+        },
+        {
+          "name": "workOrderId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "WorkOrder",
+            "field": "id"
+          }
+        },
+        {
+          "name": "spareId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Spare",
+            "field": "id"
+          }
+        },
+        {
+          "name": "serial",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "routeId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Route",
+            "field": "id"
+          }
+        },
+        {
+          "name": "closed",
+          "type": "bool",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "assignedTo",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Maintenance",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(pending,verified)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "taskId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Task",
+            "field": "id"
+          }
+        },
+        {
+          "name": "fitId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Fit",
+            "field": "id"
+          }
+        },
+        {
+          "name": "inspectionId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Inspection",
+            "field": "id"
+          }
+        },
+        {
+          "name": "serial",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "witness",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "verifiedAt",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "entryMark",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    },
+    {
+      "name": "Acknowledgement",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "pk": true,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "status",
+          "type": "enum(awaited,signed,declined)",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "maintenanceId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Maintenance",
+            "field": "id"
+          }
+        },
+        {
+          "name": "taskId",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": {
+            "class": "Task",
+            "field": "id"
+          }
+        },
+        {
+          "name": "operator",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "signature",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "reference",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        },
+        {
+          "name": "channel",
+          "type": "string",
+          "pk": false,
+          "nullable": false,
+          "fk": null
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "name": "LoadCase_requirementId",
+      "roleLabel": "references Requirement",
+      "from": {
+        "class": "LoadCase",
+        "role": "requirementId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Requirement",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Concept_loadCaseId",
+      "roleLabel": "references LoadCase",
+      "from": {
+        "class": "Concept",
+        "role": "loadCaseId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "LoadCase",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Drawing_conceptId",
+      "roleLabel": "references Concept",
+      "from": {
+        "class": "Drawing",
+        "role": "conceptId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Concept",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Part_drawingId",
+      "roleLabel": "references Drawing",
+      "from": {
+        "class": "Part",
+        "role": "drawingId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Drawing",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "EngineeringList_drawingId",
+      "roleLabel": "references Drawing",
+      "from": {
+        "class": "EngineeringList",
+        "role": "drawingId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Drawing",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "EngineeringList_partId",
+      "roleLabel": "references Part",
+      "from": {
+        "class": "EngineeringList",
+        "role": "partId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Part",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Kit_engineeringListId",
+      "roleLabel": "references EngineeringList",
+      "from": {
+        "class": "Kit",
+        "role": "engineeringListId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "EngineeringList",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Tool_kitId",
+      "roleLabel": "references Kit",
+      "from": {
+        "class": "Tool",
+        "role": "kitId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Kit",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Route_kitId",
+      "roleLabel": "references Kit",
+      "from": {
+        "class": "Route",
+        "role": "kitId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Kit",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Route_toolId",
+      "roleLabel": "references Tool",
+      "from": {
+        "class": "Route",
+        "role": "toolId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Tool",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Route_drawingId",
+      "roleLabel": "references Drawing",
+      "from": {
+        "class": "Route",
+        "role": "drawingId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Drawing",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "PilotFit_routeId",
+      "roleLabel": "references Route",
+      "from": {
+        "class": "PilotFit",
+        "role": "routeId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Route",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Forecast_partId",
+      "roleLabel": "references Part",
+      "from": {
+        "class": "Forecast",
+        "role": "partId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Part",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Supplier_partId",
+      "roleLabel": "references Part",
+      "from": {
+        "class": "Supplier",
+        "role": "partId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Part",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Bid_supplierId",
+      "roleLabel": "references Supplier",
+      "from": {
+        "class": "Bid",
+        "role": "supplierId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Supplier",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Bid_forecastId",
+      "roleLabel": "references Forecast",
+      "from": {
+        "class": "Bid",
+        "role": "forecastId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Forecast",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "PurchaseLine_bidId",
+      "roleLabel": "references Bid",
+      "from": {
+        "class": "PurchaseLine",
+        "role": "bidId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Bid",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "PurchaseLine_partId",
+      "roleLabel": "references Part",
+      "from": {
+        "class": "PurchaseLine",
+        "role": "partId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Part",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "PurchaseLine_supplierId",
+      "roleLabel": "references Supplier",
+      "from": {
+        "class": "PurchaseLine",
+        "role": "supplierId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Supplier",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Receipt_purchaseLineId",
+      "roleLabel": "references PurchaseLine",
+      "from": {
+        "class": "Receipt",
+        "role": "purchaseLineId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "PurchaseLine",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "InvoiceLine_receiptId",
+      "roleLabel": "references Receipt",
+      "from": {
+        "class": "InvoiceLine",
+        "role": "receiptId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Receipt",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "InvoiceLine_purchaseLineId",
+      "roleLabel": "references PurchaseLine",
+      "from": {
+        "class": "InvoiceLine",
+        "role": "purchaseLineId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "PurchaseLine",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Stock_receiptId",
+      "roleLabel": "references Receipt",
+      "from": {
+        "class": "Stock",
+        "role": "receiptId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Receipt",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Shipset_kitId",
+      "roleLabel": "references Kit",
+      "from": {
+        "class": "Shipset",
+        "role": "kitId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Kit",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "WorkOrder_shipsetId",
+      "roleLabel": "references Shipset",
+      "from": {
+        "class": "WorkOrder",
+        "role": "shipsetId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Shipset",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "WorkOrder_routeId",
+      "roleLabel": "references Route",
+      "from": {
+        "class": "WorkOrder",
+        "role": "routeId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Route",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "WorkOrder_stockId",
+      "roleLabel": "references Stock",
+      "from": {
+        "class": "WorkOrder",
+        "role": "stockId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Stock",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Fit_workOrderId",
+      "roleLabel": "references WorkOrder",
+      "from": {
+        "class": "Fit",
+        "role": "workOrderId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "WorkOrder",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Fit_partId",
+      "roleLabel": "references Part",
+      "from": {
+        "class": "Fit",
+        "role": "partId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Part",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Measurement_fitId",
+      "roleLabel": "references Fit",
+      "from": {
+        "class": "Measurement",
+        "role": "fitId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Fit",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Measurement_toolId",
+      "roleLabel": "references Tool",
+      "from": {
+        "class": "Measurement",
+        "role": "toolId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Tool",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Inspection_measurementId",
+      "roleLabel": "references Measurement",
+      "from": {
+        "class": "Inspection",
+        "role": "measurementId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Measurement",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Inspection_fitId",
+      "roleLabel": "references Fit",
+      "from": {
+        "class": "Inspection",
+        "role": "fitId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Fit",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Discrepancy_inspectionId",
+      "roleLabel": "references Inspection",
+      "from": {
+        "class": "Discrepancy",
+        "role": "inspectionId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Inspection",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Posting_inspectionId",
+      "roleLabel": "references Inspection",
+      "from": {
+        "class": "Posting",
+        "role": "inspectionId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Inspection",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "BuildRecord_shipsetId",
+      "roleLabel": "references Shipset",
+      "from": {
+        "class": "BuildRecord",
+        "role": "shipsetId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Shipset",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "BuildRecord_fitId",
+      "roleLabel": "references Fit",
+      "from": {
+        "class": "BuildRecord",
+        "role": "fitId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Fit",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "BuildRecord_inspectionId",
+      "roleLabel": "references Inspection",
+      "from": {
+        "class": "BuildRecord",
+        "role": "inspectionId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Inspection",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "BuildRecord_postingId",
+      "roleLabel": "references Posting",
+      "from": {
+        "class": "BuildRecord",
+        "role": "postingId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Posting",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "BuildRecord_drawingId",
+      "roleLabel": "references Drawing",
+      "from": {
+        "class": "BuildRecord",
+        "role": "drawingId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Drawing",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Trial_buildRecordId",
+      "roleLabel": "references BuildRecord",
+      "from": {
+        "class": "Trial",
+        "role": "buildRecordId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "BuildRecord",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Acceptance_trialId",
+      "roleLabel": "references Trial",
+      "from": {
+        "class": "Acceptance",
+        "role": "trialId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Trial",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Acceptance_buildRecordId",
+      "roleLabel": "references BuildRecord",
+      "from": {
+        "class": "Acceptance",
+        "role": "buildRecordId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "BuildRecord",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Delivery_acceptanceId",
+      "roleLabel": "references Acceptance",
+      "from": {
+        "class": "Delivery",
+        "role": "acceptanceId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Acceptance",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Delivery_shipsetId",
+      "roleLabel": "references Shipset",
+      "from": {
+        "class": "Delivery",
+        "role": "shipsetId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Shipset",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Milestone_deliveryId",
+      "roleLabel": "references Delivery",
+      "from": {
+        "class": "Milestone",
+        "role": "deliveryId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Delivery",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "ServiceCase_deliveryId",
+      "roleLabel": "references Delivery",
+      "from": {
+        "class": "ServiceCase",
+        "role": "deliveryId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Delivery",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "FleetCheck_serviceCaseId",
+      "roleLabel": "references ServiceCase",
+      "from": {
+        "class": "FleetCheck",
+        "role": "serviceCaseId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "ServiceCase",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "FleetCheck_shipsetId",
+      "roleLabel": "references Shipset",
+      "from": {
+        "class": "FleetCheck",
+        "role": "shipsetId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Shipset",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Spare_stockId",
+      "roleLabel": "references Stock",
+      "from": {
+        "class": "Spare",
+        "role": "stockId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Stock",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Spare_fleetCheckId",
+      "roleLabel": "references FleetCheck",
+      "from": {
+        "class": "Spare",
+        "role": "fleetCheckId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "FleetCheck",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Change_serviceCaseId",
+      "roleLabel": "references ServiceCase",
+      "from": {
+        "class": "Change",
+        "role": "serviceCaseId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "ServiceCase",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Change_drawingId",
+      "roleLabel": "references Drawing",
+      "from": {
+        "class": "Change",
+        "role": "drawingId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Drawing",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Task_changeId",
+      "roleLabel": "references Change",
+      "from": {
+        "class": "Task",
+        "role": "changeId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Change",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Task_workOrderId",
+      "roleLabel": "references WorkOrder",
+      "from": {
+        "class": "Task",
+        "role": "workOrderId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "WorkOrder",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Task_spareId",
+      "roleLabel": "references Spare",
+      "from": {
+        "class": "Task",
+        "role": "spareId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Spare",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Task_routeId",
+      "roleLabel": "references Route",
+      "from": {
+        "class": "Task",
+        "role": "routeId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Route",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Maintenance_taskId",
+      "roleLabel": "references Task",
+      "from": {
+        "class": "Maintenance",
+        "role": "taskId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Task",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Maintenance_fitId",
+      "roleLabel": "references Fit",
+      "from": {
+        "class": "Maintenance",
+        "role": "fitId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Fit",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Maintenance_inspectionId",
+      "roleLabel": "references Inspection",
+      "from": {
+        "class": "Maintenance",
+        "role": "inspectionId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Inspection",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Acknowledgement_maintenanceId",
+      "roleLabel": "references Maintenance",
+      "from": {
+        "class": "Acknowledgement",
+        "role": "maintenanceId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Maintenance",
+        "role": "id",
+        "cardinality": "1"
+      }
+    },
+    {
+      "name": "Acknowledgement_taskId",
+      "roleLabel": "references Task",
+      "from": {
+        "class": "Acknowledgement",
+        "role": "taskId",
+        "cardinality": "0..n"
+      },
+      "to": {
+        "class": "Task",
+        "role": "id",
+        "cardinality": "1"
+      }
+    }
+  ]
+}

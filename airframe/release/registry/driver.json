@@ -1,0 +1,1 @@
+[{"type":"Driver","id":"a.driver.safety","label":"Latch retention","evidence":"systems.json"},{"type":"Driver","id":"a.driver.cadence","label":"Island supply windows","evidence":"systems.json"},{"type":"Driver","id":"a.driver.trust","label":"Custody assurance","evidence":"systems.json"},{"type":"Driver","id":"a.driver.cost","label":"Fitting costs","evidence":"systems.json"}]

@@ -1,0 +1,82 @@
+{
+  "offer": {
+    "label":"Offer viable cover", "trigger":"Loss study filed", "exception":"Return edition for repricing",
+    "capabilities":{
+      "experience":["Study loss experience","analyst","Driftabacus",["lossstudy","Read loss history","Claim","ClaimLine"],["segment","Group by risk","ClaimLine","RiskObject"],["trend","Check trend","RiskObject","Product"]],
+      "wording":["Define the offer","designer","Emberwrit",["scopeoffer","Choose scope","Product","CoverageDefinition"],["terms","Set exclusions","CoverageDefinition","CoverageDefinition"],["combine","Combine terms","CoverageDefinition","ProductCoverage"]],
+      "pricing":["Release a tariff","actuary","Ratebloom",["base","Set base rate","ProductCoverage","ProductCoverage"],["stress","Test difficult risk","RiskObject","Quote"],["publish","Release edition","Quote","Product"]]
+    }
+  },
+  "reach": {
+    "label":"Reach an eligible buyer", "trigger":"Member applies", "exception":"Refer authority gap",
+    "capabilities":{
+      "identify":["Identify members","registrar","Quillport",["register","Register applicant","Address","Party"],["person","Verify person","Party","Person"],["firm","Verify firm","Party","Organisation"]],
+      "mandate":["Check authority","broker","Vowbirch",["roles","Assign role","Party","PartyRole"],["appoint","Appoint agent","PartyRole","Intermediary"],["ceiling","Check ceiling","Intermediary","PartyRole"]],
+      "channel":["Open distribution","channel-lead","Quillport",["territory","Confirm district","Address","DistributionChannel"],["channel","Open channel","Organisation","DistributionChannel"],["invite","Invite buyer","DistributionChannel","Communication"]]
+    }
+  },
+  "price": {
+    "label":"Give a firm price", "trigger":"Offer requested", "exception":"Rerate expired quote",
+    "capabilities":{
+      "locate":["Locate risk","surveyor","Thymebar",["address","Confirm address","Party","Address"],["locate","Locate site","Address","Location"],["risk","Register object","Location","RiskObject"]],
+      "value":["Value property","surveyor","Tollivern",["workshop","Inspect workshop","RiskObject","Workshop"],["kit","Check kit","RiskObject","MobileKit"],["value","Confirm value","RiskObject","RiskObject"]],
+      "underwrite":["Underwrite offer","underwriter","Tollivern",["quote","Rate quote","RiskObject","Quote"],["refer","Review exception","Quote","Quote"],["bind","Bind offer","Quote","Agreement"]]
+    }
+  },
+  "maintain": {
+    "label":"Keep the promise current","trigger":"Signature received","exception":"Reject overlapping terms",
+    "capabilities":{
+      "issue":["Issue policy","issuer","Bindwillow",["sign","Sign agreement","Quote","Agreement"],["issue","Issue policy","Agreement","Policy"],["version","Record version","Policy","PolicyVersion"]],
+      "protect":["Set protection","issuer","Bindwillow",["holder","Record holder","PolicyVersion","PolicyRole"],["cover","Attach cover","ProductCoverage","Coverage"],["limit","Set limit","Coverage","CoverageLimit"]],
+      "amend":["Amend terms","policy-clerk","Claybind",["deduct","Set deductible","Coverage","Deductible"],["change","Change terms","PolicyVersion","PolicyVersion"],["renew","Renew or reinstate","Policy","PolicyVersion"]]
+    }
+  },
+  "collect": {
+    "label":"Collect the right amount","trigger":"Cover attaches","exception":"Suspend unmatched cash",
+    "capabilities":{
+      "charge":["Raise charges","biller","Duebriar",["premium","Rate premium","Coverage","Premium"],["bill","Issue invoice","Premium","Invoice"],["line","Post instalment","Invoice","InvoiceLine"]],
+      "receive":["Clear funds","cashier","Tillroost",["receive","Log receipt","Party","Payment"],["clear","Clear funds","Payment","Payment"],["allocate","Allocate cash","Payment","PaymentAllocation"]],
+      "arrears":["Resolve arrears","biller","Duebriar",["reverse","Reverse return","Payment","PaymentAllocation"],["age","Age debt","Invoice","Invoice"],["remind","Escalate debt","Invoice","Communication"]]
+    }
+  },
+  "loss": {
+    "label":"Make good a loss","trigger":"Initial call","exception":"Queue until both term stores respond",
+    "capabilities":{
+      "notify":["Receive notice","intake-clerk","Ashnotice",["reportloss","Record first loss","PartyRole","Claim"],["lossnotice","Acknowledge claim","Claim","Communication"],["route","Find loss-time terms","PolicyVersion","Claim"]],
+      "estimate":["Estimate damages","adjuster","Ashnotice",["checkcover","Verify cover","Coverage","ClaimLine"],["assess","Assess loss","ClaimLine","ClaimLine"],["reserve","Adjust reserve","ClaimLine","Reserve"]],
+      "indemnify":["Pay agreed loss","paymaster","Payoutfern",["settle","Approve settlement","ClaimLine","Settlement"],["payout","Pay member","Settlement","Settlement"],["release","Release reserve","Settlement","Reserve"]]
+    }
+  },
+  "share": {
+    "label":"Share severe losses","trigger":"Large exposure flagged","exception":"Hold uncovered excess",
+    "capabilities":{
+      "treaty":["Check capacity","treaty-lead","Reedshare",["dates","Check dates","Agreement","ReinsuranceTreaty"],["layer","Test attachment","CoverageLimit","ReinsuranceTreaty"],["capacity","Verify capacity","ReinsuranceTreaty","Document"]],
+      "cede":["Cede exposure","treaty-lead","Reedshare",["assign","Assign treaty","ReinsuranceTreaty","Cession"],["share","Calculate share","Coverage","Cession"],["declare","Report exposure","Cession","Communication"]],
+      "recover":["Recover loss","controller","Reedshare",["paid","Verify payout","Settlement","Cession"],["recover","Calculate recovery","Cession","JournalEntry"],["match","Match return","JournalEntry","Document"]]
+    }
+  },
+  "balance": {
+    "label":"Balance and reprice","trigger":"Books close","exception":"Escalate imbalance",
+    "capabilities":{
+      "post":["Post journals","accountant","Sumhollow",["debit","Post charges","InvoiceLine","JournalEntry"],["credit","Post receipts","PaymentAllocation","JournalEntry"],["postloss","Post losses","Settlement","JournalEntry"]],
+      "control":["Reconcile balances","controller","Sumhollow",["cash","Reconcile cash","Payment","JournalEntry"],["claims","Reconcile claims","Reserve","JournalEntry"],["balance","Check trial balance","JournalEntry","Document"]],
+      "adequacy":["Review adequacy","actuary","Driftabacus",["develop","Develop estimates","ClaimLine","Document"],["adequacy","Test rates","Premium","Document"],["recommend","Recommend tariff","Document","Communication"]]
+    }
+  },
+  "explain": {
+    "label":"Explain a decision","trigger":"Ruling filed","exception":"Hold disposal during review",
+    "capabilities":{
+      "record":["Keep evidence","archivist","Letterkiln",["record","File ruling","PolicyVersion","Document"],["stamp","Stamp revision","Document","Document"],["deliver","Deliver notice","Document","Communication"]],
+      "respond":["Handle requests","member-advocate","Letterkiln",["consent","Request consent","Document","Communication"],["complaint","Log complaint","Communication","Document"],["access","Grant access","Document","Communication"]],
+      "retain":["Control retention","archivist","Letterkiln",["expiry","Calculate expiry","Document","Document"],["hold","Apply review hold","Document","Document"],["dispose","Approve disposal","Document","Document"]]
+    }
+  },
+  "move": {
+    "label":"Move a book safely","trigger":"Purchase agreed","exception":"Refer changed target to Nerri Oltane",
+    "capabilities":{
+      "scope":["Freeze population","transfer-clerk","Clayindex",["freeze","Freeze book","PolicyVersion","Portfolio"],["scope","Scope transfer","Portfolio","PortfolioTransfer"],["count","Count policies","PortfolioTransfer","TransferItem"]],
+      "review":["Review replacements","transfer-owner","Loftbridge",["mapping","Check product ruling","Product","ProductMapping"],["evidence","Check consent","Document","TransferItem"],["decide","Decide transfer","ProductMapping","TransferItem"]],
+      "move":["Complete transfer","transfer-owner","Loftbridge",["submit","Submit accepted terms","TransferItem","PolicyVersion"],["confirm","Record acknowledgement","PolicyVersion","TransferItem"],["reconcile","Reconcile books","TransferItem","PortfolioTransfer"]]
+    }
+  }
+}

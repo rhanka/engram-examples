@@ -1,0 +1,10 @@
+{
+  "book.json": "04aa9078f393ae3b1a2866166c5fb423c2dbead9051dec648c2536e5ec9059f5",
+  "cases.json": "8da69d2ff2fca0e67321c73e82afb85ab7326b9b86fda0ac1b80fa03e57e071c",
+  "evidence.json": "77d9e2127ac4ad527729f1adcfd9072514026add1d71f0ff0d599db5f9be1dfb",
+  "insurer-logical-model.erd.json": "e6657f9411a8047fc513455877884ad9e5af767b2fb05da79aa4112121fcd051",
+  "promises.json": "d572b7142ee12280a1a827b24eb607c1b7ad0ff37bb7a02e4421c957232b4012",
+  "subject-areas.json": "9072694980e9123f0995e2f53db5803d5fbc7e74333e3279c1a4c293c63a0ac4",
+  "systems.json": "fda9a5cb3f7f528c708b8c3233b0be04d2edfdd6528310bba04683e1ad30f116",
+  "views.json": "4362dc606d35b495650d4b7177ba4c588196bc3654e6bb7dc80e7c1c9fc33436"
+}

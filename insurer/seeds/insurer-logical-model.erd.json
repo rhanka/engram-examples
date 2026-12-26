@@ -1,0 +1,4458 @@
+{
+  "id": "velquill-book",
+  "container": "Velquill Mutual",
+  "classes": [
+    {
+      "name": "Party",
+      "fields": [
+        {
+          "name": "partyId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "partyKind",
+          "type": "enum(person,organisation)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "displayName",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "mailingAddressId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Address",
+            "field": "addressId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "preferredContact",
+          "type": "enum(letter,voice,inbox,none)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "contactWindow",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "recordState",
+          "type": "enum(active,restricted,closed)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "registeredAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "mergedIntoId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Party",
+            "field": "partyId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "closedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Person",
+      "fields": [
+        {
+          "name": "partyId",
+          "type": "bigint",
+          "pk": true,
+          "fk": {
+            "class": "Party",
+            "field": "partyId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "givenName",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "familyName",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "chosenName",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "birthDate",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "identityCheck",
+          "type": "enum(waiting,verified,expired)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "checkedOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "renewalDue",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "needsAssistance",
+          "type": "boolean",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "Organisation",
+      "fields": [
+        {
+          "name": "partyId",
+          "type": "bigint",
+          "pk": true,
+          "fk": {
+            "class": "Party",
+            "field": "partyId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "registeredName",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "tradingName",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "formationDate",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "legalForm",
+          "type": "enum(collective,partnership,company,trust)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "charterMark",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "headOfficeId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Location",
+            "field": "locationId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "activity",
+          "type": "enum(making,broking,underwriting,repair,other)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "staffCount",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "dissolvedOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "PartyRole",
+      "fields": [
+        {
+          "name": "roleId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "partyId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Party",
+            "field": "partyId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "roleKind",
+          "type": "enum(holder,insured,payer,agent,claimant,payee,reviewer)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "startsOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "endsOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "authority",
+          "type": "enum(self,delegated,limited)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "confirmedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "revokedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "reason",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Address",
+      "fields": [
+        {
+          "name": "addressId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "streetLine",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "unitLine",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "locality",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "district",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "deliveryMark",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "addressUse",
+          "type": "enum(post,site,both)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "verifiedOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "validFrom",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "validUntil",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Location",
+      "fields": [
+        {
+          "name": "locationId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "addressId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Address",
+            "field": "addressId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "siteName",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "plotMark",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "terrain",
+          "type": "enum(quay,slope,plain,highland)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "floodBand",
+          "type": "enum(dry,raised,exposed)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "accessNotes",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "surveyDate",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "eastOffsetM",
+          "type": "decimal(10,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "northOffsetM",
+          "type": "decimal(10,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "RiskObject",
+      "fields": [
+        {
+          "name": "riskObjectId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "ownerId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Party",
+            "field": "partyId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "locationId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Location",
+            "field": "locationId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "objectKind",
+          "type": "enum(workshop,mobileKit)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "declaredValue",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "valuedOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "inspectionDue",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "useKind",
+          "type": "enum(own,leased,shared)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "retiredOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Workshop",
+      "fields": [
+        {
+          "name": "riskObjectId",
+          "type": "bigint",
+          "pk": true,
+          "fk": {
+            "class": "RiskObject",
+            "field": "riskObjectId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "floorAreaM2",
+          "type": "decimal(10,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "wallKind",
+          "type": "enum(earth,stone,timber,metal)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "roofKind",
+          "type": "enum(tile,sheet,slate)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "builtYear",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "hearthCount",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "kilnBay",
+          "type": "boolean",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "suppression",
+          "type": "enum(none,manual,automatic)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "serviceDue",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "nightWatch",
+          "type": "boolean",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "MobileKit",
+      "fields": [
+        {
+          "name": "riskObjectId",
+          "type": "bigint",
+          "pk": true,
+          "fk": {
+            "class": "RiskObject",
+            "field": "riskObjectId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "caseMark",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "itemCount",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "heaviestPieceKg",
+          "type": "decimal(8,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "travelBand",
+          "type": "enum(local,district,roaming)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "overnightStorage",
+          "type": "enum(indoor,locked,open)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "lastInventoryOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "sealNumber",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "hiredOut",
+          "type": "boolean",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "Intermediary",
+      "fields": [
+        {
+          "name": "roleId",
+          "type": "bigint",
+          "pk": true,
+          "fk": {
+            "class": "PartyRole",
+            "field": "roleId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "agencyMark",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "principalId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Organisation",
+            "field": "partyId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "authorityBand",
+          "type": "enum(introduce,quote,bind)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "bindingCeiling",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "commissionRate",
+          "type": "decimal(7,5)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "appointedOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "reviewDue",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "suspendedOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "DistributionChannel",
+      "fields": [
+        {
+          "name": "channelId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "operatorId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Organisation",
+            "field": "partyId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "channelName",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "route",
+          "type": "enum(desk,agent,member)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "territory",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "opensOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "closesOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "requiresReferral",
+          "type": "boolean",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "serviceHours",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Product",
+      "fields": [
+        {
+          "name": "productId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "designerId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Organisation",
+            "field": "partyId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "familyName",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "edition",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "marketName",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "market",
+          "type": "enum(workshop,toolkit,combined)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "saleFrom",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "saleUntil",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "renewalUntil",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "enum(planned,open,renewal,closed)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "defaultTermMonths",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "CoverageDefinition",
+      "fields": [
+        {
+          "name": "definitionId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "coverName",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "wordingRevision",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "cause",
+          "type": "enum(fire,waterEscape,theft,breakage,closure)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "scope",
+          "type": "enum(atSite,inTransit,anywhere)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "valuation",
+          "type": "enum(repair,replacement,stated)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "waitHours",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "exclusionNote",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "validFrom",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "validUntil",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "ProductCoverage",
+      "fields": [
+        {
+          "name": "optionId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "productId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Product",
+            "field": "productId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "definitionId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "CoverageDefinition",
+            "field": "definitionId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "selection",
+          "type": "enum(included,elective)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "maxLimit",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "minDeductible",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "baseRate",
+          "type": "decimal(9,6)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "eligibleKind",
+          "type": "enum(workshop,mobileKit,either)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "referralAbove",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "activeFrom",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "activeUntil",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Quote",
+      "fields": [
+        {
+          "name": "quoteId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "applicantId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Party",
+            "field": "partyId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "productId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Product",
+            "field": "productId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "channelId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "DistributionChannel",
+            "field": "channelId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "intermediaryId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Intermediary",
+            "field": "roleId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "riskObjectId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "RiskObject",
+            "field": "riskObjectId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "quoteMark",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "requestedStart",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "offeredPremium",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "enum(draft,referred,offered,accepted,lapsed,declined)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "ratedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "expiresAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "acceptedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "referralReason",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Agreement",
+      "fields": [
+        {
+          "name": "agreementId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "issuerId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Organisation",
+            "field": "partyId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "counterpartyId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Party",
+            "field": "partyId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "agreementKind",
+          "type": "enum(policy,treaty)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "signedOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "effectiveOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "expiresOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "endedOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "state",
+          "type": "enum(signed,live,ended,void)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "termsMark",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "Policy",
+      "fields": [
+        {
+          "name": "agreementId",
+          "type": "bigint",
+          "pk": true,
+          "fk": {
+            "class": "Agreement",
+            "field": "agreementId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "quoteId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Quote",
+            "field": "quoteId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "policyNumber",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "inceptionDate",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "renewalChoice",
+          "type": "enum(invite,continue,stop)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "billingCycle",
+          "type": "enum(monthly,quarterly,yearly)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "serviceChannelId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "DistributionChannel",
+            "field": "channelId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "legacyNumber",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "renewalNoticeOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "ReinsuranceTreaty",
+      "fields": [
+        {
+          "name": "agreementId",
+          "type": "bigint",
+          "pk": true,
+          "fk": {
+            "class": "Agreement",
+            "field": "agreementId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "treatyMark",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "method",
+          "type": "enum(share,excess)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "attachment",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "layerCeiling",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "shareRate",
+          "type": "decimal(7,5)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "reportingCycle",
+          "type": "enum(month,quarter)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "nextReturnOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "runOffUntil",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "PolicyVersion",
+      "fields": [
+        {
+          "name": "versionId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "policyId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Policy",
+            "field": "agreementId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "productId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Product",
+            "field": "productId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "portfolioId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Portfolio",
+            "field": "portfolioId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "previousVersionId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PolicyVersion",
+            "field": "versionId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "revisionNo",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "reason",
+          "type": "enum(inception,change,renewal,transfer,correction)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "effectiveFrom",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "effectiveUntil",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "recordedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "acceptanceMark",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "PolicyRole",
+      "fields": [
+        {
+          "name": "policyRoleId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "versionId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PolicyVersion",
+            "field": "versionId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "roleId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PartyRole",
+            "field": "roleId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "priority",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "noticeMode",
+          "type": "enum(all,billing,loss,none)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "premiumShare",
+          "type": "decimal(7,5)",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "effectiveFrom",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "effectiveUntil",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "consentAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Coverage",
+      "fields": [
+        {
+          "name": "coverageId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "versionId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PolicyVersion",
+            "field": "versionId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "optionId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "ProductCoverage",
+            "field": "optionId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "riskObjectId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "RiskObject",
+            "field": "riskObjectId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "insuredValue",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "attachesOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "detachesOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "enum(active,suspended,ended)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "specialTerms",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "CoverageLimit",
+      "fields": [
+        {
+          "name": "limitId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "coverageId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Coverage",
+            "field": "coverageId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "basis",
+          "type": "enum(incident,term,item,day)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "amount",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "resetOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "maxUses",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "reinstatable",
+          "type": "boolean",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "effectiveOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "expiresOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Deductible",
+      "fields": [
+        {
+          "name": "deductibleId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "coverageId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Coverage",
+            "field": "coverageId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "method",
+          "type": "enum(fixed,portion,waiting)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "fixedAmount",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "lossRate",
+          "type": "decimal(7,5)",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "waitingHours",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "floorAmount",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "ceilingAmount",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "appliedPer",
+          "type": "enum(incident,item,term)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "Premium",
+      "fields": [
+        {
+          "name": "premiumId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "coverageId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Coverage",
+            "field": "coverageId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "periodFrom",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "periodUntil",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "chargeKind",
+          "type": "enum(initial,adjustment,return)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "ratedValue",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "appliedRate",
+          "type": "decimal(9,6)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "baseAmount",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "discountAmount",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "levyAmount",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "netDue",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "calculatedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "adjustmentReason",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Invoice",
+      "fields": [
+        {
+          "name": "invoiceId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "payerRoleId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PartyRole",
+            "field": "roleId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "invoiceNumber",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "issuedOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "dueOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "invoiceKind",
+          "type": "enum(charge,credit)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "totalDue",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "state",
+          "type": "enum(open,partial,paid,void)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "reminderSentAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "closedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "InvoiceLine",
+      "fields": [
+        {
+          "name": "lineId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "invoiceId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Invoice",
+            "field": "invoiceId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "premiumId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Premium",
+            "field": "premiumId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "lineNumber",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "lineKind",
+          "type": "enum(charge,levy,discount,return)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "instalmentNo",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "amount",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "serviceFrom",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "serviceUntil",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "adjustmentNote",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Payment",
+      "fields": [
+        {
+          "name": "paymentId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "payerId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Party",
+            "field": "partyId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "receiptMark",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "amount",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "receivedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "method",
+          "type": "enum(transfer,draft,counter)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "state",
+          "type": "enum(pending,cleared,returned)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "clearedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "returnedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "returnReason",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "PaymentAllocation",
+      "fields": [
+        {
+          "name": "allocationId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "paymentId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Payment",
+            "field": "paymentId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "invoiceId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Invoice",
+            "field": "invoiceId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "appliedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "amount",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "matchKind",
+          "type": "enum(reference,amount,manual)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "confirmedById",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PartyRole",
+            "field": "roleId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "reversedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "reversalReason",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Claim",
+      "fields": [
+        {
+          "name": "claimId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "versionId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PolicyVersion",
+            "field": "versionId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "claimantRoleId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PartyRole",
+            "field": "roleId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "lossLocationId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Location",
+            "field": "locationId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "claimMark",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "occurredAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "reportedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "cause",
+          "type": "enum(fire,waterEscape,theft,breakage,closure)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "summary",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "state",
+          "type": "enum(open,held,approved,declined,closed)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "closedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "declineReason",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "ClaimLine",
+      "fields": [
+        {
+          "name": "claimLineId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "claimId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Claim",
+            "field": "claimId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "coverageId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Coverage",
+            "field": "coverageId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "lossKind",
+          "type": "enum(repair,replace,cleanup,downtime)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "requested",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "assessed",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "withheld",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "outcome",
+          "type": "enum(pending,accepted,reduced,declined)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "decisionAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "reason",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Reserve",
+      "fields": [
+        {
+          "name": "reserveId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "claimLineId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "ClaimLine",
+            "field": "claimLineId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "sequenceNo",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "bucket",
+          "type": "enum(damage,expense,recovery)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "movement",
+          "type": "enum(open,increase,release,close)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "delta",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "estimateBasis",
+          "type": "enum(initial,survey,offer,paid)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "valuedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "reviewOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Settlement",
+      "fields": [
+        {
+          "name": "settlementId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "claimLineId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "ClaimLine",
+            "field": "claimLineId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "payeeRoleId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PartyRole",
+            "field": "roleId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "settlementKind",
+          "type": "enum(interim,final,expense)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "offeredAmount",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "agreedAmount",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "state",
+          "type": "enum(offered,accepted,paid,void)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "offeredAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "agreedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "paidAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "disbursementMark",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Cession",
+      "fields": [
+        {
+          "name": "cessionId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "treatyId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "ReinsuranceTreaty",
+            "field": "agreementId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "coverageId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Coverage",
+            "field": "coverageId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "shareRate",
+          "type": "decimal(7,5)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "cededPremium",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "retainedLimit",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "startsOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "endsOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "enum(proposed,confirmed,released)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "reportedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Document",
+      "fields": [
+        {
+          "name": "documentId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "versionId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PolicyVersion",
+            "field": "versionId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "claimId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Claim",
+            "field": "claimId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "quoteId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Quote",
+            "field": "quoteId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "kind",
+          "type": "enum(offer,schedule,proof,consent,decision,notice)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "revisionNo",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "contentMark",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "createdAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "retainUntil",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "heldForReview",
+          "type": "boolean",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "reviewedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Communication",
+      "fields": [
+        {
+          "name": "communicationId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "senderId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Party",
+            "field": "partyId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "recipientId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Party",
+            "field": "partyId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "documentId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Document",
+            "field": "documentId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "channel",
+          "type": "enum(inbox,letter,voice)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "subject",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "queuedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "sentAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "receivedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "outcome",
+          "type": "enum(waiting,delivered,returned,unconfirmed)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "returnReason",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "Portfolio",
+      "fields": [
+        {
+          "name": "portfolioId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "ownerId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Organisation",
+            "field": "partyId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "bookName",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "openedOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "closedOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "market",
+          "type": "enum(workshop,toolkit,combined)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "serviceMode",
+          "type": "enum(open,renewal,runoff,frozen)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "territory",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "reviewOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "PortfolioTransfer",
+      "fields": [
+        {
+          "name": "transferId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "sourcePortfolioId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Portfolio",
+            "field": "portfolioId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "targetPortfolioId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Portfolio",
+            "field": "portfolioId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "approvalDocumentId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Document",
+            "field": "documentId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "transferMark",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "agreedOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "cutoffAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "state",
+          "type": "enum(scoped,approved,moving,closed,stopped)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "expectedCount",
+          "type": "integer",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "completedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "holdReason",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "ProductMapping",
+      "fields": [
+        {
+          "name": "mappingId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "transferId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PortfolioTransfer",
+            "field": "transferId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "sourceProductId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Product",
+            "field": "productId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "targetProductId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Product",
+            "field": "productId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "overlap",
+          "type": "enum(equivalent,partial,none)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "gapNote",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "decision",
+          "type": "enum(pending,carry,replace,retain)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "reviewedById",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PartyRole",
+            "field": "roleId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "reviewedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "consentNeeded",
+          "type": "boolean",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "TransferItem",
+      "fields": [
+        {
+          "name": "itemId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "transferId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PortfolioTransfer",
+            "field": "transferId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "sourceVersionId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PolicyVersion",
+            "field": "versionId"
+          },
+          "nullable": false
+        },
+        {
+          "name": "targetVersionId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PolicyVersion",
+            "field": "versionId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "mappingId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "ProductMapping",
+            "field": "mappingId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "consentDocumentId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Document",
+            "field": "documentId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "outcome",
+          "type": "enum(pending,held,moved,retained)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "eligibilityOn",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "movedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        },
+        {
+          "name": "exceptionReason",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "JournalEntry",
+      "fields": [
+        {
+          "name": "entryId",
+          "type": "bigint",
+          "pk": true,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "invoiceLineId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "InvoiceLine",
+            "field": "lineId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "paymentAllocationId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "PaymentAllocation",
+            "field": "allocationId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "reserveId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Reserve",
+            "field": "reserveId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "settlementId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Settlement",
+            "field": "settlementId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "cessionId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "Cession",
+            "field": "cessionId"
+          },
+          "nullable": true
+        },
+        {
+          "name": "postingKind",
+          "type": "enum(charge,receipt,estimate,payout,share)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "debitAccount",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "creditAccount",
+          "type": "string",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "amount",
+          "type": "decimal(16,2)",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "bookDate",
+          "type": "date",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "postedAt",
+          "type": "timestamp",
+          "pk": false,
+          "fk": null,
+          "nullable": false
+        },
+        {
+          "name": "reversalOfId",
+          "type": "bigint",
+          "pk": false,
+          "fk": {
+            "class": "JournalEntry",
+            "field": "entryId"
+          },
+          "nullable": true
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "name": "partyReceivesMailAt",
+      "roleLabel": "receives mail at",
+      "from": {
+        "class": "Party",
+        "cardinality": "0..n",
+        "role": "mailingAddressId"
+      },
+      "to": {
+        "class": "Address",
+        "cardinality": "0..1",
+        "role": "addressId"
+      }
+    },
+    {
+      "name": "partySupersededBy",
+      "roleLabel": "superseded by",
+      "from": {
+        "class": "Party",
+        "cardinality": "0..n",
+        "role": "mergedIntoId"
+      },
+      "to": {
+        "class": "Party",
+        "cardinality": "0..1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "personSpecialises",
+      "roleLabel": "specialises",
+      "from": {
+        "class": "Person",
+        "cardinality": "0..1",
+        "role": "partyId"
+      },
+      "to": {
+        "class": "Party",
+        "cardinality": "1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "organisationSpecialises",
+      "roleLabel": "specialises",
+      "from": {
+        "class": "Organisation",
+        "cardinality": "0..1",
+        "role": "partyId"
+      },
+      "to": {
+        "class": "Party",
+        "cardinality": "1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "organisationBasedAt",
+      "roleLabel": "based at",
+      "from": {
+        "class": "Organisation",
+        "cardinality": "0..n",
+        "role": "headOfficeId"
+      },
+      "to": {
+        "class": "Location",
+        "cardinality": "0..1",
+        "role": "locationId"
+      }
+    },
+    {
+      "name": "partyRoleHeldBy",
+      "roleLabel": "held by",
+      "from": {
+        "class": "PartyRole",
+        "cardinality": "0..n",
+        "role": "partyId"
+      },
+      "to": {
+        "class": "Party",
+        "cardinality": "1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "locationLocatedAt",
+      "roleLabel": "located at",
+      "from": {
+        "class": "Location",
+        "cardinality": "0..n",
+        "role": "addressId"
+      },
+      "to": {
+        "class": "Address",
+        "cardinality": "1",
+        "role": "addressId"
+      }
+    },
+    {
+      "name": "riskObjectOwnedBy",
+      "roleLabel": "owned by",
+      "from": {
+        "class": "RiskObject",
+        "cardinality": "0..n",
+        "role": "ownerId"
+      },
+      "to": {
+        "class": "Party",
+        "cardinality": "1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "riskObjectNormallyKeptAt",
+      "roleLabel": "normally kept at",
+      "from": {
+        "class": "RiskObject",
+        "cardinality": "0..n",
+        "role": "locationId"
+      },
+      "to": {
+        "class": "Location",
+        "cardinality": "0..1",
+        "role": "locationId"
+      }
+    },
+    {
+      "name": "workshopSpecialises",
+      "roleLabel": "specialises",
+      "from": {
+        "class": "Workshop",
+        "cardinality": "0..1",
+        "role": "riskObjectId"
+      },
+      "to": {
+        "class": "RiskObject",
+        "cardinality": "1",
+        "role": "riskObjectId"
+      }
+    },
+    {
+      "name": "mobileKitSpecialises",
+      "roleLabel": "specialises",
+      "from": {
+        "class": "MobileKit",
+        "cardinality": "0..1",
+        "role": "riskObjectId"
+      },
+      "to": {
+        "class": "RiskObject",
+        "cardinality": "1",
+        "role": "riskObjectId"
+      }
+    },
+    {
+      "name": "intermediarySpecialisesAgentRole",
+      "roleLabel": "specialises agent role",
+      "from": {
+        "class": "Intermediary",
+        "cardinality": "0..1",
+        "role": "roleId"
+      },
+      "to": {
+        "class": "PartyRole",
+        "cardinality": "1",
+        "role": "roleId"
+      }
+    },
+    {
+      "name": "intermediaryActsFor",
+      "roleLabel": "acts for",
+      "from": {
+        "class": "Intermediary",
+        "cardinality": "0..n",
+        "role": "principalId"
+      },
+      "to": {
+        "class": "Organisation",
+        "cardinality": "1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "distributionChannelOperatedBy",
+      "roleLabel": "operated by",
+      "from": {
+        "class": "DistributionChannel",
+        "cardinality": "0..n",
+        "role": "operatorId"
+      },
+      "to": {
+        "class": "Organisation",
+        "cardinality": "1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "productDesignedBy",
+      "roleLabel": "designed by",
+      "from": {
+        "class": "Product",
+        "cardinality": "0..n",
+        "role": "designerId"
+      },
+      "to": {
+        "class": "Organisation",
+        "cardinality": "1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "productCoverageOfferedUnder",
+      "roleLabel": "offered under",
+      "from": {
+        "class": "ProductCoverage",
+        "cardinality": "1..n",
+        "role": "productId"
+      },
+      "to": {
+        "class": "Product",
+        "cardinality": "1",
+        "role": "productId"
+      }
+    },
+    {
+      "name": "productCoverageSelectsWording",
+      "roleLabel": "selects wording",
+      "from": {
+        "class": "ProductCoverage",
+        "cardinality": "0..n",
+        "role": "definitionId"
+      },
+      "to": {
+        "class": "CoverageDefinition",
+        "cardinality": "1",
+        "role": "definitionId"
+      }
+    },
+    {
+      "name": "quoteRequestedBy",
+      "roleLabel": "requested by",
+      "from": {
+        "class": "Quote",
+        "cardinality": "0..n",
+        "role": "applicantId"
+      },
+      "to": {
+        "class": "Party",
+        "cardinality": "1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "quotePrices",
+      "roleLabel": "prices",
+      "from": {
+        "class": "Quote",
+        "cardinality": "0..n",
+        "role": "productId"
+      },
+      "to": {
+        "class": "Product",
+        "cardinality": "1",
+        "role": "productId"
+      }
+    },
+    {
+      "name": "quoteOriginatesVia",
+      "roleLabel": "originates via",
+      "from": {
+        "class": "Quote",
+        "cardinality": "0..n",
+        "role": "channelId"
+      },
+      "to": {
+        "class": "DistributionChannel",
+        "cardinality": "1",
+        "role": "channelId"
+      }
+    },
+    {
+      "name": "quotePlacedBy",
+      "roleLabel": "placed by",
+      "from": {
+        "class": "Quote",
+        "cardinality": "0..n",
+        "role": "intermediaryId"
+      },
+      "to": {
+        "class": "Intermediary",
+        "cardinality": "0..1",
+        "role": "roleId"
+      }
+    },
+    {
+      "name": "quoteAssesses",
+      "roleLabel": "assesses",
+      "from": {
+        "class": "Quote",
+        "cardinality": "0..n",
+        "role": "riskObjectId"
+      },
+      "to": {
+        "class": "RiskObject",
+        "cardinality": "1",
+        "role": "riskObjectId"
+      }
+    },
+    {
+      "name": "agreementOriginallyIssuedBy",
+      "roleLabel": "originally issued by",
+      "from": {
+        "class": "Agreement",
+        "cardinality": "0..n",
+        "role": "issuerId"
+      },
+      "to": {
+        "class": "Organisation",
+        "cardinality": "1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "agreementAgreedWith",
+      "roleLabel": "agreed with",
+      "from": {
+        "class": "Agreement",
+        "cardinality": "0..n",
+        "role": "counterpartyId"
+      },
+      "to": {
+        "class": "Party",
+        "cardinality": "1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "policySpecialises",
+      "roleLabel": "specialises",
+      "from": {
+        "class": "Policy",
+        "cardinality": "0..1",
+        "role": "agreementId"
+      },
+      "to": {
+        "class": "Agreement",
+        "cardinality": "1",
+        "role": "agreementId"
+      }
+    },
+    {
+      "name": "policyBoundFrom",
+      "roleLabel": "bound from",
+      "from": {
+        "class": "Policy",
+        "cardinality": "0..1",
+        "role": "quoteId"
+      },
+      "to": {
+        "class": "Quote",
+        "cardinality": "0..1",
+        "role": "quoteId"
+      }
+    },
+    {
+      "name": "policyServicedVia",
+      "roleLabel": "serviced via",
+      "from": {
+        "class": "Policy",
+        "cardinality": "0..n",
+        "role": "serviceChannelId"
+      },
+      "to": {
+        "class": "DistributionChannel",
+        "cardinality": "1",
+        "role": "channelId"
+      }
+    },
+    {
+      "name": "reinsuranceTreatySpecialises",
+      "roleLabel": "specialises",
+      "from": {
+        "class": "ReinsuranceTreaty",
+        "cardinality": "0..1",
+        "role": "agreementId"
+      },
+      "to": {
+        "class": "Agreement",
+        "cardinality": "1",
+        "role": "agreementId"
+      }
+    },
+    {
+      "name": "policyVersionRecordsTermsFor",
+      "roleLabel": "records terms for",
+      "from": {
+        "class": "PolicyVersion",
+        "cardinality": "1..n",
+        "role": "policyId"
+      },
+      "to": {
+        "class": "Policy",
+        "cardinality": "1",
+        "role": "agreementId"
+      }
+    },
+    {
+      "name": "policyVersionUsesEdition",
+      "roleLabel": "uses edition",
+      "from": {
+        "class": "PolicyVersion",
+        "cardinality": "0..n",
+        "role": "productId"
+      },
+      "to": {
+        "class": "Product",
+        "cardinality": "1",
+        "role": "productId"
+      }
+    },
+    {
+      "name": "policyVersionBookedIn",
+      "roleLabel": "booked in",
+      "from": {
+        "class": "PolicyVersion",
+        "cardinality": "0..n",
+        "role": "portfolioId"
+      },
+      "to": {
+        "class": "Portfolio",
+        "cardinality": "1",
+        "role": "portfolioId"
+      }
+    },
+    {
+      "name": "policyVersionSucceeds",
+      "roleLabel": "succeeds",
+      "from": {
+        "class": "PolicyVersion",
+        "cardinality": "0..1",
+        "role": "previousVersionId"
+      },
+      "to": {
+        "class": "PolicyVersion",
+        "cardinality": "0..1",
+        "role": "versionId"
+      }
+    },
+    {
+      "name": "policyRoleAppliesTo",
+      "roleLabel": "applies to",
+      "from": {
+        "class": "PolicyRole",
+        "cardinality": "1..n",
+        "role": "versionId"
+      },
+      "to": {
+        "class": "PolicyVersion",
+        "cardinality": "1",
+        "role": "versionId"
+      }
+    },
+    {
+      "name": "policyRoleNames",
+      "roleLabel": "names",
+      "from": {
+        "class": "PolicyRole",
+        "cardinality": "0..n",
+        "role": "roleId"
+      },
+      "to": {
+        "class": "PartyRole",
+        "cardinality": "1",
+        "role": "roleId"
+      }
+    },
+    {
+      "name": "coverageGrantedBy",
+      "roleLabel": "granted by",
+      "from": {
+        "class": "Coverage",
+        "cardinality": "1..n",
+        "role": "versionId"
+      },
+      "to": {
+        "class": "PolicyVersion",
+        "cardinality": "1",
+        "role": "versionId"
+      }
+    },
+    {
+      "name": "coverageExercisesOption",
+      "roleLabel": "exercises option",
+      "from": {
+        "class": "Coverage",
+        "cardinality": "0..n",
+        "role": "optionId"
+      },
+      "to": {
+        "class": "ProductCoverage",
+        "cardinality": "1",
+        "role": "optionId"
+      }
+    },
+    {
+      "name": "coverageProtects",
+      "roleLabel": "protects",
+      "from": {
+        "class": "Coverage",
+        "cardinality": "0..n",
+        "role": "riskObjectId"
+      },
+      "to": {
+        "class": "RiskObject",
+        "cardinality": "1",
+        "role": "riskObjectId"
+      }
+    },
+    {
+      "name": "coverageLimitCaps",
+      "roleLabel": "caps",
+      "from": {
+        "class": "CoverageLimit",
+        "cardinality": "0..n",
+        "role": "coverageId"
+      },
+      "to": {
+        "class": "Coverage",
+        "cardinality": "1",
+        "role": "coverageId"
+      }
+    },
+    {
+      "name": "deductibleReducesPayoutOn",
+      "roleLabel": "reduces payout on",
+      "from": {
+        "class": "Deductible",
+        "cardinality": "0..n",
+        "role": "coverageId"
+      },
+      "to": {
+        "class": "Coverage",
+        "cardinality": "1",
+        "role": "coverageId"
+      }
+    },
+    {
+      "name": "premiumPricesCover",
+      "roleLabel": "prices cover",
+      "from": {
+        "class": "Premium",
+        "cardinality": "0..n",
+        "role": "coverageId"
+      },
+      "to": {
+        "class": "Coverage",
+        "cardinality": "1",
+        "role": "coverageId"
+      }
+    },
+    {
+      "name": "invoiceAddressedTo",
+      "roleLabel": "addressed to",
+      "from": {
+        "class": "Invoice",
+        "cardinality": "0..n",
+        "role": "payerRoleId"
+      },
+      "to": {
+        "class": "PartyRole",
+        "cardinality": "1",
+        "role": "roleId"
+      }
+    },
+    {
+      "name": "invoiceLineAppearsOn",
+      "roleLabel": "appears on",
+      "from": {
+        "class": "InvoiceLine",
+        "cardinality": "1..n",
+        "role": "invoiceId"
+      },
+      "to": {
+        "class": "Invoice",
+        "cardinality": "1",
+        "role": "invoiceId"
+      }
+    },
+    {
+      "name": "invoiceLineBillsPartOf",
+      "roleLabel": "bills part of",
+      "from": {
+        "class": "InvoiceLine",
+        "cardinality": "0..n",
+        "role": "premiumId"
+      },
+      "to": {
+        "class": "Premium",
+        "cardinality": "1",
+        "role": "premiumId"
+      }
+    },
+    {
+      "name": "paymentRemittedBy",
+      "roleLabel": "remitted by",
+      "from": {
+        "class": "Payment",
+        "cardinality": "0..n",
+        "role": "payerId"
+      },
+      "to": {
+        "class": "Party",
+        "cardinality": "1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "paymentAllocationDrawsFrom",
+      "roleLabel": "draws from",
+      "from": {
+        "class": "PaymentAllocation",
+        "cardinality": "0..n",
+        "role": "paymentId"
+      },
+      "to": {
+        "class": "Payment",
+        "cardinality": "1",
+        "role": "paymentId"
+      }
+    },
+    {
+      "name": "paymentAllocationCredits",
+      "roleLabel": "credits",
+      "from": {
+        "class": "PaymentAllocation",
+        "cardinality": "0..n",
+        "role": "invoiceId"
+      },
+      "to": {
+        "class": "Invoice",
+        "cardinality": "1",
+        "role": "invoiceId"
+      }
+    },
+    {
+      "name": "paymentAllocationVerifiedBy",
+      "roleLabel": "verified by",
+      "from": {
+        "class": "PaymentAllocation",
+        "cardinality": "0..n",
+        "role": "confirmedById"
+      },
+      "to": {
+        "class": "PartyRole",
+        "cardinality": "0..1",
+        "role": "roleId"
+      }
+    },
+    {
+      "name": "claimAssessedAgainst",
+      "roleLabel": "assessed against",
+      "from": {
+        "class": "Claim",
+        "cardinality": "0..n",
+        "role": "versionId"
+      },
+      "to": {
+        "class": "PolicyVersion",
+        "cardinality": "1",
+        "role": "versionId"
+      }
+    },
+    {
+      "name": "claimNotifiedBy",
+      "roleLabel": "notified by",
+      "from": {
+        "class": "Claim",
+        "cardinality": "0..n",
+        "role": "claimantRoleId"
+      },
+      "to": {
+        "class": "PartyRole",
+        "cardinality": "1",
+        "role": "roleId"
+      }
+    },
+    {
+      "name": "claimOccurredAt",
+      "roleLabel": "occurred at",
+      "from": {
+        "class": "Claim",
+        "cardinality": "0..n",
+        "role": "lossLocationId"
+      },
+      "to": {
+        "class": "Location",
+        "cardinality": "0..1",
+        "role": "locationId"
+      }
+    },
+    {
+      "name": "claimLineDetails",
+      "roleLabel": "details",
+      "from": {
+        "class": "ClaimLine",
+        "cardinality": "0..n",
+        "role": "claimId"
+      },
+      "to": {
+        "class": "Claim",
+        "cardinality": "1",
+        "role": "claimId"
+      }
+    },
+    {
+      "name": "claimLineDrawsOn",
+      "roleLabel": "draws on",
+      "from": {
+        "class": "ClaimLine",
+        "cardinality": "0..n",
+        "role": "coverageId"
+      },
+      "to": {
+        "class": "Coverage",
+        "cardinality": "1",
+        "role": "coverageId"
+      }
+    },
+    {
+      "name": "reserveEstimatesCostOf",
+      "roleLabel": "estimates cost of",
+      "from": {
+        "class": "Reserve",
+        "cardinality": "0..n",
+        "role": "claimLineId"
+      },
+      "to": {
+        "class": "ClaimLine",
+        "cardinality": "1",
+        "role": "claimLineId"
+      }
+    },
+    {
+      "name": "settlementSettles",
+      "roleLabel": "settles",
+      "from": {
+        "class": "Settlement",
+        "cardinality": "0..n",
+        "role": "claimLineId"
+      },
+      "to": {
+        "class": "ClaimLine",
+        "cardinality": "1",
+        "role": "claimLineId"
+      }
+    },
+    {
+      "name": "settlementPayableTo",
+      "roleLabel": "payable to",
+      "from": {
+        "class": "Settlement",
+        "cardinality": "0..n",
+        "role": "payeeRoleId"
+      },
+      "to": {
+        "class": "PartyRole",
+        "cardinality": "1",
+        "role": "roleId"
+      }
+    },
+    {
+      "name": "cessionAssignedTo",
+      "roleLabel": "assigned to",
+      "from": {
+        "class": "Cession",
+        "cardinality": "0..n",
+        "role": "treatyId"
+      },
+      "to": {
+        "class": "ReinsuranceTreaty",
+        "cardinality": "1",
+        "role": "agreementId"
+      }
+    },
+    {
+      "name": "cessionSharesRiskOn",
+      "roleLabel": "shares risk on",
+      "from": {
+        "class": "Cession",
+        "cardinality": "0..n",
+        "role": "coverageId"
+      },
+      "to": {
+        "class": "Coverage",
+        "cardinality": "1",
+        "role": "coverageId"
+      }
+    },
+    {
+      "name": "documentEvidencesTermsOf",
+      "roleLabel": "evidences terms of",
+      "from": {
+        "class": "Document",
+        "cardinality": "0..n",
+        "role": "versionId"
+      },
+      "to": {
+        "class": "PolicyVersion",
+        "cardinality": "0..1",
+        "role": "versionId"
+      }
+    },
+    {
+      "name": "documentSupportsClaim",
+      "roleLabel": "supports claim",
+      "from": {
+        "class": "Document",
+        "cardinality": "0..n",
+        "role": "claimId"
+      },
+      "to": {
+        "class": "Claim",
+        "cardinality": "0..1",
+        "role": "claimId"
+      }
+    },
+    {
+      "name": "documentRecordsOfferFor",
+      "roleLabel": "records offer for",
+      "from": {
+        "class": "Document",
+        "cardinality": "0..n",
+        "role": "quoteId"
+      },
+      "to": {
+        "class": "Quote",
+        "cardinality": "0..1",
+        "role": "quoteId"
+      }
+    },
+    {
+      "name": "sender",
+      "roleLabel": "sent by",
+      "from": {
+        "class": "Communication",
+        "cardinality": "0..n",
+        "role": "senderId"
+      },
+      "to": {
+        "class": "Party",
+        "cardinality": "1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "recipient",
+      "roleLabel": "sent to",
+      "from": {
+        "class": "Communication",
+        "cardinality": "0..n",
+        "role": "recipientId"
+      },
+      "to": {
+        "class": "Party",
+        "cardinality": "1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "communicationEncloses",
+      "roleLabel": "encloses",
+      "from": {
+        "class": "Communication",
+        "cardinality": "0..n",
+        "role": "documentId"
+      },
+      "to": {
+        "class": "Document",
+        "cardinality": "0..1",
+        "role": "documentId"
+      }
+    },
+    {
+      "name": "portfolioAdministeredBy",
+      "roleLabel": "administered by",
+      "from": {
+        "class": "Portfolio",
+        "cardinality": "0..n",
+        "role": "ownerId"
+      },
+      "to": {
+        "class": "Organisation",
+        "cardinality": "1",
+        "role": "partyId"
+      }
+    },
+    {
+      "name": "sourcePortfolio",
+      "roleLabel": "leaves book",
+      "from": {
+        "class": "PortfolioTransfer",
+        "cardinality": "0..n",
+        "role": "sourcePortfolioId"
+      },
+      "to": {
+        "class": "Portfolio",
+        "cardinality": "1",
+        "role": "portfolioId"
+      }
+    },
+    {
+      "name": "targetPortfolio",
+      "roleLabel": "enters book",
+      "from": {
+        "class": "PortfolioTransfer",
+        "cardinality": "0..n",
+        "role": "targetPortfolioId"
+      },
+      "to": {
+        "class": "Portfolio",
+        "cardinality": "1",
+        "role": "portfolioId"
+      }
+    },
+    {
+      "name": "portfolioTransferAuthorisedBy",
+      "roleLabel": "authorised by",
+      "from": {
+        "class": "PortfolioTransfer",
+        "cardinality": "0..n",
+        "role": "approvalDocumentId"
+      },
+      "to": {
+        "class": "Document",
+        "cardinality": "0..1",
+        "role": "documentId"
+      }
+    },
+    {
+      "name": "productMappingProposedFor",
+      "roleLabel": "proposed for",
+      "from": {
+        "class": "ProductMapping",
+        "cardinality": "0..n",
+        "role": "transferId"
+      },
+      "to": {
+        "class": "PortfolioTransfer",
+        "cardinality": "1",
+        "role": "transferId"
+      }
+    },
+    {
+      "name": "sourceProduct",
+      "roleLabel": "maps from",
+      "from": {
+        "class": "ProductMapping",
+        "cardinality": "0..n",
+        "role": "sourceProductId"
+      },
+      "to": {
+        "class": "Product",
+        "cardinality": "1",
+        "role": "productId"
+      }
+    },
+    {
+      "name": "targetProduct",
+      "roleLabel": "maps to",
+      "from": {
+        "class": "ProductMapping",
+        "cardinality": "0..n",
+        "role": "targetProductId"
+      },
+      "to": {
+        "class": "Product",
+        "cardinality": "0..1",
+        "role": "productId"
+      }
+    },
+    {
+      "name": "productMappingDecidedBy",
+      "roleLabel": "decided by",
+      "from": {
+        "class": "ProductMapping",
+        "cardinality": "0..n",
+        "role": "reviewedById"
+      },
+      "to": {
+        "class": "PartyRole",
+        "cardinality": "0..1",
+        "role": "roleId"
+      }
+    },
+    {
+      "name": "transferItemIncludedIn",
+      "roleLabel": "included in",
+      "from": {
+        "class": "TransferItem",
+        "cardinality": "1..n",
+        "role": "transferId"
+      },
+      "to": {
+        "class": "PortfolioTransfer",
+        "cardinality": "1",
+        "role": "transferId"
+      }
+    },
+    {
+      "name": "sourceVersion",
+      "roleLabel": "carries from",
+      "from": {
+        "class": "TransferItem",
+        "cardinality": "0..n",
+        "role": "sourceVersionId"
+      },
+      "to": {
+        "class": "PolicyVersion",
+        "cardinality": "1",
+        "role": "versionId"
+      }
+    },
+    {
+      "name": "targetVersion",
+      "roleLabel": "carries to",
+      "from": {
+        "class": "TransferItem",
+        "cardinality": "0..1",
+        "role": "targetVersionId"
+      },
+      "to": {
+        "class": "PolicyVersion",
+        "cardinality": "0..1",
+        "role": "versionId"
+      }
+    },
+    {
+      "name": "transferItemFollowsDecision",
+      "roleLabel": "follows decision",
+      "from": {
+        "class": "TransferItem",
+        "cardinality": "0..n",
+        "role": "mappingId"
+      },
+      "to": {
+        "class": "ProductMapping",
+        "cardinality": "0..1",
+        "role": "mappingId"
+      }
+    },
+    {
+      "name": "transferItemConsentProvedBy",
+      "roleLabel": "consent proved by",
+      "from": {
+        "class": "TransferItem",
+        "cardinality": "0..n",
+        "role": "consentDocumentId"
+      },
+      "to": {
+        "class": "Document",
+        "cardinality": "0..1",
+        "role": "documentId"
+      }
+    },
+    {
+      "name": "journalEntryPostsCharge",
+      "roleLabel": "posts charge",
+      "from": {
+        "class": "JournalEntry",
+        "cardinality": "0..n",
+        "role": "invoiceLineId"
+      },
+      "to": {
+        "class": "InvoiceLine",
+        "cardinality": "0..1",
+        "role": "lineId"
+      }
+    },
+    {
+      "name": "journalEntryPostsReceipt",
+      "roleLabel": "posts receipt",
+      "from": {
+        "class": "JournalEntry",
+        "cardinality": "0..n",
+        "role": "paymentAllocationId"
+      },
+      "to": {
+        "class": "PaymentAllocation",
+        "cardinality": "0..1",
+        "role": "allocationId"
+      }
+    },
+    {
+      "name": "journalEntryPostsEstimate",
+      "roleLabel": "posts estimate",
+      "from": {
+        "class": "JournalEntry",
+        "cardinality": "0..n",
+        "role": "reserveId"
+      },
+      "to": {
+        "class": "Reserve",
+        "cardinality": "0..1",
+        "role": "reserveId"
+      }
+    },
+    {
+      "name": "journalEntryPostsPayout",
+      "roleLabel": "posts payout",
+      "from": {
+        "class": "JournalEntry",
+        "cardinality": "0..n",
+        "role": "settlementId"
+      },
+      "to": {
+        "class": "Settlement",
+        "cardinality": "0..1",
+        "role": "settlementId"
+      }
+    },
+    {
+      "name": "journalEntryPostsShare",
+      "roleLabel": "posts share",
+      "from": {
+        "class": "JournalEntry",
+        "cardinality": "0..n",
+        "role": "cessionId"
+      },
+      "to": {
+        "class": "Cession",
+        "cardinality": "0..1",
+        "role": "cessionId"
+      }
+    },
+    {
+      "name": "journalEntryReverses",
+      "roleLabel": "reverses",
+      "from": {
+        "class": "JournalEntry",
+        "cardinality": "0..1",
+        "role": "reversalOfId"
+      },
+      "to": {
+        "class": "JournalEntry",
+        "cardinality": "0..1",
+        "role": "entryId"
+      }
+    }
+  ]
+}
