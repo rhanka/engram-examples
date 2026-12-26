@@ -1,0 +1,17 @@
+Engram Examples
+Copyright 2026 Fabien Antoine
+
+The original code, documentation, and repository-specific metadata are
+licensed under Apache-2.0. The following material retains its own terms.
+
+- The synthetic insurer and airframe datasets and their paired release
+  are dedicated under CC0-1.0. See insurer/CC0-1.0.txt, NOTICES.md,
+  insurer/LICENSES.md, and airframe/LICENSES.md.
+- The mystery corpus contains works sourced from Project Gutenberg and
+  identified there as public domain in the United States. See
+  CORPUS_LICENSE.md and the metadata for each work for source and edition
+  details. Project Gutenberg's trademark and electronic editions carry
+  their own terms.
+- The static Ontology Studio distributed in .engram/studio includes
+  PDF.js, Copyright 2024 Mozilla Foundation, under Apache-2.0. The
+  bundled worker retains its original license notice.

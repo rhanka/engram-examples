@@ -1,0 +1,1 @@
+[{"type":"Component","id":"b.obs.claydesk","label":"Policy desk","evidence":"cases.json#B07","observed":true,"sourceMark":"claypost-writer"},{"type":"Component","id":"b.obs.adjustdesk","label":"Adjustment desk","evidence":"cases.json#B10","observed":true},{"type":"Component","id":"b.obs.adjusttrace","label":"Adjustment desk","evidence":"cases.json#B11","observed":true}]

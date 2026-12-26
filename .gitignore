@@ -1,0 +1,39 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+.env
+.env.*
+*.log
+
+# Engram runtime-local state (never commit)
+.engram/needs_update
+.engram/branch.json
+.engram/worktree.json
+.engram/cache/
+.engram/transcripts/
+.engram/converted/
+.engram/profile/profile-state.json
+.engram/profile/ontology-profile.normalized.json
+.engram/profile/project-config.normalized.json
+.engram/profile/semantic-detection.json
+.engram/profile/registry-extraction.json
+.engram/profile/registries/
+.engram/ontology/reconciliation/applied-patches.jsonl
+.engram/ontology/
+.engram/scratch/
+.engram/.graphify_runtime*
+.engram/.graphify_node
+.engram/.graphify_pdf_ocr.json
+.engram/.graphify_transcripts.json
+.engram/.graphify_detect_semantic.json
+.engram/.graphify_extract.json
+.engram/.graphify_ast.json
+
+# GH Pages build output
+docs/
+
+# Local review material and interrupted fixture tests
+/.tmp/
+/.insurer-build-*/
+/.examples-deny-list

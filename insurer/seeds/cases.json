@@ -1,0 +1,131 @@
+[
+  {
+    "id": "B01",
+    "observation": "b.obs.satchel",
+    "options": [
+      "b.prod.benchwing",
+      "b.prod.emberloft"
+    ],
+    "label": "Satchel Day",
+    "task": "identity"
+  },
+  {
+    "id": "B02",
+    "observation": "b.prod.glazewick",
+    "options": [
+      "b.prod.emberloft"
+    ],
+    "label": "Glazewick",
+    "task": "identity"
+  },
+  {
+    "id": "B03",
+    "observation": "b.prod.caskflight",
+    "options": [
+      "b.prod.emberloft",
+      "b.prod.benchwing"
+    ],
+    "label": "Caskflight",
+    "task": "identity"
+  },
+  {
+    "id": "B04",
+    "observation": "b.obs.opennotice",
+    "options": [
+      "b.proc.reportloss",
+      "b.proc.settle"
+    ],
+    "label": "Open a mishap",
+    "task": "identity"
+  },
+  {
+    "id": "B05",
+    "observation": "b.obs.fastbind",
+    "options": [
+      "b.proc.bind"
+    ],
+    "label": "Seller bind",
+    "task": "identity"
+  },
+  {
+    "id": "B06",
+    "observation": "b.app.claybind",
+    "options": [
+      "b.app.bindwillow"
+    ],
+    "label": "Claybind",
+    "task": "identity"
+  },
+  {
+    "id": "B07",
+    "observation": "b.obs.claydesk",
+    "options": [
+      "b.app.claybind",
+      "b.app.clayindex"
+    ],
+    "label": "Policy desk",
+    "task": "identity"
+  },
+  {
+    "id": "B08",
+    "observation": "b.app.tollivern",
+    "options": [
+      "b.proc.quote",
+      "b.proc.bind"
+    ],
+    "label": "Tollivern",
+    "task": "attachment"
+  },
+  {
+    "id": "B09",
+    "observation": "b.app.letterkiln",
+    "options": [
+      "b.proc.consent",
+      "b.proc.lossnotice",
+      "b.proc.settle"
+    ],
+    "label": "Letterkiln",
+    "task": "attachment"
+  },
+  {
+    "id": "B10",
+    "observation": "b.obs.adjustdesk",
+    "options": [
+      "b.proc.change",
+      "b.proc.assess"
+    ],
+    "label": "Adjustment desk",
+    "task": "attachment",
+    "recordLevel": true
+  },
+  {
+    "id": "B11",
+    "observation": "b.obs.adjusttrace",
+    "options": [
+      "b.proc.change",
+      "b.proc.assess"
+    ],
+    "label": "Adjustment desk",
+    "task": "attachment"
+  },
+  {
+    "id": "B12",
+    "observation": "b.obs.lateloss",
+    "options": [
+      "b.ver.wren4",
+      "b.ver.wren5"
+    ],
+    "label": "Transit theft",
+    "task": "selection"
+  },
+  {
+    "id": "B13",
+    "observation": "b.obs.boundary",
+    "options": [
+      "b.ver.wren4",
+      "b.ver.wren5"
+    ],
+    "label": "Cutover incident",
+    "task": "selection"
+  }
+]

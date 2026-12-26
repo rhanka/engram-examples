@@ -1,0 +1,26 @@
+{
+  "programme": "Veyrill Nine",
+  "builder": "Ulvaryn Airframes",
+  "seats": 9,
+  "plant": "Mosswick",
+  "operator": "Tirrow Shoal",
+  "panels": "Pellovar Loom",
+  "supplier": "Nemmoric Works",
+  "need": { "id": "a.need.latch", "label": "Retain the aft hatch latch under island landing loads" },
+  "routes": [
+    { "id": "a.route.six", "drawing": "a.drawing.six", "revision": 6, "part": "a.part.stopsix", "offsetMicrons": 3200, "first": "01", "last": "08", "batch": "Kest-4", "approved": "2045-02-10" },
+    { "id": "a.route.seven", "drawing": "a.drawing.seven", "revision": 7, "part": "a.part.stopseven", "offsetMicrons": 3450, "first": "09", "last": "24", "batch": "Sorn-5", "approved": "2045-05-12" }
+  ],
+  "lines": [
+    { "id": "a.line.kest", "receipt": "a.receipt.kest", "batch": "Kest-4", "ordered": 10, "received": 10, "invoiced": 10, "unitCost": 17200 },
+    { "id": "a.line.sorn", "receipt": "a.receipt.sorn", "batch": "Sorn-5", "ordered": 24, "received": 24, "invoiced": 24, "unitCost": 18500 },
+    { "id": "a.line.short", "receipt": "a.receipt.short", "batch": "Kest-3", "ordered": 6, "received": 4, "invoiced": 6, "unitCost": 17200 }
+  ],
+  "deliveries": [
+    { "id": "a.delivery.01", "serial": "01", "date": "2045-04-06" },
+    { "id": "a.delivery.02", "serial": "02", "date": "2045-04-12" }
+  ],
+  "report": { "id": "a.case.02", "serial": "02", "date": "2045-05-03", "label": "Mechanic reports aft stop movement after landing" },
+  "change": { "id": "a.change.stop", "chair": "Etra Nelven", "risk": "Loss of latch retention", "action": "Shift stop holes and witness each refit", "creditReview": "a.line.kest", "blockedBatch": "Kest-4", "approved": "2045-05-12" },
+  "labourCost": 4500
+}

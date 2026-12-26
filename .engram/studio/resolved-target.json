@@ -1,0 +1,106 @@
+{
+  "schema": "graphify_resolved_target_v1",
+  "target_id": "mystery_public_studio",
+  "target_hash": "sha256:325b30962732f68dcb3d609ada4bd78d26a98e379fa28f0ffdff10950baf6e3a",
+  "graphify_version": "0.14.1-qa",
+  "producer": {
+    "name": "mystery_actualize",
+    "source_bundle": ".graphify/scratch/republish-0.14.1/bundle",
+    "note": "Republish existing 0.14.1 reassembly with full citation sidecar and resolved QA target."
+  },
+  "artifacts": {
+    "graph.json": {
+      "bundle_path": "graph.json",
+      "source_path": ".engram/studio/graph.json",
+      "source_kind": "generated",
+      "sha256": "sha256:eca012636d3db9c08da6376e22d61d1ccd0b610b4ccfdc297222b7fe0104dc9f"
+    },
+    "scene.json": {
+      "bundle_path": "scene.json",
+      "source_path": ".engram/studio/scene.json",
+      "source_kind": "generated",
+      "sha256": "sha256:edc1f0f5d714886d405543269dd8c93276246335260cf0a374987d62dba558b4"
+    },
+    "entities.json": {
+      "bundle_path": "entities.json",
+      "source_path": ".engram/studio/entities.json",
+      "source_kind": "generated",
+      "sha256": "sha256:68ca4ecf8c6a5bf6fa8d3997efe1f8613479895c903f9faa69656b2eeec633c2"
+    },
+    "reconciliation-candidates.json": {
+      "bundle_path": "reconciliation-candidates.json",
+      "source_path": ".engram/studio/reconciliation-candidates.json",
+      "source_kind": "generated",
+      "sha256": "sha256:1233b4a06ad79800a9c69f25400ea5151e26c4f36389a0bf218ea2d16f20f6f3"
+    },
+    "workspace-manifest.json": {
+      "bundle_path": "workspace-manifest.json",
+      "source_path": ".engram/studio/workspace-manifest.json",
+      "source_kind": "generated",
+      "sha256": "sha256:df74b497176ae273d25da53926d3d752582361d633de02c141457768fb33a884"
+    },
+    "ontology/citations.json": {
+      "bundle_path": "ontology/citations.json",
+      "source_path": ".engram/studio/ontology/citations.json",
+      "source_kind": "generated",
+      "sha256": "sha256:c6d5daf15809ac2974a5905a2bd6192b15c669ac48d3857456943f3fa11a653b"
+    }
+  },
+  "resolved_policy": {
+    "corpus_type": "entity-corpus",
+    "citations": {
+      "extraction": {
+        "mode": "all_extracted",
+        "contract_id": "graphify_all_extracted_entity_citations_v1",
+        "contract_hash": "sha256:c4f4f4dd1d972896681723daa9388dc8e1bb33fbdc5b8a8f6ede96362d83e916",
+        "contract": {
+          "schema": "graphify_citation_extraction_contract_v1",
+          "id": "graphify_all_extracted_entity_citations_v1",
+          "mode": "all_extracted",
+          "requirements": {
+            "emit_all_extracted_citations_per_entity": true,
+            "bounded_samples_allowed": false,
+            "minimum_one_citation_only_allowed": false,
+            "same_entity_merge": "union_by_citation_identity",
+            "inline_projection_is_not_storage": true,
+            "full_store_required_when_display_full": true
+          },
+          "citation_identity": [
+            "source_file",
+            "page",
+            "section",
+            "paragraph_id"
+          ]
+        },
+        "assembly": {
+          "same_entity_merge": "union_by_citation_identity",
+          "dedupe_key": [
+            "source_file",
+            "page",
+            "section",
+            "paragraph_id"
+          ]
+        }
+      },
+      "describeCap": "all",
+      "display": "full",
+      "inline": {
+        "mode": "top_k",
+        "top_k": 8
+      },
+      "sidecar": {
+        "path": "ontology/citations.json",
+        "required": true
+      }
+    }
+  },
+  "extraction_units": [
+    {
+      "id": "republish-0.14.1-reassembly",
+      "source_path": ".engram/studio/graph.json",
+      "contract_id": "graphify_all_extracted_entity_citations_v1",
+      "contract_hash": "sha256:c4f4f4dd1d972896681723daa9388dc8e1bb33fbdc5b8a8f6ede96362d83e916",
+      "citation_mode": "all_extracted"
+    }
+  ]
+}
