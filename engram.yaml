@@ -76,12 +76,9 @@ quality:
         extraction:
           mode: all_extracted
           require_producer_proof: true
-          # Engram accepts this alias for both the archived and current producer contracts.
           contract_id: engram_all_extracted_entity_citations_v1
           allowed_contract_hashes:
             - sha256:2ab13c539418234a812beebd59922a38c8e52473cfebe9c6fb5ef864488891ed
-            # Producer proof of the existing Studio bundle.
-            - sha256:c4f4f4dd1d972896681723daa9388dc8e1bb33fbdc5b8a8f6ede96362d83e916
           require_batch_coverage: true
         display: full
         inline:

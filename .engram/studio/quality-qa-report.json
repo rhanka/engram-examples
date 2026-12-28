@@ -1,16 +1,16 @@
 {
   "schema": "engram_qa_report_v1",
   "target_id": "mystery_public_studio",
-  "target_hash": "sha256:325b30962732f68dcb3d609ada4bd78d26a98e379fa28f0ffdff10950baf6e3a",
-  "manifest_hash": "sha256:0ff405b3d7e0c633388b17d054854d15e4544a14579f915a9843f172ee42e989",
+  "target_hash": "sha256:b2a8fa7c48955451e5628d29d220ee0b87dcd6a6a1a7a9a61a2f5a2112227559",
+  "manifest_hash": "sha256:a904dc760b5da54a61bce2b784916e1103c7e6d7fd9724b1190826635483f9f0",
   "bundle_path": ".engram/studio",
   "artifact_hashes": {
     "entities.json": "sha256:68ca4ecf8c6a5bf6fa8d3997efe1f8613479895c903f9faa69656b2eeec633c2",
     "graph.json": "sha256:eca012636d3db9c08da6376e22d61d1ccd0b610b4ccfdc297222b7fe0104dc9f",
-    "ontology/citations.json": "sha256:c6d5daf15809ac2974a5905a2bd6192b15c669ac48d3857456943f3fa11a653b",
-    "reconciliation-candidates.json": "sha256:1233b4a06ad79800a9c69f25400ea5151e26c4f36389a0bf218ea2d16f20f6f3",
+    "ontology/citations.json": "sha256:8896d2be454eb324dcf28c4b64bf3828b8d6f00516dbc8e720cdb2e76fbacf2d",
+    "reconciliation-candidates.json": "sha256:121ebb52c5248569e34c447017e9cf2641c636d90e437b15dce01122d0a1cbc2",
     "scene.json": "sha256:edc1f0f5d714886d405543269dd8c93276246335260cf0a374987d62dba558b4",
-    "workspace-manifest.json": "sha256:df74b497176ae273d25da53926d3d752582361d633de02c141457768fb33a884"
+    "workspace-manifest.json": "sha256:ca8a414b338367578e6c76e4ab5775223b95ccb61ae1bad481348c926bd5ec48"
   },
   "status": "passed",
   "summary": {
@@ -37,8 +37,8 @@
       "id": "manifest.target_hash",
       "severity": "info",
       "message": "manifest target_hash must match current target config",
-      "expected": "sha256:325b30962732f68dcb3d609ada4bd78d26a98e379fa28f0ffdff10950baf6e3a",
-      "actual": "sha256:325b30962732f68dcb3d609ada4bd78d26a98e379fa28f0ffdff10950baf6e3a"
+      "expected": "sha256:b2a8fa7c48955451e5628d29d220ee0b87dcd6a6a1a7a9a61a2f5a2112227559",
+      "actual": "sha256:b2a8fa7c48955451e5628d29d220ee0b87dcd6a6a1a7a9a61a2f5a2112227559"
     },
     {
       "id": "manifest.citations.extraction.mode",
@@ -51,8 +51,8 @@
       "id": "manifest.citations.contract_hash",
       "severity": "info",
       "message": "manifest contract hash must match canonical contract",
-      "expected": "sha256:c4f4f4dd1d972896681723daa9388dc8e1bb33fbdc5b8a8f6ede96362d83e916",
-      "actual": "sha256:c4f4f4dd1d972896681723daa9388dc8e1bb33fbdc5b8a8f6ede96362d83e916"
+      "expected": "sha256:2ab13c539418234a812beebd59922a38c8e52473cfebe9c6fb5ef864488891ed",
+      "actual": "sha256:2ab13c539418234a812beebd59922a38c8e52473cfebe9c6fb5ef864488891ed"
     },
     {
       "id": "manifest.citations.contract_schema",
@@ -82,7 +82,7 @@
       "id": "manifest.extraction_units.republish-0.14.1-reassembly.contract_hash",
       "severity": "info",
       "message": "extraction unit contract hash must be allowlisted",
-      "actual": "sha256:c4f4f4dd1d972896681723daa9388dc8e1bb33fbdc5b8a8f6ede96362d83e916"
+      "actual": "sha256:2ab13c539418234a812beebd59922a38c8e52473cfebe9c6fb5ef864488891ed"
     },
     {
       "id": "manifest.artifacts.graph.json.bundle_path",
@@ -213,8 +213,8 @@
       "id": "manifest.artifacts.reconciliation-candidates.json.sha256",
       "severity": "info",
       "message": "artifact hash must match bundle bytes",
-      "expected": "sha256:1233b4a06ad79800a9c69f25400ea5151e26c4f36389a0bf218ea2d16f20f6f3",
-      "actual": "sha256:1233b4a06ad79800a9c69f25400ea5151e26c4f36389a0bf218ea2d16f20f6f3"
+      "expected": "sha256:121ebb52c5248569e34c447017e9cf2641c636d90e437b15dce01122d0a1cbc2",
+      "actual": "sha256:121ebb52c5248569e34c447017e9cf2641c636d90e437b15dce01122d0a1cbc2"
     },
     {
       "id": "manifest.artifacts.workspace-manifest.json.bundle_path",
@@ -246,8 +246,8 @@
       "id": "manifest.artifacts.workspace-manifest.json.sha256",
       "severity": "info",
       "message": "artifact hash must match bundle bytes",
-      "expected": "sha256:df74b497176ae273d25da53926d3d752582361d633de02c141457768fb33a884",
-      "actual": "sha256:df74b497176ae273d25da53926d3d752582361d633de02c141457768fb33a884"
+      "expected": "sha256:ca8a414b338367578e6c76e4ab5775223b95ccb61ae1bad481348c926bd5ec48",
+      "actual": "sha256:ca8a414b338367578e6c76e4ab5775223b95ccb61ae1bad481348c926bd5ec48"
     },
     {
       "id": "manifest.artifacts.ontology/citations.json.bundle_path",
@@ -279,8 +279,8 @@
       "id": "manifest.artifacts.ontology/citations.json.sha256",
       "severity": "info",
       "message": "artifact hash must match bundle bytes",
-      "expected": "sha256:c6d5daf15809ac2974a5905a2bd6192b15c669ac48d3857456943f3fa11a653b",
-      "actual": "sha256:c6d5daf15809ac2974a5905a2bd6192b15c669ac48d3857456943f3fa11a653b"
+      "expected": "sha256:8896d2be454eb324dcf28c4b64bf3828b8d6f00516dbc8e720cdb2e76fbacf2d",
+      "actual": "sha256:8896d2be454eb324dcf28c4b64bf3828b8d6f00516dbc8e720cdb2e76fbacf2d"
     },
     {
       "id": "graph.min_nodes",

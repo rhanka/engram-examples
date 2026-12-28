@@ -14,7 +14,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#work"
       ],
       "confidence": 0.9,
-      "cache_key": "37ea8dd556f1c9c981c9eba3b88db22fcf612bd273005b51de5f8c18d67b41e7",
+      "cache_key": "bb8fc0093eaf1ae0a3e6e8d5f7b27f2a33557467144f959d52052b925c2b15bf",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -33,7 +33,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#work"
       ],
       "confidence": 0.9,
-      "cache_key": "0a21cdc02f65bcfa198cfb0087de72d3daa3c7b222b6b07216373022066d03bf",
+      "cache_key": "cc41a5f26d71ebe28511475e3b73a4aca95f92c60821e5787485c4c9d6647409",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -52,7 +52,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#work"
       ],
       "confidence": 0.9,
-      "cache_key": "5c7d391bed9f2bb6b87e5b0a1c7be4e198a1949c974a44659a622e5575c5e6dc",
+      "cache_key": "a8c183ed81d2cac9ddd176bfd44526bb376eb25bbed2a1efdee9d1e0e5f74afb",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -71,7 +71,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#story"
       ],
       "confidence": 0.9,
-      "cache_key": "c856d322c93aa8d53e31c886960ab32ddc01f3aeb68df106baa2a8513d891b78",
+      "cache_key": "ffa71f8ebcb62e6cded4f36ade020534c42207c602c9618da34b4662107b2db3",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -90,7 +90,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#story"
       ],
       "confidence": 0.9,
-      "cache_key": "2beea4261f6371e7d51de0a6aa1778466253c1a93265a24145cb8664c5c9f311",
+      "cache_key": "6ae58c0600cbb3362bb6c6a6983e96c6f331ad145f43dd128e2a5e08c05da098",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -109,7 +109,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#story"
       ],
       "confidence": 0.9,
-      "cache_key": "384a9ded1f82fe8f0134d7f1e2add61b8d4652f5dc090d46bf182890fe5869ad",
+      "cache_key": "1f501c1bd20495a3db32a040342caaf175ebdc0389afec95f4428b8bddf68a7a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -128,7 +128,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#story"
       ],
       "confidence": 0.9,
-      "cache_key": "49731cb62b42794e0a27e0d4bb1f48b3d236a9e9fec3edac97b0f9d715aa2913",
+      "cache_key": "280ea5ae501765e5cf94fbb493b1552148babec581719d340903ec78cd68430e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -147,7 +147,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#story"
       ],
       "confidence": 0.9,
-      "cache_key": "10f978e9c95967637407cf845fb76e1554a222a4936158b754c5bb0711e60811",
+      "cache_key": "7dc8fa32f706591287d624f93e0148a5b7277d41bbb8afc836663243b3924cf3",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -166,7 +166,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "0ab743de7dd3bc01f2aa085558a2c74f583689650ea78c01a892e1e75473f025",
+      "cache_key": "70c4bc55f9827926a63b834101612e4cbbbe839f57216d47a6a5af35e195b1f9",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -185,7 +185,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#a-scandal-in-bohemia"
       ],
       "confidence": 0.9,
-      "cache_key": "a8202da01f0878e7c105b95917f7379ee163f57b94f6bc5e53e11377326ce050",
+      "cache_key": "e957a13c642037d6fbe8cf1deb3b76928a03ca1083ea7f3661b602305e14991d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -204,7 +204,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#the-arrest-of-arsene-lupin"
       ],
       "confidence": 0.9,
-      "cache_key": "0a5e566dec4deb61f4f62b097d9a98b28e6e70b0d8a146c3079c17fedc7ea9ee",
+      "cache_key": "5cdc85964bf8a9e2a7d44b8cd73eb6a9d8663752632311104d2f34080d300aaf",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -223,7 +223,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#the-queen's-necklace"
       ],
       "confidence": 0.9,
-      "cache_key": "7c8a9b6463184edb5646be895187bd33fdb7cb09a4cc493248bf1d80b01f3114",
+      "cache_key": "9224d862ae3efad8a0d27b1b48055c0672df27ff03ecdafe437991ce0c0dd7fb",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -248,7 +248,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part I, Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "073b442bb8b9253acebc997b5bcd3bbc19e87b35af4111e22c5ee0f2453d4a1a",
+      "cache_key": "537752e891ca69d1260b8848fde4ac216b4eeb593f21fb9a2681be06e9bdc5c8",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -272,7 +272,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "689cab3403495dd40286c1df791ebc719f2c967ffa6a1ce4c1d3d57ab3ba744d",
+      "cache_key": "031336c89b4df82fb8fc02c1c9fce42d821e1675cfce6260b8fac2eddc58a9ca",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -291,7 +291,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "6d8ee1537567f5e9d50f5fc10f8623356300c26119649395a3bcdce05b0bb6c6",
+      "cache_key": "a2b88832f07cc60f4995377a6579ad55018627ed44b250c98992ae797f764abc",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -310,7 +310,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-2"
       ],
       "confidence": 0.9,
-      "cache_key": "0206d0c93a9773542ca0eff3e75a65d21f3e60dcdbbe2393bb46acc8ff1374eb",
+      "cache_key": "8f4fb0122a06b5ae59e91805677668651431918f5421cf774a822a8387e647ad",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -329,7 +329,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "0b2eb5b60d5186d8484c300e2ee6c5ffc2978666e2d1f5962d7f26c2b4fd6dfc",
+      "cache_key": "164b6a2e640f086db296ca839fd09a4299bbcee7540571ae6c012f06a8f91232",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -348,7 +348,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "96e3a917b7c0165c582453c3bf6488bb4e7d98ee851ad08812de8cbcb0459220",
+      "cache_key": "35a62b88fb957230334410a3ee05cc286a1140a7a4c6170bf78162ce62125408",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -367,7 +367,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#a-scandal-in-bohemia"
       ],
       "confidence": 0.9,
-      "cache_key": "e0493fff6007ee1f28d701b981e035b4cecc4f8303067a4b7679afe1818f3256",
+      "cache_key": "d9cd076c84998a794e98af1e0dbd57edcf1584b2eb67959e2f3818292ad6c67c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -386,7 +386,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#a-scandal-in-bohemia"
       ],
       "confidence": 0.9,
-      "cache_key": "467e8401f4789168eefb2f1a9fafeeda8bd2cee2c628797fce5b0e8dac0257b2",
+      "cache_key": "0cdf030273bcf085632122d7d0d53c1f22a52aad0c9a74a9f7319e61eae2e25d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -405,7 +405,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#the-red-headed-league"
       ],
       "confidence": 0.9,
-      "cache_key": "940bd161c998f1f41e93a501708f7545c7e4aff1029a05d45b45e6a3e41bfca0",
+      "cache_key": "47dac13ca3754ecd9467b694c67e12943c0c72bbca05a9f22cfe93206fd7f763",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -424,7 +424,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#the-red-headed-league"
       ],
       "confidence": 0.9,
-      "cache_key": "cd9eef54913ef2dda2e5461bb1607cb8f55906ff22ebad025e7f8bdd80c755c1",
+      "cache_key": "4f76a1667a47f8833c80ee28663ae1be9bd6587a52e5b3ff24f6546ef06005f0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -447,7 +447,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Chapter Two / Chapter Four"
       ],
       "confidence": 0.9,
-      "cache_key": "87930e869d863e0803fdd356bf3fad515c5d60068cb664cb363c63bbb1ab6ee6",
+      "cache_key": "883782e9a37ca8b7a696d9c00405406a5f122692a040aff8c3b0befaaf175f8d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -469,7 +469,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Chapter Two / Chapter Nine"
       ],
       "confidence": 0.9,
-      "cache_key": "f9b89270aa9fad44b9bd3d4a46021c118cf710c2f7836079ed693eff7c50da51",
+      "cache_key": "1b211d6abab5545d6bb0b64b7460726bf6b2ba9b3120694ae7148a222cb0ac77",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -490,7 +490,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Chapter Two / Chapter Eight"
       ],
       "confidence": 0.9,
-      "cache_key": "17f9f971e852ce6d6e9c6f17e1b38e55ab69cd2f86e76c3c2f5c284941a1e973",
+      "cache_key": "505d90fe9a05f98446d45f46d964ff5b2d03f8e1d434b87940aa7161f8c7048a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -509,7 +509,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#case-evidence"
       ],
       "confidence": 0.9,
-      "cache_key": "62b88cd51d251e54d24c8c04d7f03713a54139c31c27426f63a53f01ce9ca1a7",
+      "cache_key": "1848a23c10072518ef3a892322d6ab31a2223f17cc26fc31cd7fc746f2835ed1",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -528,7 +528,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#the-red-headed-league"
       ],
       "confidence": 0.9,
-      "cache_key": "b96b587336307924004a0548c3aee91b0f4a07a6377b0220b04f30994794a419",
+      "cache_key": "9d7b44f8527230a59508574033881542fe96d0ab11e7e61505ccf637965138be",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -547,7 +547,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "3eb7f6ba4c65006bcba66ee10e6b317d113ca953c2b27d8e59bc00f3ad6bc16a",
+      "cache_key": "ad78535fd850c4ab9cb0d98fc01240e8f4394e03d1fddbe35e8d7bfdf9efe8c2",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -566,7 +566,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-2"
       ],
       "confidence": 0.9,
-      "cache_key": "4eb98fbc3cd5f0352a44c21c8000cd69bdf17fa18ef79bb8031dce3c02423d31",
+      "cache_key": "021435d0cb01c5559f1638636403ae921f7288d00ffaba43171fabb7dfbf5dee",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -585,7 +585,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#laboratory-scene"
       ],
       "confidence": 0.9,
-      "cache_key": "3d242ec77f6e7de5e11c775bcd46ac31176e33a5267c685058a70d4e7e93d188",
+      "cache_key": "4b54b5e70914f84ccba2167d6bcfa1d136cdec7b7f8d7539dc9bc302353e9b36",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -604,7 +604,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#a-scandal-in-bohemia"
       ],
       "confidence": 0.9,
-      "cache_key": "2943dac6d7c00b19a5bcfe0cee59214fca2570969fdca04c9f2a1ec8a5aebc8b",
+      "cache_key": "9203630c8d15c39659145abd1f3b507668e56434ebdd402ed550b892cc961feb",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -623,7 +623,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#the-red-headed-league"
       ],
       "confidence": 0.9,
-      "cache_key": "84399b7e14e858ed76ee6c52e33a5b6dd89d01ddb60ae02b2b2fe6ff407e86ba",
+      "cache_key": "4a907d59d946a8b8f0f99c73df502af2b3d6e1cddc720d3b9e7658d1b3d51caf",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -642,7 +642,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#the-arrest-of-arsene-lupin"
       ],
       "confidence": 0.9,
-      "cache_key": "fc7ed04516ccd2843eee224709e45c10ab2c0f1f249bc2432b6b4b9fae003558",
+      "cache_key": "4ea6589bb74573e004e503ab51114ae0a02bcd4b0b4c4a315f231cbb4a8e9a48",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -661,7 +661,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#the-arrest-of-arsene-lupin"
       ],
       "confidence": 0.9,
-      "cache_key": "f34e7c62db3736c1268e1db5644ea1d2c7b3f2f07a41cc3f0deaa0b15487e527",
+      "cache_key": "15160acd47ca54a0a799b08df1c93804edd9677645074fca7b13a67aab165c27",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -681,7 +681,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of Wisteria Lodge / The Adventure of the Red Circle"
       ],
       "confidence": 0.9,
-      "cache_key": "e1bb68f2c9b4fecf7521d3c31b043cc7ed50aeb8af1cbca737621658c3e2fa93",
+      "cache_key": "409f4434dfb650430bd42d038b78000c326c330cf268bce07e1a253a5f1bd60c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -703,7 +703,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Empty House"
       ],
       "confidence": 0.9,
-      "cache_key": "4a6fc56d03dd464e48197fcf59565fd6adf82bb8bed031cb8af65107dd899072",
+      "cache_key": "3254eca1905811f2b23c6460d9dbbec2b48eeaa631d1a5fdfdb86994cf38efd6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -722,7 +722,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "987c52b95da5166913859f4a3e8fa308a97c84d4ae3a491769dda4df5d75a9cc",
+      "cache_key": "f241479bbc05484cf35d1c21990711dbb9146080464b2a21c4da2a6d8ea5b804",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -741,7 +741,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-2"
       ],
       "confidence": 0.9,
-      "cache_key": "29d2d4bf736234a9972874d906ebab156ea43e0bdb81bfa5f6b1565bf84e0849",
+      "cache_key": "6e2c5c7f44df514ebb2297ea681276b0e877970676fb854907caa2023b3b70d1",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -760,7 +760,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-2"
       ],
       "confidence": 0.9,
-      "cache_key": "55912664f1a40393c78e87c6845feb879e584c1ca654fc363eb899d1c57d8e3f",
+      "cache_key": "6bdb372b8ea3fdb59e1f537699fa810912842855880aada73c02e10ee9695542",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -779,7 +779,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#a-scandal-in-bohemia"
       ],
       "confidence": 0.9,
-      "cache_key": "4fe1cc13ff278a1d30299630ed3cd4b0e14497a2bdfcd61b7bdb8af10fbec5b9",
+      "cache_key": "9e915793d0a3a97c3f71edff0da63b2409d067fa975ca4c30372bedb2cdbf560",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -798,7 +798,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#a-scandal-in-bohemia"
       ],
       "confidence": 0.9,
-      "cache_key": "6f038ce9ed60c0769047e6b90cde7f75c537740f6d144e4f375b90c743f504bd",
+      "cache_key": "3cd0c1de965e33cae2d9532b1ff3a8cd1d0f03f9277c61c6b34998a6d9883e9c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -817,7 +817,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#the-red-headed-league"
       ],
       "confidence": 0.9,
-      "cache_key": "157c9c00639cc43eeb3fe8ceb6ef3917de0c42d9c19be41c58940ad134cd076c",
+      "cache_key": "95ef0711267c2fb11486d8a784c91faa0a317c3d6c3fbad6a06b8a1689c26e9e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -836,7 +836,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#the-red-headed-league"
       ],
       "confidence": 0.9,
-      "cache_key": "cd3a55945fbe38774d5ec324fe6075998542817a07a369d45cd19e81fd478d8d",
+      "cache_key": "6f7b70e9fa3e24cd49f5c9e1e640479e1ce32298e16ff4e15539e136f1913d47",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -855,7 +855,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#the-red-headed-league"
       ],
       "confidence": 0.9,
-      "cache_key": "6aa50ff02542dd498af9c7500471274b4721b99c0c7c4abe9053fdff66a97959",
+      "cache_key": "10d484a27085f5f155971f41aae0eca13649c2f4ed721d0d2f387a41eddda5d0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -874,7 +874,7 @@
         "corpus/sherlock-holmes/the-hound-of-the-baskervilles/text.txt#work"
       ],
       "confidence": 0.9,
-      "cache_key": "85a78fa9898c16e30ba75d1d692c368b9160587791869d0ab5900dcd23cb1d34",
+      "cache_key": "fea4655e9ff8fc43551cfa7da90edcb401c689c4e906957b62b0ebdab3e2f41d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -893,7 +893,7 @@
         "corpus/father-brown/the-innocence-of-father-brown/text.txt#work"
       ],
       "confidence": 0.9,
-      "cache_key": "99fb208ff8969b1c2038cfe8cc46b1e4e5d62d138567df5c4a98467bc1dbcc2d",
+      "cache_key": "bd0c7de8384dff8bbfcf521f3d6662f045550b1da303395171063480284cdc94",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -914,7 +914,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#The Absence of Mr Glass"
       ],
       "confidence": 0.9,
-      "cache_key": "3b78f4238a2cef822bac1e34599bead072c66ed54ed5e8f9195f81011feb8d5a",
+      "cache_key": "d946d10a224591933edf5324ab8775c83f64496b2cfb3067bd783e67c51f5c2b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -933,7 +933,7 @@
         "corpus/dr-thorndyke/the-red-thumb-mark/text.txt#work"
       ],
       "confidence": 0.9,
-      "cache_key": "d27a5be3f77db10ccd3a3a89cd4bb88773e7c0fd38443bff0f0a8e6b32a72164",
+      "cache_key": "05927c234b6fa59bf454cf6b0f354c268f17b197141c7ba95e39cb410aab929a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -955,7 +955,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "fe53279d78a92d12956301837a2fd77c686ebe955411c9eefa3f40ca73417d86",
+      "cache_key": "b3d2ca6b82e1d42b4e9cc8ad300942fd1c4398e26d25a7a536c20b2191ff4309",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -974,7 +974,7 @@
         "corpus/raffles/the-amateur-cracksman/text.txt#work"
       ],
       "confidence": 0.9,
-      "cache_key": "d279455847d47fa926bc0b09a2f4cb3d096da1f811aef002b2ad47a655b4c697",
+      "cache_key": "812301c3ded5a1037ec6fc27024aab1f71fe62b9e37f1f5db296a9fc64617786",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -996,7 +996,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#No Sinecure"
       ],
       "confidence": 0.9,
-      "cache_key": "d6b2e8ce393d31b6dc48e6b0749e9e72357945969f4bb1e41cca1bdd30f925de",
+      "cache_key": "ef57d4b757b2e6b8f893cac96e94c6104174d541cbf95a7622bb0e7a197c768f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1015,7 +1015,7 @@
         "corpus/sherlock-holmes/the-hound-of-the-baskervilles/text.txt#case"
       ],
       "confidence": 0.9,
-      "cache_key": "6455611457a0d73a2696f70295e2ea868b5797b6e8892ec3bb743190956bf2f9",
+      "cache_key": "61bb3957a20742e36a33ef33ffe380a14eb272e353f9ad0c1d2f320da272540c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1034,7 +1034,7 @@
         "corpus/sherlock-holmes/the-hound-of-the-baskervilles/text.txt#case"
       ],
       "confidence": 0.9,
-      "cache_key": "61bab530fcda749af43d61993804386b564fdd82bb3fd753ba7c1ff0a940fd30",
+      "cache_key": "efa55a28e6ae03ac87b196eb62607d2dc30f3be21d9113da9f1fc6d81ad88dc6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1055,7 +1055,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#The Duel of Dr Hirsch"
       ],
       "confidence": 0.9,
-      "cache_key": "8220ef70625abcc6087f5399a4ef5778e38900ad723f44c08ca6269189ebcbc7",
+      "cache_key": "9d617f03b0911816a8381ce38e0b0bf0d8f0ea90f115c2ccd82e0c6d8b079475",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1074,7 +1074,7 @@
         "corpus/father-brown/the-innocence-of-father-brown/text.txt#the-blue-cross"
       ],
       "confidence": 0.9,
-      "cache_key": "23cdeaef135f185d2f35cb95a00aa2a2a7ed9223e41fc1879657c3c65faec17b",
+      "cache_key": "858da82e5627af343a1e536d9621db2f613aab586eb266874c63f05c8560ee30",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1093,7 +1093,7 @@
         "corpus/dr-thorndyke/the-red-thumb-mark/text.txt#case"
       ],
       "confidence": 0.9,
-      "cache_key": "de5afc8d66568ab5195487a55a2b00a923cd3d9bd35465277f0fcd028302b1d8",
+      "cache_key": "38fa17380cae7b3d44563e6cb9e54194ec7a89b36999010533ada8a509fbb0b4",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1115,7 +1115,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#No Sinecure"
       ],
       "confidence": 0.9,
-      "cache_key": "b321701f9b4c54c91849b7280abf218f971b226d9c9c32d0e463cd9e5f21de46",
+      "cache_key": "24f3d3ba4f16f508f7169e7bc1fec508c15a5adfb906039770694b5311ae137c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1134,7 +1134,7 @@
         "corpus/arsene-lupin/arsene-lupin/text.txt#line 1-3"
       ],
       "confidence": 0.9,
-      "cache_key": "4edb00db690e026d1e8cec093e801c8eac23a3e028505cf3e76be7e5a3aeab96",
+      "cache_key": "129d8ac0117baa7d9460473693d77b3dce6b8b4b721ae17ab116767402dcfc1c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1156,7 +1156,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Title page"
       ],
       "confidence": 0.9,
-      "cache_key": "b99b31e263e3abdb7fde2b94661b2eed2018c73aaceba2c7d787f165e816dbdd",
+      "cache_key": "ea5c649b5386c1bdd2d2503c3ac5878df9e2658b0bfa869212879c3f1ab71e9b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1175,7 +1175,7 @@
         "corpus/arsene-lupin/arsene-lupin/text.txt#line 8518-8539"
       ],
       "confidence": 0.9,
-      "cache_key": "ff66aa9566a4ffa387b39267ce81d10a65f4bc0d319385e46fcd28a4ddc237c0",
+      "cache_key": "1718546887cc9b040528ff5dd5675e0165196fb5f6fd2c7dc5c9654be700a6b0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1194,7 +1194,7 @@
         "corpus/arsene-lupin/arsene-lupin/text.txt#line 3691-3694"
       ],
       "confidence": 0.9,
-      "cache_key": "6ea1daecfd4ce2b25fce66d32b74f3cf012b3e3f8a2dda7f8aec3ac8de2f49f6",
+      "cache_key": "f7e45280709d575d65e393a6fb32f1f08ad7b1abf59ba8bfd0894fa24f5c0dea",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1213,7 +1213,7 @@
         "corpus/arsene-lupin/arsene-lupin/text.txt#line 94-96"
       ],
       "confidence": 0.9,
-      "cache_key": "16699bbee6c4dd8cce660673cdee0a150162bd8ca212ac0378621313e6094560",
+      "cache_key": "9fdf4cf066c89f8640b496b3fc9f0ad2578b1aa5fedb93bd02fbe5a406647ae2",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1232,7 +1232,7 @@
         "corpus/arsene-lupin/arsene-lupin/text.txt#line 144-149"
       ],
       "confidence": 0.9,
-      "cache_key": "12feefc6c0ede915c164972cb652fe42705a67d87549e43c8d7eb82f0fa5fad3",
+      "cache_key": "be61a079605903434e2132eb79a32f8370d6e30aedec54d3a0adb24b79bf3128",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1251,7 +1251,7 @@
         "corpus/arsene-lupin/arsene-lupin/text.txt#line 1714-1720"
       ],
       "confidence": 0.9,
-      "cache_key": "40f664fe4c5afbf5c10390e69a33d4a0164538c3c9c8712366398d6d879e6feb",
+      "cache_key": "52a8800ff568b069e0c9e947a9f6dfd64ccb64847066a4ae96bc403819713816",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1271,7 +1271,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 1713"
       ],
       "confidence": 0.9,
-      "cache_key": "c173003e96a3b55570b7b40f222c199209a806e5e975af034b419cf4cb6bce30",
+      "cache_key": "8582ae6ca551981e092592ed807d5d7f62b3348464663a8040cb233e72b601a4",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1290,7 +1290,7 @@
         "corpus/arsene-lupin/arsene-lupin/text.txt#line 596-600"
       ],
       "confidence": 0.9,
-      "cache_key": "5dc597ce0849d36cfc7d421de9a94bdad1d52aa2a4976b32eb5a743e13c1551c",
+      "cache_key": "eb8b244d1762805b4be3baa1c1cd6df74963cbaf5f8d42c928e9486faae148d0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1309,7 +1309,7 @@
         "corpus/arsene-lupin/arsene-lupin/text.txt#line 3154-3158"
       ],
       "confidence": 0.9,
-      "cache_key": "9f86e82d2d5c463ebdc45c7b2485fb0afcc296511eb5f3ed8b021204768932a2",
+      "cache_key": "9e506c0dace475198ad61cdf31f080e5cfee22c89b47f0bd0d08e7557b392769",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1328,7 +1328,7 @@
         "corpus/arsene-lupin/arsene-lupin/text.txt#line 4607-4635"
       ],
       "confidence": 0.9,
-      "cache_key": "04a33b51e0a1923b2cd20a2879d05eda784efe8d6b57153bc31b361f33a7fdf8",
+      "cache_key": "cd11b9b98882497f6b07f8956a296d8ea30e299aaee78eb3059cd1a0caed5e29",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1347,7 +1347,7 @@
         "corpus/arsene-lupin/arsene-lupin/text.txt#line 1475-1510"
       ],
       "confidence": 0.9,
-      "cache_key": "1eccd30b512f287c76c12c5d5b9ce57faf4518c9d345d5b40082c016928a30c7",
+      "cache_key": "c3ad2c65706fa0914b51555ffcca9e07b6c50bd58edc2d926ac641fd2a4c1a4e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1366,7 +1366,7 @@
         "corpus/arsene-lupin/the-blonde-lady/text.txt#line 12-13"
       ],
       "confidence": 0.9,
-      "cache_key": "f92dff5bc77a83ffde8232d132241b1dca181910ea5958d11ff9e8b815b2de69",
+      "cache_key": "ab7886de8f1574e01aca74e0adee65d8adf5052d7e581b121da75d23b8722bbd",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1385,7 +1385,7 @@
         "corpus/arsene-lupin/the-blonde-lady/text.txt#line 393"
       ],
       "confidence": 0.9,
-      "cache_key": "7632979470c572fc9866e476748c57b1b3b3a7d60da0c990f09f71deb4bf922d",
+      "cache_key": "d2b3b4d70990bf95a9d5f3c222e3bebc060ca30919c8bee7a0dc67302c0a449b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1404,7 +1404,7 @@
         "corpus/arsene-lupin/the-blonde-lady/text.txt#line 375-376"
       ],
       "confidence": 0.9,
-      "cache_key": "d42ed8b530d1b90420177ae51870df40d4962340346a01b60e72a80ba6645678",
+      "cache_key": "779352f2ef2aca935b31e2adc39cc2dd04ce3a49cf2090ecc7b3c587f75e5017",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1423,7 +1423,7 @@
         "corpus/arsene-lupin/the-blonde-lady/text.txt#line 4050-4052"
       ],
       "confidence": 0.9,
-      "cache_key": "64a309aeed565b79dc12a6b6ac8df1ab787ae026b85deba17dd30f4883742615",
+      "cache_key": "2a73d6d50cde873e71b9378c0ed5bb0d0c3953d5ca7fc4440ece28f8ffd5fbd7",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1442,7 +1442,7 @@
         "corpus/arsene-lupin/the-blonde-lady/text.txt#line 3898-3901"
       ],
       "confidence": 0.9,
-      "cache_key": "f2c67bd30d6072b0ff1c52111c3b5a25d50f4ff7db75516daedfdb4183e8c52f",
+      "cache_key": "6d460d77d3108fe6de7e66811a2af5be06b121e893a03f98c0eb5dc7e13b2c03",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1461,7 +1461,7 @@
         "corpus/arsene-lupin/the-blonde-lady/text.txt#line 80-81"
       ],
       "confidence": 0.9,
-      "cache_key": "a467de8e7fb5afc1ef287e8dd6aac7cacc907399879cdc5e7dc7b02bbecac1fa",
+      "cache_key": "020be281b04453c30b16e2020b7607bc997ab4a64439a4032402997a195f27d7",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1480,7 +1480,7 @@
         "corpus/arsene-lupin/the-blonde-lady/text.txt#line 149-155"
       ],
       "confidence": 0.9,
-      "cache_key": "565ac1c1b195571f869b32c0044cdbe76f7ad443950be2ba9cd7434552f97da6",
+      "cache_key": "7464ce90fa1c5bdf64a954dc1ab7ef09cea993bc74ac3d4d9097e325b5cd5fa2",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1499,7 +1499,7 @@
         "corpus/arsene-lupin/the-blonde-lady/text.txt#line 1363-1366"
       ],
       "confidence": 0.9,
-      "cache_key": "16cf0a0dec5479116c53a1845f237c944be709c040d463835cf9057f9231361a",
+      "cache_key": "7349aa9542e9fd8d255ea2b05723c4b580f92ed356fe5d122f1dda8e63dd891a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1518,7 +1518,7 @@
         "corpus/arsene-lupin/the-blonde-lady/text.txt#line 443-461"
       ],
       "confidence": 0.9,
-      "cache_key": "503680874186d1f3c973ae1e6b26109ff25b8d8ffa73d8ad10101e74db8635fe",
+      "cache_key": "1ac6cad0fb6c11a00f92882b4ad62148d751a000375c3a07494a9b2beae47c88",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1537,7 +1537,7 @@
         "corpus/arsene-lupin/the-blonde-lady/text.txt#line 7524-7525"
       ],
       "confidence": 0.9,
-      "cache_key": "f3a747b2cfd2be92fc883e857c5150c35dbe351f31e69b4141ae1fe41d48d9d9",
+      "cache_key": "65cfa0e08e767b1c3f118dc02f65fc127475dea09a88381efde0debcf057c89d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1556,7 +1556,7 @@
         "corpus/arsene-lupin/the-blonde-lady/text.txt#line 46-60"
       ],
       "confidence": 0.9,
-      "cache_key": "dab2ff799f30b9b40a460baf2c2ae0cb97da512a503d72164624704de9ed0c1b",
+      "cache_key": "288d2735578d08419fef99729c9b10b0ff5b0376065767d87bfde8fea0b48d3a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1575,7 +1575,7 @@
         "corpus/arsene-lupin/the-blonde-lady/text.txt#line 63-64"
       ],
       "confidence": 0.9,
-      "cache_key": "8de102535b75801a1fcb5ec4803d3673f4e43c7b5775167d20bedf01c3c6765b",
+      "cache_key": "86b08272fbf9cbc89c6ca52eb3127c7efdc018d07db6b81fa3b89e6d45bce3ef",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1594,7 +1594,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 6"
       ],
       "confidence": 0.9,
-      "cache_key": "36b81f523798bfdb5382046e6ade332dd9d9a8736c4216aa58186cee3d6031f0",
+      "cache_key": "ccccfcbd199546e7fbb83328c4c7531783d1dc1288ed36b56109302e20a54393",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1613,7 +1613,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 165"
       ],
       "confidence": 0.9,
-      "cache_key": "3edd59e84947d71af0bfb98d1a9d3d34de2849f1fbf61ab344b588a1d62f2cff",
+      "cache_key": "e30b140153672e9ad83089107a3e2be4abcd0a421ab32c386337e682dfb829a1",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1632,7 +1632,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 3308"
       ],
       "confidence": 0.9,
-      "cache_key": "335bacf4819b3126dc0eef1115040c616694d3ebe9de720528593cee770b6ff5",
+      "cache_key": "d8b996cf889ac4c3e01c7c2bd0795ea7816d05aac776e32e41c0d273f7d4e30d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1651,7 +1651,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 93"
       ],
       "confidence": 0.9,
-      "cache_key": "33c73054e3893461c745e70e82b37ced04dca190179fa6832382d40c34e37ba5",
+      "cache_key": "fb464b28a7479fffdd758e07638bf4a319eadf1348e60cd14005c38c0537c928",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1670,7 +1670,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 103"
       ],
       "confidence": 0.9,
-      "cache_key": "0d773cd72f3cd07c48d579a434e9e4841303519e36a9481cc807bdc2f74b7de8",
+      "cache_key": "32eec9cc4323d5650e0bfd76bfd7c71140685ad5daf2e86e962ba45d77e93686",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1689,7 +1689,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 1024"
       ],
       "confidence": 0.9,
-      "cache_key": "60a69e7d2ed2cc9a716872b053d6515e0039dba58094a89da8e5747ece8d1bd1",
+      "cache_key": "263cc04ce14528719c2792229ad730a1389c5fe843896ff84245cc1ccf245ac8",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1708,7 +1708,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 2098"
       ],
       "confidence": 0.9,
-      "cache_key": "ca15ff11b18ffa1a168f6708e1f11cf1f5fdb4344fbf664a37bc08d25ab8821e",
+      "cache_key": "9090dff79dd5e0064f68a8e89250f10d8efd81880cffb154ba17492951887ec3",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1727,7 +1727,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 253"
       ],
       "confidence": 0.9,
-      "cache_key": "9189bd56d0f32fd1de5daef899a8f6aa35ca765264594554ba8b342704c99012",
+      "cache_key": "138d8da9a71f2011bec5ea8167345f3bfb72400c2b8f2306454bcbe5993d7e23",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1746,7 +1746,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 86"
       ],
       "confidence": 0.9,
-      "cache_key": "f18279da884cce49a42a625ecf72b3b8467c5607ce951637a6009cdef34e8d95",
+      "cache_key": "75195619390160eb7442cd2309edbadcfefd1180d8aff3a65d78145c7e8673ff",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1765,7 +1765,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 86"
       ],
       "confidence": 0.9,
-      "cache_key": "1e22e6cd2c1734b16f8089d0d6ac2ee4f604ecd96d43ec588c6b6f4a1ad31a2f",
+      "cache_key": "f55282b715ce114dcf52cfba99c553a0fc4078fe0ed830cddc38efc61c1e9d64",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1784,7 +1784,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 5531"
       ],
       "confidence": 0.9,
-      "cache_key": "9815c90b67d7dfcf6e06d381eaadd4fbdcb678f0341cdd3dfd71144e2aabea33",
+      "cache_key": "eefe1827f1a43886e8515a5fcc17a88ec341719d15d7dcf91f4ccd33982e7648",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1803,7 +1803,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 3074"
       ],
       "confidence": 0.9,
-      "cache_key": "6a74df401b4fe91647e86613eff4058136cda83f5914b0f9679663caf2a2ea86",
+      "cache_key": "68cc8543d9144b5e3d7238fe84d85289d292670dfc22dd74c72014809baf222b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1822,7 +1822,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 2085"
       ],
       "confidence": 0.9,
-      "cache_key": "88de8c23bf235206c225f5c469506db61afcb07d8a16435e2961b62faffb578b",
+      "cache_key": "ce12dced502abe9ce4d803ee1d1890cf8a0ad85b81de50bd4bc82b427f599e1b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1841,7 +1841,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 3281"
       ],
       "confidence": 0.9,
-      "cache_key": "a11f2f1fbedc8c271b332c36d24c48eb56de6a0b3a9fdb206c27052a12a7179c",
+      "cache_key": "39e73b5cf695d4a5ed16b857484f3a2781e92f095215c56b70575bfacbd7763e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1860,7 +1860,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 7707"
       ],
       "confidence": 0.9,
-      "cache_key": "0802aebc109343018ca2b7601ebfc0d410979b4ff06654743e5b369fea078db0",
+      "cache_key": "bf88946f9c3e730e8476f353460456050ab3b6bcdb890cf21cfa078e26345ea4",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1879,7 +1879,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 1183"
       ],
       "confidence": 0.9,
-      "cache_key": "2c055d2001b8c96a363cc47888ac25753cf8f3095de965734305984afa2c794c",
+      "cache_key": "642df0f17203f08f97818b0dcd4b8f224a6a348e08f1edb31ae4f2be95980e1b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1898,7 +1898,7 @@
         "corpus/arsene-lupin/the-crystal-stopper/text.txt#line 1403"
       ],
       "confidence": 0.9,
-      "cache_key": "40dc9ef61508185610402b5a9057f26904cef0bc5dcc484d2e2af9e7c8629bc2",
+      "cache_key": "71d8a94abed33ffbab5542f2725c54cb054f678504b85f6f75456e07afc3687c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1917,7 +1917,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Title page"
       ],
       "confidence": 0.9,
-      "cache_key": "6f151a94606b37054c060a1bc9a3d85456c7c12e806930873fcd7b89c0c7d369",
+      "cache_key": "74112923f046ef17afe3a4becda95516efb8be318039289227921e7587ed3591",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1936,7 +1936,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Chapter One / Chapter Two"
       ],
       "confidence": 0.9,
-      "cache_key": "3ef534e1e9d109dd5aa292487198e519c8f171f0b14498170b8e37a249eab013",
+      "cache_key": "bd495b06981b7a619d5ce3394d96bccfce20b77f6dc9c6fd92fab18cf6abb77d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1955,7 +1955,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Chapter One / Chapter Five"
       ],
       "confidence": 0.9,
-      "cache_key": "40da48c45c78742993085f543a835ceab7a0e6145005583336d1569c17842780",
+      "cache_key": "af2c6d995691df7e5cc5e417160262bd03027c9cb317fc5371aedd294f26c566",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1974,7 +1974,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Chapter One"
       ],
       "confidence": 0.9,
-      "cache_key": "c9b493ff5234c68fc271e7dbf81e606a232a561bfc844f4007cc363553fa4dbe",
+      "cache_key": "a7b2d8795dbf7d2ce02508f76c0a6ef9947e3144c0438d59d0b2fa33a3f5b9c3",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1993,7 +1993,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Chapter One / Chapter Four"
       ],
       "confidence": 0.9,
-      "cache_key": "8c820426d2dbc448e8b8b3495839336f07a3a6c6c355267e3e3816dcf86e965c",
+      "cache_key": "f50395f57193cefe7b742a10f3b57c4420c887464a61773e9e3862831f824a94",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2012,7 +2012,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Chapter One / Chapter Two"
       ],
       "confidence": 0.9,
-      "cache_key": "b5575be14ea6b4d4120bce642027d92ad4b87543b6924318b8fb0b69d56bcddc",
+      "cache_key": "1cb40b5a31b2389a5f2994d531d3b0f2fec732ef17d3ef2659382d9de4af0ded",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2031,7 +2031,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Chapter One"
       ],
       "confidence": 0.9,
-      "cache_key": "24efe31da7f03f39a0e30f7df7567e85f79ab74ab97f6563d7ecf1455ef39240",
+      "cache_key": "031809316e0cae4d636d524f20df7f3435a0b7112c56449617010815b897fd75",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2050,7 +2050,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Chapter Three"
       ],
       "confidence": 0.9,
-      "cache_key": "1448e42e7f0d89f97526ddfe11b79c629fe3b0d851dd5b508bcc088300032441",
+      "cache_key": "51f843fcb85d56a5620ff5cbf3778b774cec130faa514ea58011031b03c30b73",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2069,7 +2069,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Chapter Two / Chapter Five"
       ],
       "confidence": 0.9,
-      "cache_key": "d864203e37f211d8df778fc51e4ceacd77f061dc9900f30d29c5b14d69461697",
+      "cache_key": "5cd7942a791da89922754858dba13895168cd01debbe425d18b8640ee6185713",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2088,7 +2088,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Chapter Six / Chapter Ten"
       ],
       "confidence": 0.9,
-      "cache_key": "36cae7ee3d25d25a7810803e8123ea317c8ca981546f0094f12aeffca8941105",
+      "cache_key": "0f47083f367eaaf009818f7b7e88ac68a36aa79cc53e375f4a96ac6506d50c46",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2107,7 +2107,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Chapter Six / Chapter Seven"
       ],
       "confidence": 0.9,
-      "cache_key": "56d276af6dab07ffb1fd3aabbc4b31d84d7f05db20e9f5667fa6714c6a87d64e",
+      "cache_key": "cb239a0554aba8b45412c25df9f42b5de1cf76723859090c68dd7585ae8f1a45",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2126,7 +2126,7 @@
         "corpus/arsene-lupin/the-hollow-needle/text.txt#Chapter Two"
       ],
       "confidence": 0.9,
-      "cache_key": "f7d3ab353bc49f8856d677c964be3c81ac8ac9b16af01fec49b84e3cd037df1a",
+      "cache_key": "621e858cfd01e3f716b41c78cb558dd41da03f3f35c5a9d15b2437f73740d4a1",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2145,7 +2145,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#Title page / Preface"
       ],
       "confidence": 0.9,
-      "cache_key": "331f53c4569dace29adc913f9e1c267424c94f3d0f53b752fdbe04bfbd963aa6",
+      "cache_key": "37ac942bf3b4060e27aedfa06dc1a7733ea3003fc72c600f54d7afae2548f877",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2166,7 +2166,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "6d3b62b077f0e2c67a4a3470284d7833300b3a503178908a78eff921b3b151c0",
+      "cache_key": "ad837c554a6970bf3f49a149da340be2698960f459d9e12eb7227c4194c73e67",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2186,7 +2186,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#THE CASE OF OSCAR BRODSKI, Part II"
       ],
       "confidence": 0.9,
-      "cache_key": "dfe31356cdec0087b67ba9d31520ca1cc04ee78d1d38e2caffaca45be8fe43a1",
+      "cache_key": "bd8f119a20e9643e88d433641042064d05d272be0352d13ef3bab5a413ef8222",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2207,7 +2207,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Chapter III"
       ],
       "confidence": 0.9,
-      "cache_key": "236814d183aae3949367092d9f2b41137d0dfe59ea96cdc4e5b3b29505e86b69",
+      "cache_key": "c0005e2f2c2e5a1b3aba209bf65bf0c4fb319ba642b3802bf6c75238b44f7692",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2226,7 +2226,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#I. THE MAN WITH THE NAILED SHOES"
       ],
       "confidence": 0.9,
-      "cache_key": "e6bc0c91367e80f36b5396caebb4780095a7f3c2d3ccf27008c9233940a99845",
+      "cache_key": "0e4d7899ec503927c6c66a9f5f55b62c5de098cb929074f3c8e6d7a6365e9c44",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2245,7 +2245,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#II. THE STRANGER'S LATCHKEY"
       ],
       "confidence": 0.9,
-      "cache_key": "ba7c3e4efab709582371ee1c20ca093e1882fd2bf64a2d85571ae23c3dc25634",
+      "cache_key": "891b804d2029cc8b3e1b20322f00451a0f02dddc52b58c2e6a8078a32a8317c0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2264,7 +2264,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#III. THE ANTHROPOLOGIST AT LARGE"
       ],
       "confidence": 0.9,
-      "cache_key": "523bae8e078cdcabec5e028942240716576780ba1d8e093f6d7bf47f748b4123",
+      "cache_key": "1fa7a1be4433900116784d73ed0af35efbcbae7bff644ebbd2292efdff9362b2",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2283,7 +2283,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#IV. THE BLUE SEQUIN"
       ],
       "confidence": 0.9,
-      "cache_key": "95c991b9da66950fd97adc3b50a7956f6b892ff82fe95f8cce1abe9f821aba2d",
+      "cache_key": "a42d25aa92dd406dc4189a80bec11a1c5d88610fd226404e733a26962d520065",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2302,7 +2302,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#V. THE MOABITE CIPHER"
       ],
       "confidence": 0.9,
-      "cache_key": "9f5a0c88ae51dda4b3d527886087f824f68833019e1fa5aad153ae1ed4a3cdc4",
+      "cache_key": "270710eebd66fc853328c961e2cb579cb317564087dd9343c14ad65d5c8f2cad",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2321,7 +2321,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#VI. THE MANDARIN'S PEARL"
       ],
       "confidence": 0.9,
-      "cache_key": "d04e8dfe450f7c08963a8d6d4a352e1ff2e7489316a9234a3eb093c5c2c637b1",
+      "cache_key": "fcc25e51fe8398237254cf63a787b755f86ba578cec8833a772554773273aa51",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2340,7 +2340,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#VII. THE ALUMINIUM DAGGER"
       ],
       "confidence": 0.9,
-      "cache_key": "3df09df6759fa710f564a14a52fdd65781b604456eac4d63062feb4293e3a412",
+      "cache_key": "d79f8258c7397baf309a5b4dccefce71cd0567d95354fe7d5001f6ab90de1aaa",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2359,7 +2359,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#VIII. A MESSAGE FROM THE DEEP SEA"
       ],
       "confidence": 0.9,
-      "cache_key": "7ad004117daeda91dc83927ac5ef9e36a39e8896fb2b8b588243191eb03b8ea1",
+      "cache_key": "7f98c4ef546fa129cfae5f9dc5dca32cbcf3a4023926d5445a550a0aced129e0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2378,7 +2378,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#The Man with the Nailed Shoes"
       ],
       "confidence": 0.9,
-      "cache_key": "fbfee73cbb6c1e22cb28e991fc5388b55bbf2e328e92848e59baa5d05fa4fba7",
+      "cache_key": "1d43104880e4ee037ba7d5ce0a1b0bfad4aece06870c0cfdfa0915ff279dba68",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2397,7 +2397,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#The Man with the Nailed Shoes"
       ],
       "confidence": 0.9,
-      "cache_key": "59caaa36eaf421ccf275a2397ad19b48f2c28d5da6a8a7ddbb534622883315c9",
+      "cache_key": "998998f0767d055aeaf8bf83904e02984e3ab579ff62544c91ae84b92d8498aa",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2416,7 +2416,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#The Stranger's Latchkey"
       ],
       "confidence": 0.9,
-      "cache_key": "40eb8f6ca824e471a5342d187ee6eec417108777230cbcbac5067ea9b1dc980e",
+      "cache_key": "03b48ea5b991611d4a715011d22501bea3ea51d4bb305edd60c1ed75d45ce75d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2435,7 +2435,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#The Anthropologist at Large"
       ],
       "confidence": 0.9,
-      "cache_key": "fedfdf4e9aece502a5cd6bf330b64bd3eeb735e9a0d297af29b2630fd73840d3",
+      "cache_key": "7b6e7b044fc0d972ac4c2c2b722ff874bfb8ee5a4795423c913b16104069a1d0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2454,7 +2454,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#The Blue Sequin"
       ],
       "confidence": 0.9,
-      "cache_key": "46998b5fb3d97f7a889123b101c56a6ddb09b8950050015d1125bedc04c6f8b6",
+      "cache_key": "8e0fc229410cd016346594844fbe6e1b5ec64c37e79727ca8dc50f8f6bc517df",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2473,7 +2473,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#The Mandarin's Pearl"
       ],
       "confidence": 0.9,
-      "cache_key": "c346ced1076a87cd582a2224c6d4e7c53e85b30929c042607d2da725918c3528",
+      "cache_key": "65b4fc1778112cc67cc23ccd017b74d082898b5e62a5a25ff5a79edb9675562c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2492,7 +2492,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#The Mandarin's Pearl"
       ],
       "confidence": 0.9,
-      "cache_key": "0d8ac4ef3043bbaf247891adc94216155d45111f4bc7007ef825eb994991f57d",
+      "cache_key": "dab8d77931eb412296963d7252b1d3a52d703cfffa3b748b13699a0422aef428",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2511,7 +2511,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#The Aluminium Dagger"
       ],
       "confidence": 0.9,
-      "cache_key": "e050ef8001ebf66c17af6cf232fca1bd705bdb7268e8d1f2aa63733a8a1964f8",
+      "cache_key": "725b5582e207071ce118487e8a1a3edc6b3e1d154746929a317127599c4ab427",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2530,7 +2530,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#A Message from the Deep Sea"
       ],
       "confidence": 0.9,
-      "cache_key": "a9704119d7c95f5c432b33cb211ebea9be931938e21914823e10f126e6bcc7d6",
+      "cache_key": "cd84bd5c23d11d3eb1f1f45a879167879afa05eb890511d06fcaabb0c6ebe79f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2550,7 +2550,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Chapter XII"
       ],
       "confidence": 0.9,
-      "cache_key": "02331e83a888d8d2d0c29fdb15ae4fe32933e7c2fb8812590f35ded37f2b5390",
+      "cache_key": "7e84c2d5c1e2570f9ad74954325b9b1693f5cfe2f2fbad014f8f23f11cff9ee7",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2570,7 +2570,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#A WASTREL'S ROMANCE, Part II"
       ],
       "confidence": 0.9,
-      "cache_key": "3a7a2aeac3f8cc850d05d52814aa88a2710be977c7e16444002c581a8ba1c52f",
+      "cache_key": "aa67b6d8dca4ad32912d7bb7d27f670720d308a057e34a8ddf6bcd0de88815b0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2589,7 +2589,7 @@
         "corpus/dr-thorndyke/john-thorndyke-s-cases/text.txt#The Moabite Cipher"
       ],
       "confidence": 0.9,
-      "cache_key": "dbe87effcced58e46c62fa54996aea0d50b8300b89883c601b9aab631a588c8d",
+      "cache_key": "d98346f3956e6a1b7b510bfc8a76a9f94baa2871e6b823c9e690f47d8cdd9cbe",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2608,7 +2608,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#Title page"
       ],
       "confidence": 0.9,
-      "cache_key": "2880b0209d08398d505b3dc4719fdc7136c59c8acc12ab1985e07c6bde39b4c7",
+      "cache_key": "f21622cf8560dc9e7ea13ee552f007518a42c370a70b7bc13f6a45de00e3db7e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2627,7 +2627,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#THE CASE OF OSCAR BRODSKI"
       ],
       "confidence": 0.9,
-      "cache_key": "257c3cc52413b6de64bf5725d698bccd2363397c0377424fbecefc079850aab4",
+      "cache_key": "8561ab81f3ebf1654247de6a1b50dc24238f1fc3372e06cbb885b00f59a1149c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2646,7 +2646,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#A CASE OF PREMEDITATION"
       ],
       "confidence": 0.9,
-      "cache_key": "ac93a706867016798e4e5ccb5d52b132cbd60416fbca58a2786421a1ebc17ae6",
+      "cache_key": "90ae5342783031e4971988dc48c33aa20027d35c4374d9a80423dbfdc88f0b17",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2665,7 +2665,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#THE ECHO OF A MUTINY"
       ],
       "confidence": 0.9,
-      "cache_key": "67f28080e22468e9d4089076cebb0a68044778c366c244d373aade388758509b",
+      "cache_key": "a70c370bdd357eb69c4b614a8067c483fbf44be2e4914139e58eab32575092d7",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2684,7 +2684,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#A WASTREL'S ROMANCE"
       ],
       "confidence": 0.9,
-      "cache_key": "db1d8372fbba7cad3cd80fcba2ead35a00b0145e862c171c9854bb96db204c67",
+      "cache_key": "c93819a305f71297d2b81edbeb9b9bde41ce78a07df25d7a0329a970ecf8eac1",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2703,7 +2703,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#THE OLD LAG"
       ],
       "confidence": 0.9,
-      "cache_key": "18050dfc101ba9ac114d5fb836ecd54a84c12794efb56170ba874de9c129fcab",
+      "cache_key": "854bfd000aeb33d5c6c424d3a8a7c1dfc8af411e313445813f452d26b0a72b0e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2722,7 +2722,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#THE CASE OF OSCAR BRODSKI, Part I"
       ],
       "confidence": 0.9,
-      "cache_key": "c6976593876b15b7aae3aa4594b1d37c8adda2298ef11e62ad391226bcab36cb",
+      "cache_key": "2580e4f0183daf7792d5d838f556389547c196a4c990198e6980f745ff487b88",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2741,7 +2741,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#THE CASE OF OSCAR BRODSKI, Part I"
       ],
       "confidence": 0.9,
-      "cache_key": "ce5c41b2e35cba4a8832cb722f79b9e8f4cbdbbec28af47c18ab8b61441e30ce",
+      "cache_key": "ed241b497c3784c83c30625a4abd018e762f018ee5e2e5933ddeb0ba7909406a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2760,7 +2760,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#THE CASE OF OSCAR BRODSKI, Part II"
       ],
       "confidence": 0.9,
-      "cache_key": "d61094528121ad53b7e1b4198ba9a0614d51814dde15b1f3d2790acdd0c817c8",
+      "cache_key": "1f0599795b023bb80666804e5a554712fc49498236da2ac66599da700cb45de2",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2779,7 +2779,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#A CASE OF PREMEDITATION, Part I"
       ],
       "confidence": 0.9,
-      "cache_key": "44d95b557ab3a1456d0eaaa19dc554d6cfb7eef427af9833395af594ee57f386",
+      "cache_key": "99f8857185f5423bebcaa55541da962e3daf5f5d59e3a7b1b277b5b5fc93363c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2798,7 +2798,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#A CASE OF PREMEDITATION, Part I"
       ],
       "confidence": 0.9,
-      "cache_key": "1cb7b55414f1b75abc3862bfc7032d11e02194b999d5170bdec303b9807f980c",
+      "cache_key": "e2a1161cb072470589679e960f32e87e9bae2a0acac5b4b2738f2759c7ae79e8",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2817,7 +2817,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#A CASE OF PREMEDITATION, Part I"
       ],
       "confidence": 0.9,
-      "cache_key": "976f60979a0b2e9111a3849672ecbd0e845f8ea9c728c9a58abb360107ed2280",
+      "cache_key": "56870b1829bc1e4ce501b233c56a02b53fdb6d84a363b3e67e3f366e715c49ca",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2836,7 +2836,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#A CASE OF PREMEDITATION, Part I"
       ],
       "confidence": 0.9,
-      "cache_key": "62f133a761b60cd1122e268a911e7bf47097640c8b9a6d63ae2936a02e7315d4",
+      "cache_key": "e22fdd9dda3929fed7ae958ffce1986a6cbed208bda598f65a4318aaa4d33c73",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2855,7 +2855,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#THE ECHO OF A MUTINY, Part I"
       ],
       "confidence": 0.9,
-      "cache_key": "adff82261e476151601fc1076f87f360eb340d63dacc9cb1172fd666ffb1419e",
+      "cache_key": "746bc3b58460854cfd98513e3922e6222ade5dc3422b0396b522863695ecb679",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2874,7 +2874,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#THE ECHO OF A MUTINY, Part I"
       ],
       "confidence": 0.9,
-      "cache_key": "ab445da62bb13d6c8000fedfe93e2e7ac26984ca24236e4d091c07b354166690",
+      "cache_key": "28464b272ef763698705c4fb9a4ea72aa2197784e772cd1a642a4ad1f9477ee3",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2893,7 +2893,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#THE ECHO OF A MUTINY, Part II"
       ],
       "confidence": 0.9,
-      "cache_key": "64ab56e917a8af32c4ee1d841f299ce60125548b31c6a9aa146bc3f6e36aeacc",
+      "cache_key": "84480b50db75d78602cc74beed55ca80676a6e8261a1b513d3720db842774916",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2912,7 +2912,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#A WASTREL'S ROMANCE, Part I"
       ],
       "confidence": 0.9,
-      "cache_key": "2ac11ff14a9ffbee290bb4a53e5a9918f8ca3558b01edd923d82fbe5a6d1f294",
+      "cache_key": "6be05b17d84402548b243cf7f0475a968f5779cc1cf87567197649197fa2c05b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2931,7 +2931,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#A WASTREL'S ROMANCE, Part I"
       ],
       "confidence": 0.9,
-      "cache_key": "2f26293ce7b8679af767bdd3f7cec8f2b54deaee61887c73493fad92869bad7d",
+      "cache_key": "fe1b1cff5d08242381927bfe907105226765ee607874e0351beafaed122796e8",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2950,7 +2950,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#THE OLD LAG, Part I"
       ],
       "confidence": 0.9,
-      "cache_key": "cb60e272df81ea4d47ec8c3be377aa1381c82d262089fb14f359f3493c3023f6",
+      "cache_key": "c9888b3dfc1db46bf8fc34956b28280abfb87418b9c8aebe838cedfad0c3fcbe",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2969,7 +2969,7 @@
         "corpus/dr-thorndyke/the-adventures-of-dr-thorndyke/text.txt#THE OLD LAG, Part II"
       ],
       "confidence": 0.9,
-      "cache_key": "67e8543c3a11683cac48cc51d9bb825e4cafc0c008dd30f4d05b9c7c3292d3e8",
+      "cache_key": "60f1876748e7d6005722f9c5d4ec2df5ef60a9c14eac8feb859802f0ccafdeab",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -2988,7 +2988,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Title page"
       ],
       "confidence": 0.9,
-      "cache_key": "835c0c939d223ce5359654bd1a0a9fc5775609e9f02c66d5d71015bc98cec4d2",
+      "cache_key": "180203bd7ef154fcce1af561da1802524a7ffd6bf72ca628e0ddf0fc030f0ed8",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3007,7 +3007,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Chapter II"
       ],
       "confidence": 0.9,
-      "cache_key": "1d64ea5c9306d7e5d4373dceb6c850c82b0483391f076fa350a068eca945b51f",
+      "cache_key": "a62f5ab9fdc2faf839d5ccc19b67ca6a109f4ea93a73c6196b20dacebfdf459a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3026,7 +3026,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Chapter III"
       ],
       "confidence": 0.9,
-      "cache_key": "fca448d55e99bcff6fe810e10efc34842a59ae9775b811ab880d52014ecf40bb",
+      "cache_key": "048b94f904b82541feb156e297f7a5ef23be75d30112cddb966a75d3caaae10a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3045,7 +3045,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "14263b1e08df9f822210789f3f7f056b7b50d18d64483063e5045efa88da2e5b",
+      "cache_key": "5421b55c1305061049891d2e4bd1793741bd873a0a13a31352e5eafc19850005",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3064,7 +3064,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "72fed5ccad6084614c4a5edc79b21f39e6117444f5e282481510785372d745d6",
+      "cache_key": "f796c979ce7ff0e9d72b291f62679ac3a38110d5491da3deab3750efa1d1124d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3083,7 +3083,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Chapter II"
       ],
       "confidence": 0.9,
-      "cache_key": "368adf951bbe225acf1e8e65c4c771503b221c2f427f88e54fb072a3fda29f1a",
+      "cache_key": "2f792e7dcda2dd73b968b927b0784edb97506f020b4d8401acc510450d9861d2",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3102,7 +3102,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "aa6c4cd2be7e867ec79ae1a664f7f58d02b0c8820f6f24b3cb5d3fd145860aa4",
+      "cache_key": "eb0a3ce992a6061f1c2870a3700bce0c7a0371091d17eaa2eef951f441c88975",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3121,7 +3121,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "1dcf936f506329c11bd4cbb4e18bb35a07f4a8b94fc72f0ceb4290d198fabc55",
+      "cache_key": "1593fb79a1cc9a1fb0306f3ad7326aba08a0a69ba1c14e6dacb7673a3f70cba1",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3140,7 +3140,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Chapter II"
       ],
       "confidence": 0.9,
-      "cache_key": "3d68d827eed438c6240d6802e6da646995e98a4526258aef6ee2ada6a821b79a",
+      "cache_key": "d491c8b387bbdb4edd86ff5753d59cea0642057cb535862018d0c6ab5dbee062",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3159,7 +3159,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "2e809bffb2cef20926fba512decb18b1b41893d415373e3edfdb7eed22388360",
+      "cache_key": "cadbc79b6c31dc8f1c22e1c433d6465c555323d070442322e6498fdc986cbabe",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3178,7 +3178,7 @@
         "corpus/dr-thorndyke/the-vanishing-man/text.txt#Chapter X"
       ],
       "confidence": 0.9,
-      "cache_key": "b63a8e2bd1f4f71203a06e72c6041d7351981dab682e9b484972cdbaebe2ea72",
+      "cache_key": "f9c5b6ebed924843c3a565f6ee610e774ea27154f2c29b368d491061eb48532a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3197,7 +3197,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#Title page"
       ],
       "confidence": 0.9,
-      "cache_key": "958ea611872a86e6e7fba363188a6695bdeaee8fe5cb10ef6a4df1a370c2226f",
+      "cache_key": "d1a2d2c0a483b55a6ee953fb0d817bd29ff869f11f4e8339945fb0926f086606",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3217,7 +3217,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#Title page"
       ],
       "confidence": 0.9,
-      "cache_key": "8bd8055676ea95f5e97b1fa8e13be20b8f8ea8949c8698d3d0583838170b8979",
+      "cache_key": "29685ea5c27afae0d79e004fc0ed763d6d59a0de39c2e182797c3d9edd8167fe",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3236,7 +3236,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Secret of Father Brown (framing story)"
       ],
       "confidence": 0.9,
-      "cache_key": "3570b33af27991f0ae8cf65b069b9d350fe2ebc5aa1f5b1c06f17e9577368b28",
+      "cache_key": "805c35dc045ce27ed1a5a40fe954a53e92d86a1d54f1782f206be88bebcf14d9",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3255,7 +3255,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Secret of Father Brown"
       ],
       "confidence": 0.9,
-      "cache_key": "9c015b721e9f692a6a2e4c20759992ecbe0f48404bb61385c1033c0eda75f14b",
+      "cache_key": "2c9e3ea2006e52c978771811a877b06b54fbf93a509a78d437e9c34fad030024",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3274,7 +3274,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Mirror of the Magistrate"
       ],
       "confidence": 0.9,
-      "cache_key": "b419031a4acf039954a2b2ba0a6ceb5c1e9dacd64b8ce27f8cc4744212b07a7f",
+      "cache_key": "77997cc0ec6f6b8ce4a7d6a9a989e849ec57f250dc0c6ce115f6d0a7fa665edd",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3293,7 +3293,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Man with Two Beards"
       ],
       "confidence": 0.9,
-      "cache_key": "128a7cddf1c0c621a01ba9950f172a3b6dac9c2ac93096344141846f50fcbb82",
+      "cache_key": "790a9082eb78dd058cf4b5be091e4672f3ced50bdfa03708970202f178c96648",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3312,7 +3312,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Song of the Flying Fish"
       ],
       "confidence": 0.9,
-      "cache_key": "b71f979c3941bb9caa42fcc3767cab5488799146dd71479a5e59ed98b9a07d5a",
+      "cache_key": "15cd1b0d5202b40027db5377fdd2c79146f9892bc9aac9dd69feca7db9c42624",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3331,7 +3331,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Actor and the Alibi"
       ],
       "confidence": 0.9,
-      "cache_key": "b6acc937c8d470ff0de5ada2f2e4fdda46e0cbce345f1eb34413a21c54b2c8c8",
+      "cache_key": "99f84fb303011c44b22241c8b37634af6e0d1ea36d65ec9855955d1cea8140a4",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3350,7 +3350,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Vanishing of Vaudrey"
       ],
       "confidence": 0.9,
-      "cache_key": "6b749dc8848ab9d5f9b3fc6a3046998e18121fe4d50e523bebb6cf9cb8e64433",
+      "cache_key": "df17d8290eca4a2f33e7047242bfe9a5010c58281be9fbf506fbdba85527e1e1",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3369,7 +3369,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Worst Crime in the World"
       ],
       "confidence": 0.9,
-      "cache_key": "5f59973dfe8db7872aeffe3af928924acbb051b9a688f43f18a9fecd8ceac387",
+      "cache_key": "57c0d78bbd02cef7975421a5e2db2317a5d49dfa579b218ac5e56bc6327b3a69",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3388,7 +3388,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Red Moon of Meru"
       ],
       "confidence": 0.9,
-      "cache_key": "f8e6374e0788adc48e85c039512c13e9ea5d7620a5a139680bd1d87faf752415",
+      "cache_key": "9ea54044842a3f0eedbbbd4b403b5f3677297ae439a321f79914ae1cb1250aed",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3407,7 +3407,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Chief Mourner of Marne"
       ],
       "confidence": 0.9,
-      "cache_key": "2a597274c8dbac88f5718662d4bb67ddd94da21878543ebfbfe8c6d943260b4c",
+      "cache_key": "ac8fdb99736c692ea74c2c201d44cb8d336d14efc4d04320eb7ff34db7f16bcf",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3426,7 +3426,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Secret of Flambeau"
       ],
       "confidence": 0.9,
-      "cache_key": "5f83594369cea86d05c3488b67aa40d94c354658149b33d1869d93188255bda8",
+      "cache_key": "28c49b6747fcbc9cddaf8e629a0d67f56a2488c93aa4955c21349055478abe2b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3445,7 +3445,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Mirror of the Magistrate"
       ],
       "confidence": 0.9,
-      "cache_key": "4ea589bd9771fbde15d310d38953c7e536cc670351916ff2f6064c42a530da67",
+      "cache_key": "fb88d08cd32c5d2399f929b0559af45b8ed0460a995af5e6d3d0c730384c8aad",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3464,7 +3464,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Mirror of the Magistrate"
       ],
       "confidence": 0.9,
-      "cache_key": "455d5348fe52f306e1c53af5c270778bc5e0efa9ef58cfdae7d32585bb1fffa4",
+      "cache_key": "e990f4edb839df2d58ef5086acd405687c13ff66126003bf430781490ff9be2e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3483,7 +3483,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Mirror of the Magistrate"
       ],
       "confidence": 0.9,
-      "cache_key": "2f92534e042120220d569701c6f6b69f791caf09988b2a76c163152fe57ec51f",
+      "cache_key": "f13794f6e323069d7b071d7c275277afa103d3579b99199f7f79792bbffbf554",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3502,7 +3502,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Mirror of the Magistrate"
       ],
       "confidence": 0.9,
-      "cache_key": "08acc8997d9dd5a8e059cad14116510f13f0979017948be46eb570b1adb75d09",
+      "cache_key": "1ffabeed24c9cbd17b5748cf00de1af0af4f2ae10dd5d72d036e2ab8ac7df853",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3521,7 +3521,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Man with Two Beards"
       ],
       "confidence": 0.9,
-      "cache_key": "9644b66429f08424184374a3d4a5cf95adb4af288f8a167e76aa53f5f4f609f1",
+      "cache_key": "d7e3b4300fe9c4bb6a8054d79a89eb33a37429adaef8b2d0ff123828d78f07ee",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3540,7 +3540,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Man with Two Beards"
       ],
       "confidence": 0.9,
-      "cache_key": "7f96088fee66592b6efc69a0e5080be719b6f4ddaa6b91f19ea184c396caddad",
+      "cache_key": "f12182ed646f81e455801cdffec1b0d8b909c7c1b841b317921145333c7fa966",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3559,7 +3559,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Song of the Flying Fish"
       ],
       "confidence": 0.9,
-      "cache_key": "c61ce194093fe3b551b5ee22284fe5c2e0715f967a8a1550318a51326efeef80",
+      "cache_key": "d6d7bf11086b7f816ce6534ba60c874d3091707594732812836cd0c23292b59e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3578,7 +3578,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Actor and the Alibi"
       ],
       "confidence": 0.9,
-      "cache_key": "93062aadf0b491a9fce309d568fa21455bf7aaea9630b5a74c5c6155e6b2c8d6",
+      "cache_key": "2c514319bde39365a9e0e1824cef8967fbded44879617f3e722cb53bdbd81331",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3597,7 +3597,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Vanishing of Vaudrey"
       ],
       "confidence": 0.9,
-      "cache_key": "47e3595ddc37d6857da3bcb26c1daa0382ff452ef93b04f0126dbf5e7786ffb1",
+      "cache_key": "a505a450327bfd7dd4827589aeefe415e4aa3b5bd357623a69ca3ec5cd9359e3",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3616,7 +3616,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Worst Crime in the World"
       ],
       "confidence": 0.9,
-      "cache_key": "7f09c764226dfc51d35cfe69329fc3ac8116ba658f53ba4671ea4134d21e6acb",
+      "cache_key": "0bde69036f9d33ad0ba132170da31e7524ab4d7a37389a0ce45ea606b2020c30",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3635,7 +3635,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Red Moon of Meru"
       ],
       "confidence": 0.9,
-      "cache_key": "4da0b127a0e390c43cfd420aec846ea683c798307e18323a875699a3ef79326a",
+      "cache_key": "d63a95e852beaeecbf1540ba0abefada3871598cb067eae7b885a5ac7391acda",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3654,7 +3654,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Chief Mourner of Marne"
       ],
       "confidence": 0.9,
-      "cache_key": "85fc815c80d8f68261cca31e2577e03f3429ed14d7fef2db8ce0770fa66f6980",
+      "cache_key": "6fd20adb71a8316b0416e330a1ddb3b00dc28d239e2f73f48fe84a397d706be6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3673,7 +3673,7 @@
         "corpus/father-brown/the-secret-of-father-brown/text.txt#The Chief Mourner of Marne"
       ],
       "confidence": 0.9,
-      "cache_key": "f3701a785765700983db03af17cb6329b82547c4409318546ceb4b9257ed30f6",
+      "cache_key": "da97671b9c611efbda38fafead9c1ee63a8ea596a68b4709848e59b61a68cf3d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3692,7 +3692,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#Title page"
       ],
       "confidence": 0.9,
-      "cache_key": "86239858bbcaaf69aaf9754f231bc11cba3917615f68c2d6079fadb5b1909496",
+      "cache_key": "9819a5e57cbb1cefcf89f18e4c18befff0b64e9d819f698b98158eeca081d796",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3711,7 +3711,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#ONE -- The Absence of Mr Glass"
       ],
       "confidence": 0.9,
-      "cache_key": "bd267154226182f256b36a48072468e493a6156da4ca72d24fe43ab1e3f21af0",
+      "cache_key": "225209911d096555cb801c65b71c3abd98ca23e25715ba62ad2e795088efb295",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3730,7 +3730,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#TWO. -- The Paradise of Thieves"
       ],
       "confidence": 0.9,
-      "cache_key": "ddb3de17fb2f9305cdc79e589474263003cd8318ff22b9e4a50d3b2ca05bf148",
+      "cache_key": "bfa5ad03cd61442ccc2c1847ef01e7c213d7c15ec8db1730c1c25bfc8f8ed00a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3749,7 +3749,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#THREE -- The Duel of Dr Hirsch"
       ],
       "confidence": 0.9,
-      "cache_key": "7bcd5a5babb335f23aad2a4a6749795999c9ddbe2c6b6ef8b3d1d8ad5998138b",
+      "cache_key": "1165dd251b2df73555b400c8a4ebf62da0bdd319df93853ae94c269507b9d311",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3768,7 +3768,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#FOUR -- The Man in the Passage"
       ],
       "confidence": 0.9,
-      "cache_key": "2628a92ab2058d8c4094bab991ce506bcb6559347d42df774e57f2c2126f9c73",
+      "cache_key": "a3273ff0c24f252407644bd8f193400a209250a90a98bccf5ff1f4df06823b03",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3787,7 +3787,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#FIVE -- The Mistake of the Machine"
       ],
       "confidence": 0.9,
-      "cache_key": "aab2bae3cbe3f1bfc9e6a62b3298a6ae47e4575597d16cae01e8ed5d236b8e79",
+      "cache_key": "6ab90f28f05b0ffa9e07c205cbca0bb8883f81aa44fc480d6ed9e2403c9fd662",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3806,7 +3806,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#SIX -- The Head of Caesar"
       ],
       "confidence": 0.9,
-      "cache_key": "d7261edc8b85c0da819d6548708423b12cd09f07cb64e31eff2920d5dbbf649f",
+      "cache_key": "6cdab4f62d5a52eeb4baed302be03b9860b1a999142c969256793a3e490bc074",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3825,7 +3825,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#SEVEN -- The Purple Wig"
       ],
       "confidence": 0.9,
-      "cache_key": "958aa27ed2038350b20dd1aab461cd6ebce36b7da8a036dc84257a3600db13d6",
+      "cache_key": "1d16ea9ccbf32195ff62a5c83db99920adb43092f8895d688e1833ae3f6580dd",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3844,7 +3844,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#EIGHT -- The Perishing of the Pendragons"
       ],
       "confidence": 0.9,
-      "cache_key": "9954967d6b464fecd9b080958e1adf6aa2245f77ef81795dc3f30416710bbccf",
+      "cache_key": "a0ef36aa5ac23c11b75b687aeb9fcf90339470ba8383f5ab6eaece278a71e9e5",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3863,7 +3863,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#NINE -- The God of the Gongs"
       ],
       "confidence": 0.9,
-      "cache_key": "ad891127396a68b255dfc2afeb0dbc5426ab87806632743e76ef42157b54d9cb",
+      "cache_key": "975e41aff8db5c0b7a60e06507be913edf700b3c2bc1f0da77eb99bcea837b6d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3882,7 +3882,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#TEN -- The Salad of Colonel Cray"
       ],
       "confidence": 0.9,
-      "cache_key": "f4dd7d4181056dd1808bebec336aa180f68de26c2a5153bd8657be03fb89a391",
+      "cache_key": "1e756ab85c33364d9910ba9f2ab1c46891ba7978f39efc9c7c3845ae3be8a56d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3901,7 +3901,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#ELEVEN -- The Strange Crime of John Boulnois"
       ],
       "confidence": 0.9,
-      "cache_key": "dcd0852d9a00aed8032dc240a780e5ec5a9f675d0766ac2facc800e9dcee3847",
+      "cache_key": "306cbcb32d8c7a30ac5d44bf74acc10a1d871bbe5e0f53b551aa0afb51a7f277",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3920,7 +3920,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#TWELVE -- The Fairy Tale of Father Brown"
       ],
       "confidence": 0.9,
-      "cache_key": "dda836754753c708e7046658b08d599191efadc2adb8c901b0b2bd4407972489",
+      "cache_key": "3895d165ef3b21794e96fe5f51c4d0cb9c6a87d3567db838e1c1490391e26d28",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3939,7 +3939,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#The Absence of Mr Glass"
       ],
       "confidence": 0.9,
-      "cache_key": "b35508cc27a8aef3f162aed53533d0d5f09c8899ce5c1e67ed07bba8e1573744",
+      "cache_key": "434fbf0aac7b9869bc95fb9359722de83f91ca4e3bc06cd03f25de39521496ee",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3958,7 +3958,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#The Absence of Mr Glass"
       ],
       "confidence": 0.9,
-      "cache_key": "6be6e1acb1b61e2199329a1d1963b39ee07502d710e53fa3475694cf51733089",
+      "cache_key": "cd6083bcdfbed92d90ed2a54e4f516a88dad347ee8b33aa1ddb20c8ad215cf0d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3977,7 +3977,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#The Paradise of Thieves"
       ],
       "confidence": 0.9,
-      "cache_key": "5101c0744f0543d1154fa7394bb398ff979e481f853d566fcd6e7ec41a3e0e24",
+      "cache_key": "a11335dba2902ec251e2a1726147d8bb3d6b42597ffb421e967c1177a719d2e6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -3996,7 +3996,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#The Paradise of Thieves"
       ],
       "confidence": 0.9,
-      "cache_key": "8d98e3d418843f1bc0a50374cb35e664c0be8488269efe839c476ff81b363faa",
+      "cache_key": "321bb0dfd9894fc385a7659e080caf98efcb9b07dbc18f453f72d649bf3b4d2b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4015,7 +4015,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#The Duel of Dr Hirsch"
       ],
       "confidence": 0.9,
-      "cache_key": "6a23b3733816774091b5d1ce20027a35505e0534349ad5fcc5c8fb94265bfef8",
+      "cache_key": "b89984020cebe08280f0cc3b2fbea8bacbe2ce67e56b69f7b8597cecdcf6e4e1",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4034,7 +4034,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#The Duel of Dr Hirsch"
       ],
       "confidence": 0.9,
-      "cache_key": "fc8ded39bdff0b63aff4dd8b70f00fea27c65b884761d3cc7228c57c8d8fa77b",
+      "cache_key": "8588284a5d2946d5bd0ccfb40921ced987de8a64a4812ee43e13442ce2cdbe6a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4053,7 +4053,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#The Man in the Passage"
       ],
       "confidence": 0.9,
-      "cache_key": "dfcb85d8040da4f92a23c689311a68cfdeba5ed143dde0a4f3cf21f097c78545",
+      "cache_key": "9377401a438d87b781e9b31e0ea08d0904b3b06400f3a7d178f86b45f363690c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4072,7 +4072,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#The Mistake of the Machine"
       ],
       "confidence": 0.9,
-      "cache_key": "874010b6d71e9d4edd4c67fe639c0f659dd23329a33ba2528fb20f9a509c0237",
+      "cache_key": "85376a9b1c80a9d1b5f23ea66a3d51661faf52a52010f645dd7f19c083023880",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4091,7 +4091,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#The Head of Caesar"
       ],
       "confidence": 0.9,
-      "cache_key": "abf9be6c5dfe9d0e6cd954292bc52173a5308a5849f49bceadd1c9f5191482b1",
+      "cache_key": "a561c2bb9c2e3146b2a1972267cd0b803e7da7eb74fbccad2c1689102ea83092",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4110,7 +4110,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#The Head of Caesar"
       ],
       "confidence": 0.9,
-      "cache_key": "fd3edd1b8126aba03147f7dc21d6c26a2ee818ecc48ede4994188b19c458fe7f",
+      "cache_key": "c8bd7f8577a76b8ee9003e444c3b91b95e2c614df3c3740ab44c9892ef6cab6d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4129,7 +4129,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#The Perishing of the Pendragons"
       ],
       "confidence": 0.9,
-      "cache_key": "36c51365319e063a4aba0c4c1cdbb4f474839c6e3fb9b1cb810a44a948caf1ae",
+      "cache_key": "ca2d2b1115d3ad5df84d563356a56f401c63a47788d360e5e41f0fe6d6b07ee5",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4148,7 +4148,7 @@
         "corpus/father-brown/the-wisdom-of-father-brown/text.txt#The Salad of Colonel Cray"
       ],
       "confidence": 0.9,
-      "cache_key": "c1195f386138fa6b44cc49de7a91e7a9d1ec6e1fb9184bc7cfb324aeb05f9276",
+      "cache_key": "5d6de83324e704cf2b567e3e93980a2d83f2ea338d20ed6e2a19aec2db514c26",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4167,7 +4167,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#title page"
       ],
       "confidence": 0.9,
-      "cache_key": "e00225c3215c593afc06d1eddbea4efdf647f7d57c62336e78badafc859e0cd1",
+      "cache_key": "dc34ed64602d4552e58fb9c18c36791f35b7f0b76f6dce99d1cfafa0098bfa59",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4188,7 +4188,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#No Sinecure"
       ],
       "confidence": 0.9,
-      "cache_key": "05919bc21cd669187860e48ae811e1a9b0eadc7ca224d98f1c67596b7ba63708",
+      "cache_key": "b17fdee0a82bf4e706903111d1b7606d9ffcba9afc7ec2bd20b3374f5e2b99c7",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4207,7 +4207,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#Out of Paradise"
       ],
       "confidence": 0.9,
-      "cache_key": "dbbaefee8ca05ed7c50027854881e6c863551e3ef3ebafc80c61b5842723d967",
+      "cache_key": "f76f0cb303b7dfc1f87dc38d9f87b601ae689a8833cd6f4e763ad329c04dc5a0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4226,7 +4226,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#The Chest of Silver"
       ],
       "confidence": 0.9,
-      "cache_key": "7b902e7ed4852f426bf947fd28594f8ec848e652473d5463b3abe223153677a7",
+      "cache_key": "ca045aeedb17a4b86871e83a6727f42883a9ae8221efe0240a323cf0b8d794aa",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4245,7 +4245,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#The Rest Cure"
       ],
       "confidence": 0.9,
-      "cache_key": "9125e8b2e9d0fc8e7e264e1f1047d421e0ce4f36c47f81c0e6cf42793c1bde9e",
+      "cache_key": "9a3e92ea032f3526efc29a52a53349cb58542fdb4f86608072db6ea563dde857",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4264,7 +4264,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#The Criminologists' Club"
       ],
       "confidence": 0.9,
-      "cache_key": "5880651cec35ff73740d72423c9f7be56322e07fc4961b71d67d9adbc36c7ae0",
+      "cache_key": "ddc777d6052cd92dfe36223f6397974aeb85f15a074d86afca121c337562b5f9",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4283,7 +4283,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#The Field of Phillipi"
       ],
       "confidence": 0.9,
-      "cache_key": "fb7396f5f0a46283bc79d297f252ca43bd58419cf9bd1a9c1776effe4613206e",
+      "cache_key": "39bc7edb4702cb1834df879ccba55836f837f21ae7b18bcd875fd3bc7875c777",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4302,7 +4302,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#A Bad Night"
       ],
       "confidence": 0.9,
-      "cache_key": "df0fef541aecc2531b0709573846d3f547aaf6e62ee08aa92cd893691caaf6bd",
+      "cache_key": "4d2b483a8dc78e55d636c052522d23e0c985b0b62c36d73c3de6470949d2e006",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4321,7 +4321,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#A Trap to Catch a Cracksman"
       ],
       "confidence": 0.9,
-      "cache_key": "9be91de0d3a75b882f2a818ee4bbe8231a076ea5dace1a518d3900a0872f316d",
+      "cache_key": "b9745dcd6fa347244113d53bd22ef6449eb235b3975b18426907a5ccfa88b959",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4340,7 +4340,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#The Spoils of Sacrilege"
       ],
       "confidence": 0.9,
-      "cache_key": "3dae68f5cebfc51ec941654149b983c6ce9a569ccf3fb510175761bc2d98314f",
+      "cache_key": "5353477a4eb74f982043aa0c49e922628917ea9ec83d2e5e8a8ca75301dc3be7",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4359,7 +4359,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#The Raffles Relics"
       ],
       "confidence": 0.9,
-      "cache_key": "cf7d67ef2c3ad5aed9b2bd752afe1739ce6a819f49faff4727fb372b99bc32b5",
+      "cache_key": "4535446f340fbfac526e45efe373fba2ccc57231e4a56dbd2e0c6dee27e8e235",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4378,7 +4378,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#Out of Paradise"
       ],
       "confidence": 0.9,
-      "cache_key": "2b85fe43f8125f27fab7e3f89a77769cf01429ebd509cb4ddf4dda7243287d3b",
+      "cache_key": "6e199fef8897256fb9d0d2a5a92b579400c844e932ecc12986e8434bc38abdc8",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4397,7 +4397,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#Out of Paradise"
       ],
       "confidence": 0.9,
-      "cache_key": "11f2fd3513d21226e6fcd1f54b5f6d50b9ff7c4c452e929741a0d9ac933b019f",
+      "cache_key": "dcada552da27a4acb7bb044ac7e64dd9dbd87a323d9acbb17ed93c18e6bd99ce",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4416,7 +4416,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#The Chest of Silver"
       ],
       "confidence": 0.9,
-      "cache_key": "e162ebd0531cfb7e4be3054848667c691ec428f5e03a42bb4396f6dcf2d7f199",
+      "cache_key": "7f2596f9ab3223469a348fb058716c1154105815c564d12d58d1b99a089e8663",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4435,7 +4435,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#The Rest Cure"
       ],
       "confidence": 0.9,
-      "cache_key": "fb9c76a402c373038223fab94478f71f89f699b923b980f4765b09bd09cfb6e1",
+      "cache_key": "4bc130983de69fd5867753b98e94e9790b972e160eb001b4d2a806034aead1e6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4454,7 +4454,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#The Criminologists' Club"
       ],
       "confidence": 0.9,
-      "cache_key": "24da3bd7d9f5a339bcacd9bc448a0f2374063450a5682ac35df0c387a4a67755",
+      "cache_key": "68383996f97e425fdd6b346464b98cd981a10c7502e7d1fe42e9af8a3689c816",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4473,7 +4473,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#The Field of Phillipi"
       ],
       "confidence": 0.9,
-      "cache_key": "44be5ca9343755bad8e8295f045113a54211bcad69e775ca0aa6845b45e28c52",
+      "cache_key": "40a79756e24a4625d229c0c9283aae025a995d10f6fe0042d826d30298f5a29e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4492,7 +4492,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#A Bad Night"
       ],
       "confidence": 0.9,
-      "cache_key": "5f22f5beaae751b35d6556ac0985d5cb32bd70dfb0678d8a944887f3bc4471eb",
+      "cache_key": "93f1862f18e62cd7522d1c9aca6419ec6db1e448d35fb1d1709ce08fec5dfcbd",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4511,7 +4511,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#A Trap to Catch a Cracksman"
       ],
       "confidence": 0.9,
-      "cache_key": "d73d8dce53f4453b9ba70c8ee17c726169ec579446cb62ed63e37939e9b0c85e",
+      "cache_key": "a2d5e56b9d69d42a4b3d8b79b5a5f0641fd3e470ca9caccf57adb0f10ba32dc3",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4530,7 +4530,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#The Spoils of Sacrilege"
       ],
       "confidence": 0.9,
-      "cache_key": "fccf426bc585a76fbf7deec780f202595aeda4a15209f846f2aeb8aa6d054058",
+      "cache_key": "835be10a6b43411736b3f23f94fca27ec524c8dbb85ac2d9d9d84e98cd168c40",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4549,7 +4549,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#The Raffles Relics"
       ],
       "confidence": 0.9,
-      "cache_key": "633263385300dbab073552c0ce6c0add935202097fbd6f270e65471d846e963c",
+      "cache_key": "d0165c492412dcb29e2d692c6f08066056f7819b133a31048ca13adc137a47e0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4568,7 +4568,7 @@
         "corpus/raffles/a-thief-in-the-night/text.txt#Out of Paradise / The Last Word"
       ],
       "confidence": 0.9,
-      "cache_key": "e5c424c9ece079e2f6fadf7da68f5657799fe088b171a9e763d8692fc3e04c7b",
+      "cache_key": "4c3a122ccda99c23ce47b64fff147588bfb3e4d4df77d6a0c1c9be01a54c5c4b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4587,7 +4587,7 @@
         "corpus/raffles/mr-justice-raffles/text.txt#Title page"
       ],
       "confidence": 0.9,
-      "cache_key": "f0ccef0d20aa55f900fbc4209d48844882fa379347aa175c64da6bfbb850e372",
+      "cache_key": "a415d3d56306be59120228d6ef77490e1ff8e961ef74d89486ec11e7868dae4e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4606,7 +4606,7 @@
         "corpus/raffles/mr-justice-raffles/text.txt#Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "958a353c5882659276fff961f13e08597bcfdb42a42744b20ba08bace42135d7",
+      "cache_key": "6cab88a9f24c366c5494bc9b737dd80332bc4f8e0f1733b285a97c24ffdd1be2",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4625,7 +4625,7 @@
         "corpus/raffles/mr-justice-raffles/text.txt#Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "76618dbacf599b5c6806a18aa6d2acd97fce65bc964e9b91a38493b69eb2d3c0",
+      "cache_key": "ba5d44cc9339ebed539de014693acecdc2c18efce4066dc3af0044cbf9200a6d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4644,7 +4644,7 @@
         "corpus/raffles/mr-justice-raffles/text.txt#Chapter V"
       ],
       "confidence": 0.9,
-      "cache_key": "84ac8298fa3b6b2448f56b1dfb862db6ed78cf7243762a8ba2a73886a28e3a8b",
+      "cache_key": "b5d7bddc1f27adeb7609cc64ba9eeae78126bf97bb82d503f7616069c5e771b6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4663,7 +4663,7 @@
         "corpus/raffles/mr-justice-raffles/text.txt#Chapter V"
       ],
       "confidence": 0.9,
-      "cache_key": "76a77644f17dc0aa1796a7586709a660784bd91c1d14f6233e73523a9faea503",
+      "cache_key": "f34194d134a49b65306e01f315b0d9573b50e528e0c5c3d3f31588a11506883d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4682,7 +4682,7 @@
         "corpus/raffles/mr-justice-raffles/text.txt#Chapter XVII"
       ],
       "confidence": 0.9,
-      "cache_key": "6f7fe2c70653cf0b8ab0797795f03b9a8fab533e74984f087202383f18db9c4e",
+      "cache_key": "0f1d2cd7fcc12103b60778465b3bbb47352b2c507d1f4f49b74cd020ade48656",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4701,7 +4701,7 @@
         "corpus/raffles/mr-justice-raffles/text.txt#Chapter XIII"
       ],
       "confidence": 0.9,
-      "cache_key": "d58899216c3c89001249215817b85c20f6d15edac3769543004cf7078c9a17b0",
+      "cache_key": "3a201f743b2bf4be61e4e5e4958fff14542c4cf77ed1bd8b3c7f531b397b916f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4720,7 +4720,7 @@
         "corpus/raffles/mr-justice-raffles/text.txt#Chapter VI"
       ],
       "confidence": 0.9,
-      "cache_key": "5587ddfdc9673d64b3f66a794cb101799c007aba9ec413de6442348d16eff9e9",
+      "cache_key": "de8324c668cc2e63359353787e3b55379330f0d1b32f241f16532a76f293221f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4739,7 +4739,7 @@
         "corpus/raffles/mr-justice-raffles/text.txt#Chapter III"
       ],
       "confidence": 0.9,
-      "cache_key": "c6e1ae33893a053ea585fed4b3c0f587fd0d8b6dfe206fa0366ca23f16938a11",
+      "cache_key": "351b0c7279d8aa387b35c7bf45405c054c310e20bd3ade5d2ee913f24adbf543",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4758,7 +4758,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#title page"
       ],
       "confidence": 0.9,
-      "cache_key": "f9c94d2c9e7f5d8f5cc557e890280459b2148b14222ada131f374fdfe21ea6bc",
+      "cache_key": "1e0408591b96d7ec39d5402fe0a61b9a2bdd4e637a9b15b50edbfbf3e0b453f0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4777,7 +4777,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#No Sinecure"
       ],
       "confidence": 0.9,
-      "cache_key": "6c2b312fde52911c34279163399a50ba8c611d7265cfeea11dca28722ec34a96",
+      "cache_key": "291eb11571481dd41d589e5045f6717a51571d3e7305488e106602082a1aa476",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4796,7 +4796,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#A Jubilee Present"
       ],
       "confidence": 0.9,
-      "cache_key": "283560599ce7fd3f6836f3f3bd86d91b92c0640d5d3fdcdcc5c49299db8b40ba",
+      "cache_key": "361e914a4b00bb63458546e565af7ad346ce29a7a96cdbb37f134be9c337bce4",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4815,7 +4815,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#The Fate of Faustina"
       ],
       "confidence": 0.9,
-      "cache_key": "afa9f27e4f9101e87c12cf1c53bc77a278c7f676f380e09e67eb20bae19e1afa",
+      "cache_key": "598919cf9b4d5b43a6345c427fa86c0412af407abbb5051d7a5951dd0d4c954f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4834,7 +4834,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#The Last Laugh"
       ],
       "confidence": 0.9,
-      "cache_key": "afd390ff3b36c8aa0189a2a60a8a5cac9ad24e8e56a0c95e89801dd9fad6e7c1",
+      "cache_key": "a833b30255fa70656d3fc4e6a08da4a87cb41f8f4b86bb4642c56f2612bf9af6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4853,7 +4853,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#To Catch a Thief"
       ],
       "confidence": 0.9,
-      "cache_key": "468c1d20aa30a4c474aeb7dd2ea04831b572c49e852d70631185b140d0c79860",
+      "cache_key": "91e5840ab5e9012a5144f5e7dc605c65e9cc70a4bae973ef9c23634841dc3c17",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4872,7 +4872,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#An Old Flame"
       ],
       "confidence": 0.9,
-      "cache_key": "e9da1275d3f4ba826463cdcb8ce34b293e7931c656d05771f8b2439acfbaa4e0",
+      "cache_key": "6c179ddb609a0b9208dbe2db89dfd97690654b6f282e7298be08afc59f334c66",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4891,7 +4891,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#The Wrong House"
       ],
       "confidence": 0.9,
-      "cache_key": "a76d720321ee6e28e93494598d597bd8b777c19b80eddafc08d61ccb4ff8ef67",
+      "cache_key": "4137def2723e45c05ece10d96608f276556a7aab397833fadf24a1a450017551",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4910,7 +4910,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#The Knees of the Gods"
       ],
       "confidence": 0.9,
-      "cache_key": "60efb7a4e67a652bf1a3f6ba70e91d147255c9964a1a5402b02ad847c8389eac",
+      "cache_key": "a7fdb185d697f0626df42f96fdafebf8755ee41bb57e215dbb39cb33fff3337c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4929,7 +4929,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#No Sinecure"
       ],
       "confidence": 0.9,
-      "cache_key": "306c5606c0fa4f8456ac57f164cab9edf574ed8eef7ecb303bf9f6d680a3e948",
+      "cache_key": "6a81b1cd025be5aab35c25917d961f62167264f7f26d636c80f8c22e6065d2fa",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4948,7 +4948,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#The Fate of Faustina"
       ],
       "confidence": 0.9,
-      "cache_key": "70ba955ef1af3d20bace2abfe476c2211bb0a87d8736508e76261fadb9c040cb",
+      "cache_key": "2be5db25244d6b6ff4048d4623c98c717589b16389acc799ad0bd1f8725ca251",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4967,7 +4967,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#The Fate of Faustina"
       ],
       "confidence": 0.9,
-      "cache_key": "b82efb9258bd5f41372f1c809059feea3c09d44128e8702d0f9951f26f1a6831",
+      "cache_key": "49d471dca249c29fdf363f2ada335503e82c1ff1c629ef8b69e94f16625cf441",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -4986,7 +4986,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#The Fate of Faustina"
       ],
       "confidence": 0.9,
-      "cache_key": "8f0df1a59c6783134c5c144b02793a5ef51488fe5e0f9bed2c068813ca053509",
+      "cache_key": "92917160de5072d78c016d4b000972ab171d8857d19c923b7a0075916a657983",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5005,7 +5005,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#To Catch a Thief"
       ],
       "confidence": 0.9,
-      "cache_key": "15525a8e03a3d4b647e836fb628edd46fa05ff189214abb97029fb2b63ed29db",
+      "cache_key": "f84e74068bb2493d62a749c63887933974d3025b0fc2615e9135c577130eb8f8",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5024,7 +5024,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#An Old Flame"
       ],
       "confidence": 0.9,
-      "cache_key": "5b06e0cefcc7b0c28382f50861b195746594f9c5d209f982028bd525d231d582",
+      "cache_key": "3669c2755ee68fa624d15ae2187b11b022b8408bd701c8f0efe6728ea31f08d4",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5043,7 +5043,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#The Knees of the Gods"
       ],
       "confidence": 0.9,
-      "cache_key": "6b507c6f757b9696f0ee126a0205cafa79727e990cafdfcf284ceb43114ce050",
+      "cache_key": "f93576c3f8a1c280eefc20d48d90ed6f5cd3f96d84d8f33ce104f02a93f01ebd",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5062,7 +5062,7 @@
         "corpus/raffles/raffles-further-adventures-of-the-amateur-cracksman/text.txt#The Knees of the Gods"
       ],
       "confidence": 0.9,
-      "cache_key": "c4e6f10b66b57a7ad4d7e5c5f4452d5e3b21d54c177410442409931b4319e3b4",
+      "cache_key": "3847fe79a1a5b26e66379f1341c99f708baa21efa8485eefd14d8308c6b62f30",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5081,7 +5081,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#Title page / Preface"
       ],
       "confidence": 0.9,
-      "cache_key": "cccc5df9fef23cefcf73ba720600961ddc6aced04901b65ce143886fce164efe",
+      "cache_key": "d027e4c94695f6423dfd4599070fe4f08f255abb7a18b552699297e4d0afd354",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5105,7 +5105,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part I, Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "f5c0d98c17263918408d74b99680e00a565af698f6f0404557e01ca2b98376e8",
+      "cache_key": "86d2e66e411f914a8f3077e4176ab507e6dabadaedbd0b7f93e889ef88865faa",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5126,7 +5126,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Empty House"
       ],
       "confidence": 0.9,
-      "cache_key": "ed7a38086ffe3631081df6ce4e967665a5c18ea02026b27902be36e18fb900b4",
+      "cache_key": "40cf2f093beb8ad465d93e9534dfcd3cc9ffbbec814bfb778e81f916ddf33a7e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5145,7 +5145,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#His Last Bow: The War Service of Sherlock Holmes"
       ],
       "confidence": 0.9,
-      "cache_key": "3ab597c2b466facd8bd53058328b660ba59bf9e7191c111b2ee1c7a3b7537cb4",
+      "cache_key": "76266042cb9f12d01fa1bdbe15127dbee757a125c03ae6ff41e9a790afa63291",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5164,7 +5164,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#His Last Bow: The War Service of Sherlock Holmes"
       ],
       "confidence": 0.9,
-      "cache_key": "7fe6e73f32e2109e32047bccb3a81237fc47821f6b541fd39a44c4252c818641",
+      "cache_key": "b0c3bdafefa922a2c44a4465ce4f70edcde0c57b3dcec810f19aaba5177fb8a0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5183,7 +5183,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#His Last Bow: The War Service of Sherlock Holmes"
       ],
       "confidence": 0.9,
-      "cache_key": "92ed0aa0da0062da8f063f08e272aa8d99d20e5fa0bf684fdf4f5651997be50c",
+      "cache_key": "f252e6cd868f416f49b6ac67183d1f92e0040bd59c3a95595590eaeead45e433",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5202,7 +5202,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of Wisteria Lodge"
       ],
       "confidence": 0.9,
-      "cache_key": "416bd8be8a21c8e3e2acf52507b7ce39c5364c58ca7a256d233e742faa938f1b",
+      "cache_key": "cf3940c7268aed369358bbc4aab6a8f2f3789b2401352f3c20112ffe8441d020",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5221,7 +5221,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of Wisteria Lodge"
       ],
       "confidence": 0.9,
-      "cache_key": "e1ecb02d94571ac9bd11434048fcd1b6f8c5339c444fccf7385412ff84f3d937",
+      "cache_key": "85c2df85a1101f1905e8955a8dc56cb7c9635c551400ad32985fe5b9ef94ee7e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5240,7 +5240,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of Wisteria Lodge — The Tiger of San Pedro"
       ],
       "confidence": 0.9,
-      "cache_key": "4e8c4a164ec203a48b7b73d4fba9e2e273d86e135177e85f23a5110e73b6cbcb",
+      "cache_key": "f8aaf524fc8c12995919889d9a2431e7f9c80f9d3d46a65866ec4f5e6f6af6ea",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5259,7 +5259,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of Wisteria Lodge — The Tiger of San Pedro"
       ],
       "confidence": 0.9,
-      "cache_key": "5a7a4572e89bc2543df7df57246081b0d7c608c89a05e724290035b295c002b5",
+      "cache_key": "fdb20589e06f02d007965a32ae0d72e27ee7f934fd97b2050f255dbcc6906b0f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5278,7 +5278,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of Wisteria Lodge"
       ],
       "confidence": 0.9,
-      "cache_key": "e5f6daab22798fd165de5dc108dd0f163256f1623d0df37a50f13cbd4b0c9b99",
+      "cache_key": "0df5e9d26e03510c7038a3f29aaf73d6b38b94a4a70a70a99df16fff0ecf0604",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5297,7 +5297,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of the Bruce-Partington Plans"
       ],
       "confidence": 0.9,
-      "cache_key": "ad1c1381087e5fdada1b896c78ee76b5f8133cc871d29ec0ecbbb07d63c0fea1",
+      "cache_key": "c26b5e24060fc920d453f5c94290af9821940e07860ace7252c11b490037151a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5316,7 +5316,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of the Bruce-Partington Plans"
       ],
       "confidence": 0.9,
-      "cache_key": "3ceb0ff5793dab4b7cd8e6be4ce454628676aed9dd03e433d876787f75b355f6",
+      "cache_key": "39debd3f8fe6934f5f8fbe47c076856c464a34b1ed9044c32d2556c2b722ffe4",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5335,7 +5335,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of the Bruce-Partington Plans"
       ],
       "confidence": 0.9,
-      "cache_key": "71657a43be375f57c491f9ceb5b8188c27413771f1e5d8a40bfd2f69130aad07",
+      "cache_key": "74b78ff0739f4d6b6937b5d17b1aa18e784ee22ea0967821140c74a65480676b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5354,7 +5354,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of the Bruce-Partington Plans"
       ],
       "confidence": 0.9,
-      "cache_key": "44638b2f0288043b9af84e30e568048497a64d80f2eaa6e9ff1b3dd33a961bb9",
+      "cache_key": "888715dc4ec661a45a82a49c9e17bce698e3d38944df4a4bce5bbf7e9462d9f1",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5373,7 +5373,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of the Devil's Foot"
       ],
       "confidence": 0.9,
-      "cache_key": "00da5d95e4b5088631a3e26b1addc6c06dd2f142bc2007b3e932227bb6d0f599",
+      "cache_key": "62b3f45303f9f2b46c107d397dc1264b0c59165ebd785c91ac41c8268473abce",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5392,7 +5392,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of the Devil's Foot"
       ],
       "confidence": 0.9,
-      "cache_key": "3bad1f2915b4bda36449754f44cc9bfb4576e8bcb9489be7e50fc9c07353a2e7",
+      "cache_key": "55f8ff3e30736ba352b42a86a34e17e0d844d30034d1e79ccebd50d9150c9dff",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5411,7 +5411,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of the Red Circle"
       ],
       "confidence": 0.9,
-      "cache_key": "0605d3f3d36012fdce02c12129fbef2d574d979acae233e94eb9b2370c9e13e3",
+      "cache_key": "db54e850a5b1b0df65b6c51106817cb413f155631a17cf233dec5b7d03acfb9f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5430,7 +5430,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of the Red Circle"
       ],
       "confidence": 0.9,
-      "cache_key": "b9b695f53093a119574707774b63b317e1b864210ed29d432276de7ba8688ee9",
+      "cache_key": "c4082d2da6dc63f3fcf40dc3ac013655ffbebc988d82ee4588ddaab0e435c682",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5449,7 +5449,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of the Red Circle"
       ],
       "confidence": 0.9,
-      "cache_key": "e1079c6d4c7ce8998fe078025b01a4281ef239357c3f1fba660680de7f63130f",
+      "cache_key": "fab3fa549785478d14138b7f5b834f037eca8ff6e08e2fd009067f61a3fbe9cb",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5468,7 +5468,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Disappearance of Lady Frances Carfax"
       ],
       "confidence": 0.9,
-      "cache_key": "f24061dc9e9f8a83d8a3da9eb2adc64b4a6fb1dfc7def8f68c7fe655a6c9bb72",
+      "cache_key": "402a321a2e730feb57dde0224933f2e5e4aa02cb9bcabb4cf0b9dbef8772228d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5487,7 +5487,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Disappearance of Lady Frances Carfax"
       ],
       "confidence": 0.9,
-      "cache_key": "c17cdcbb28d64fc5cb4fd27833a1550be3359413ce60be49c2a9f9c5f43f3930",
+      "cache_key": "360983033885baf0997a02b9e8bfb6744c9d327c6faf9ea300e73a11b716b91f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5506,7 +5506,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Disappearance of Lady Frances Carfax"
       ],
       "confidence": 0.9,
-      "cache_key": "977153bce83348e82d742a74f64b6da2784f19cd2559bb2bdd7a38cc58dc70e6",
+      "cache_key": "0f4eba3809381950316ee6972a438b28dc17a9f96ca2d603abda7ab0a6ab7b52",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5525,7 +5525,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#The Adventure of the Dying Detective"
       ],
       "confidence": 0.9,
-      "cache_key": "e8a10ee120a47b424901e4dc7a1073c51fa6fe194eed33a09dcb8e8204235f8f",
+      "cache_key": "259df0200f3cebd652eb8c2323e32d2404dfbb7870a8f8db6d837521f349a089",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5544,7 +5544,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#Contents / story heading"
       ],
       "confidence": 0.9,
-      "cache_key": "a75eb7338e2b87cf00b7d329fcfea6716c7bf089b57fa31aac41f00a7123e733",
+      "cache_key": "810e774fc45c8c2a66ffdd94402d9f39202ba911a5e7afab8757a2d32f115d2b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5563,7 +5563,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#Contents / story heading"
       ],
       "confidence": 0.9,
-      "cache_key": "1f7b6269cb5dba45baadfbf6f3cd5f888df534e3bd02b04b98a5bdb9f834ccd7",
+      "cache_key": "bca65b6e21814cebbc870214d139269fb07e97e629ed29970478676e61e3b1ba",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5582,7 +5582,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#Contents / story heading"
       ],
       "confidence": 0.9,
-      "cache_key": "db1902a66cadf6747cf5dc5a84af85ed614e1f8f699a06805b3b5719e1146e4c",
+      "cache_key": "a1eda351392de317394f318326822c62921c489e958993aaacc48a2baeeb4a08",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5601,7 +5601,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#Contents / story heading"
       ],
       "confidence": 0.9,
-      "cache_key": "0d50d5436fea3e723781c227bf7d6c0012e22c296a03b79bc647c11edc3cf0ce",
+      "cache_key": "084cbdbbaab94b809f5dcd4b4390c76179a57c444b238a1f4c94dd8438237ed7",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5620,7 +5620,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#Contents / story heading"
       ],
       "confidence": 0.9,
-      "cache_key": "a30a6de2fb741007486c2cb6036bbf0ab68968099ee3d174a4c734a46ce9debb",
+      "cache_key": "63d94aa043d5caf08c4425bf2c3a92a69dae2e11c8efe9d60fe3aac4d721a3e6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5639,7 +5639,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#Contents / story heading"
       ],
       "confidence": 0.9,
-      "cache_key": "246bf4fd38f9dc20b9fc219c0438173b0189b2cbe77641288782def56603cf9b",
+      "cache_key": "cec76d5a7925f8cb596de28e344216f2c496f9a3275a080279e5a4340117a247",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5658,7 +5658,7 @@
         "corpus/sherlock-holmes/his-last-bow/text.txt#Contents / story heading"
       ],
       "confidence": 0.9,
-      "cache_key": "b8b0f7939a81694173c7578d160eaf894a42581238131d76f776592995b67995",
+      "cache_key": "d0804b85560dc919da6ff5d673ec18beb400d8c0c7e354d15191354168c539e5",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5677,7 +5677,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#Title page / Preface"
       ],
       "confidence": 0.9,
-      "cache_key": "574142de253d5304ac22c19047c3b86bf0e2055b422fa7ff1b27d9a38e53d724",
+      "cache_key": "277e203c06916c938f33d82a87ae08e71a160f2cc05e9b1f13263652d7adcacb",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5696,7 +5696,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Illustrious Client"
       ],
       "confidence": 0.9,
-      "cache_key": "e8a4dae134cd32627bc281086369d3bbc8e37038b788d822b43c7c489e0c7117",
+      "cache_key": "e98c919bb5650271c497033bbbf3f154bb716fbaaaa4a701c039b9e91c00e41f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5715,7 +5715,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Blanched Soldier"
       ],
       "confidence": 0.9,
-      "cache_key": "d356787da4c337bd2ba7ccacfff6cae98929d59acb3e591e38e4bf8d11cdcd98",
+      "cache_key": "ff75792232b98a196cb2863b46b09179e7ea6a9b4d8f00e47bb4f6e7f301e475",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5734,7 +5734,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Mazarin Stone"
       ],
       "confidence": 0.9,
-      "cache_key": "c6957fde2ac2e5cf15031c7cb98187e3829900511d15d97466ebe1775516d453",
+      "cache_key": "74475a7b53459a0eb8f13bcff3b6ef8ac7a8254ef780dc461be1b65c49b5b026",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5753,7 +5753,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Three Gables"
       ],
       "confidence": 0.9,
-      "cache_key": "25d7958e943d7763534338cd559740d1a160b72be240ede662cea6092199e73e",
+      "cache_key": "387903d409de327b1a600d73a50602221bf04a8404b7548e39cbfa3213b1ab70",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5772,7 +5772,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Sussex Vampire"
       ],
       "confidence": 0.9,
-      "cache_key": "90f811a7b23990461a4e9eda8e90a9b61b25bfd1c5e777070d058936c9ffb80e",
+      "cache_key": "67f641a4b2cfcf7c6ca760f4f9bd03051f15ecc21c2c366ef573c03e8cfc9043",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5791,7 +5791,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Three Garridebs"
       ],
       "confidence": 0.9,
-      "cache_key": "df2b717c654edbcb9767b3f7d0b599fb32910941d91f93c5a54ff193c3825b52",
+      "cache_key": "c8dc9ce0fdfda4f38d37230429fcf009861ae55edb7461f21c87ee6db41abb7d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5810,7 +5810,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Problem of Thor Bridge"
       ],
       "confidence": 0.9,
-      "cache_key": "a22db9bc5a9f4f4ca935130ffb4dc630c28ab6b94bc7fb55ed901fc0c4996d19",
+      "cache_key": "e586b7c53e26145470703b6540c8ea08eef94b0049a9bc659b56612780976ab0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5829,7 +5829,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Creeping Man"
       ],
       "confidence": 0.9,
-      "cache_key": "89dfca50edaf6ec8cf5ea76140496a00ceb122aea23eace206e8a2c32635968e",
+      "cache_key": "c3e5e93f3f0e7a8ffa83c149b1ed44dc1f009fd9ae3a4c51cbdb5c5aaab5cc0d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5848,7 +5848,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Lion's Mane"
       ],
       "confidence": 0.9,
-      "cache_key": "d4466e031e88dd0e7b832ff8b59c79817c0c75d1a6483bf9096300ada0f35c9f",
+      "cache_key": "d33800cd20298df0f863b7a97e14fdd15281d81082eac020fd388019c7c52c6c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5867,7 +5867,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Veiled Lodger"
       ],
       "confidence": 0.9,
-      "cache_key": "96bd97de8d8580a1936b4fff8e07b865829d6890725435be3c3067908cd5b92a",
+      "cache_key": "dc6488a2d91831adcc38369019ffd19b0216ef9a08b29f1fc30594fed94bccf4",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5886,7 +5886,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of Shoscombe Old Place"
       ],
       "confidence": 0.9,
-      "cache_key": "85604a5820409e78c9de703dd7cd4bf00b5fb45015d203ce3548f5c4bed2dc17",
+      "cache_key": "961fb0792aade584a51e96bdbc519986506466f683c3b255df0af08af33c6caf",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5905,7 +5905,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Retired Colourman"
       ],
       "confidence": 0.9,
-      "cache_key": "2a51f494be84b166c1150958dbbe1c3ed44c100c28db5fb6148a18d4a4e4ac1b",
+      "cache_key": "5b70b51deb101a679d0f527ebff272f6a62a864191a758338db2493d6e1393bd",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5924,7 +5924,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Illustrious Client"
       ],
       "confidence": 0.9,
-      "cache_key": "ab1ef96b711ac352902936846fc93c8cfea7e4853c857ae22a1abd1287c01d73",
+      "cache_key": "f8de15366351207950f9f556f3303da0850cc11398cdee373cc6728e8316f326",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5943,7 +5943,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Illustrious Client"
       ],
       "confidence": 0.9,
-      "cache_key": "9d6329ab5e4518a770b94102708fb8853ccdffc5da4f044480ed2be6198c4587",
+      "cache_key": "f9e14dd75c58ef7e8976fa0339bf7356033cacb92fe10cadc82ca0e79512631e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5962,7 +5962,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Illustrious Client"
       ],
       "confidence": 0.9,
-      "cache_key": "03194e2336d6b0db615a0e2e00694bc3c4af578df8d77cf2c1bdd51273432ce9",
+      "cache_key": "2dfb63a5cdfbda8d4e39bca85dd514167cc23604ccb4918b2b276a2fbb25031f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -5981,7 +5981,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Illustrious Client"
       ],
       "confidence": 0.9,
-      "cache_key": "603484a86cf301b79e649875c5a72599710dc07644bc75e33d37f6e42b6566ba",
+      "cache_key": "192dc752ccbbbe8f2c47b078c3dede934dd2e151cb030acc30589f3c67ffc071",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6000,7 +6000,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Illustrious Client"
       ],
       "confidence": 0.9,
-      "cache_key": "9a890c176940ed4deb60e8dd23cecfef8eaacf6b34417ce18461b0521582c42a",
+      "cache_key": "581770e0caeb8ad0643847e8cc2d8ad5ff723813c20ac89c5d7370b34bff0baa",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6019,7 +6019,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Blanched Soldier"
       ],
       "confidence": 0.9,
-      "cache_key": "76dd907e12b0d6d820aea594cef39a628058bb537698388c8345f86681e85388",
+      "cache_key": "76e81e5129831f7186c86db83c720be2285de36680054ad98ffd50bd3a1d6015",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6038,7 +6038,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Blanched Soldier"
       ],
       "confidence": 0.9,
-      "cache_key": "33ac6cbe7f7f7c1536558589d5fed3d9b774177c64013200e48ee45cd2c9b4b6",
+      "cache_key": "136cfef005e3a789f448bcb099184710f74bd48f825d6573b6089e07c99586fd",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6057,7 +6057,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Blanched Soldier"
       ],
       "confidence": 0.9,
-      "cache_key": "d83e12ea65589572f8ed6635307a56103b2ff210b3278b673bd1d493dcab9c5d",
+      "cache_key": "4ccc20ffa4b2c26aad9c09e4485a5d92c6b61dc2cea167f7bc744714861ce240",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6076,7 +6076,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Blanched Soldier"
       ],
       "confidence": 0.9,
-      "cache_key": "fa84633be2712a88a6a8caf099fc013e031cee4be4cc01c4ef0871038c0936a3",
+      "cache_key": "316d87d9ef583ba0d66b51cb6918ed70044b0ea8f7044d83b8f557e1bae4cc76",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6095,7 +6095,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Mazarin Stone"
       ],
       "confidence": 0.9,
-      "cache_key": "ce6e118fbd64367fe08b101c2ace56ee454c3b3a690361a9a95f5ce79c1556f5",
+      "cache_key": "832747b38ed46622b285f4ea9a61f1689f23027543cf4eba5c6ffa4245c7e1bd",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6114,7 +6114,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Mazarin Stone"
       ],
       "confidence": 0.9,
-      "cache_key": "ca8c8e6de7f90e7ac363e9007d2a1d281e34d88847ec090adc1bf25a71ec80b6",
+      "cache_key": "01fe8d1b9d940b41da6f8ab016bfd1cb4922f350e76d12704bd85076111ae155",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6133,7 +6133,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Mazarin Stone"
       ],
       "confidence": 0.9,
-      "cache_key": "196d8689582bfb4f3b22e50280ea8d0da82cab79a2a8d859cda59ef1668ada71",
+      "cache_key": "cd4a41c70a6b3bd7f533da62857934b8352b4dfafdf03c6b6266170e5dedb4b0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6152,7 +6152,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Three Gables"
       ],
       "confidence": 0.9,
-      "cache_key": "080621e09301654782e64454e79f6e9be7ebefe37349097592422bd0fe07f12c",
+      "cache_key": "bbf36d155d025bbe2bed0294d41b407eff71403639af6943579bbbf7b873ae33",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6171,7 +6171,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Three Gables"
       ],
       "confidence": 0.9,
-      "cache_key": "67231dfbd0fd676cd21ec2dc47e1b1b88ba4dccd7a8b36a621e26b090a669f20",
+      "cache_key": "f737d9728e9d7f0d19eafa0047d17fdb13aa577e7909cb04caa93eb55ceb293a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6190,7 +6190,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Three Gables"
       ],
       "confidence": 0.9,
-      "cache_key": "01a3c8e318ba7073cb493942c5d36455794acb4021439aa508570abb3db7a3e5",
+      "cache_key": "2a075f8fa1a7e10c1996b612758c86c7243cc3328d9f5598c30a4d6a85bf6c4e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6209,7 +6209,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Sussex Vampire"
       ],
       "confidence": 0.9,
-      "cache_key": "1b0518772d2c88471c993ce2a6b0d8cf27d0c13712bdf7392ffe205f92e6b162",
+      "cache_key": "576679ade0c6751341a605f2bc632702f8d062af4e28bb915dc905be0731a46e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6228,7 +6228,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Sussex Vampire"
       ],
       "confidence": 0.9,
-      "cache_key": "d35709d1d782d029ac89b5eebb04bdfe2f430c05353a9a38cbc49a5a0ffbd59c",
+      "cache_key": "bf427e80d647baa878a26aab67f4d21ae7ef1a0611953ce68bc46b01c989fc55",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6247,7 +6247,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Sussex Vampire"
       ],
       "confidence": 0.9,
-      "cache_key": "f130d9703401caf7f080636da12a389bcc8c5c64b15dfb0acaa7b98d1596a1e5",
+      "cache_key": "6cc9aa4daf45eb0fed09bee32070fcc8fccdafaea6e03b8ca58fa02f70488402",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6266,7 +6266,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Three Garridebs"
       ],
       "confidence": 0.9,
-      "cache_key": "e451be4df76ecedfae829e71ac3c4af4c92ecd32ef0dc61138fe34e4954032e8",
+      "cache_key": "656cfeb6f2f56254a3bcfd39310a7d59a2f392f632430bb67229af12c828691a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6285,7 +6285,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Three Garridebs"
       ],
       "confidence": 0.9,
-      "cache_key": "db2fa9db9a5bc3ed47b7fa87382564e1eb8e1883cfde50c6ee2208a1e33c936b",
+      "cache_key": "461f3b59c54ae0f0a81d286fe05a45606fbf8a80191858cf86230a7dcb260882",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6304,7 +6304,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Problem of Thor Bridge"
       ],
       "confidence": 0.9,
-      "cache_key": "85e555527f010e1149a083e5e88799b077ab4686529851b6567474da18e2dba5",
+      "cache_key": "8e965139950a4dc3a54843c3c88af5e4b34d7755ad0af88f3547a649150c8d72",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6323,7 +6323,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Problem of Thor Bridge"
       ],
       "confidence": 0.9,
-      "cache_key": "e3183cd1cdc99dd11e473180f4e7f1bd15d36d37ee948674502baccbb407349a",
+      "cache_key": "09d271465325b381a855648544a4bd72562d35590a1d73d8c2093bbc71f9067a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6342,7 +6342,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Problem of Thor Bridge"
       ],
       "confidence": 0.9,
-      "cache_key": "133533d623a9d1c8cdaebe3e0fe37628ff82c6290ec3d5a4ec13346316b18e57",
+      "cache_key": "3b1dbfa4955ca69a4c3da32200e85c2d5e04bc6174b6e4d0660b3afe684cf54c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6361,7 +6361,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Creeping Man"
       ],
       "confidence": 0.9,
-      "cache_key": "875afe7edcb9ac3ad9538faffb5cc66d5dfa2893999dba77ffed36d8bceb9def",
+      "cache_key": "3bbc51e5ba22a23a3deb5a0ade77e139a8c01a108c0eda17ae42f942c6f25f32",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6380,7 +6380,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Creeping Man"
       ],
       "confidence": 0.9,
-      "cache_key": "c9421214c3189e2548d0d85a68a275e917d84f65ea9c28b4c60d3e948b2463dd",
+      "cache_key": "aa5aa3021f255647af1bd77f3364b281e8eef70bb2ef4ed723e328c14511726d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6399,7 +6399,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Lion's Mane"
       ],
       "confidence": 0.9,
-      "cache_key": "e71525b512b4a1e38b2020116ca44aff0c82c44d681954a12ba40b681f759567",
+      "cache_key": "9083e849ad6a85d5d83bf2c7c2ceb15d9adcc954ab7d529878bd5c5f0199caf0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6418,7 +6418,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Lion's Mane"
       ],
       "confidence": 0.9,
-      "cache_key": "c5d86fa394dd1edefddc4acae5ddc33c4e96957da726bfdcaec84680e0335591",
+      "cache_key": "84d531a3054a3b90d42d878a83eb2934ab01b741d0a927fcf5b2c14bce46dc70",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6437,7 +6437,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Lion's Mane"
       ],
       "confidence": 0.9,
-      "cache_key": "aeed048f78859bb4767c660388b81e931976ab85da6a328d21cb1b3a302872e2",
+      "cache_key": "478ecaf4a0eebedbfcb2081b6514ec4ffabca34787847747e779e81a7de750c6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6456,7 +6456,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Lion's Mane"
       ],
       "confidence": 0.9,
-      "cache_key": "ba1526998176a8ffa7c616ca26feb855d5a05fdb2583ae92eafb5414d5d0831c",
+      "cache_key": "eec95e46ebcd5750af8cc3e114a244a871ccbd82a8ff2daad2d4d33209ffe2d9",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6475,7 +6475,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Veiled Lodger"
       ],
       "confidence": 0.9,
-      "cache_key": "c0eb99637cf6ea1e17bc5985e9726e4925f5d609ea654828cbafd7cf18bb24e2",
+      "cache_key": "8bcf8f9d6d03f18d013dddb7225ed35849902c747e0199e41f18d621d0171f84",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6494,7 +6494,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Veiled Lodger"
       ],
       "confidence": 0.9,
-      "cache_key": "d25786a60df819a5821737794caff20fa35d4043b9dd2ef3858eec77a7e091dd",
+      "cache_key": "a08497d977825d0a19bab2bf9d83e1caa167ec425af9993ebea9e293e9c1ae82",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6513,7 +6513,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of Shoscombe Old Place"
       ],
       "confidence": 0.9,
-      "cache_key": "b002f4c595e85029c6db501b79af291c7f485a266e8ef242c6fb9e17ab9d2a4e",
+      "cache_key": "1927f3b6f310ae88d847460680bc075e910aa02bcd75ec860e40231a99e99e56",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6532,7 +6532,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of Shoscombe Old Place"
       ],
       "confidence": 0.9,
-      "cache_key": "1494d492a55eeccfc4f9c870e067d438d2bcf9beb53449a97f9a9185ce2edd06",
+      "cache_key": "b8d717ce10389c188be9288e97f8ec9b855094ce5b53e376ee3be99db25a8ba1",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6551,7 +6551,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Retired Colourman"
       ],
       "confidence": 0.9,
-      "cache_key": "78dd3947dfff3f9366da5d9d2abaa250a781e26459f8b829e860887de2e2ebe6",
+      "cache_key": "cad03fc69515d124c85421178924781f0c371608f9aa04254a24de5900c06919",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6570,7 +6570,7 @@
         "corpus/sherlock-holmes/the-case-book-of-sherlock-holmes/text.txt#The Adventure of the Retired Colourman"
       ],
       "confidence": 0.9,
-      "cache_key": "0834cb9fc012afe18ea77e15b429fd54d3e7b229c11f67961e31866fd7e5b6f2",
+      "cache_key": "43f785da4d09130da85b87956f148209c3919328224d38e72232492bcf054cf6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6589,7 +6589,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#cover / Contents"
       ],
       "confidence": 0.9,
-      "cache_key": "bb852317ced1fe5044675b78ba29c7d9e69c58e07de4a22d16776a24a8e79858",
+      "cache_key": "c2d43f15eea26d23b3235a5f4a6cf2ca5b92af61ef044e017ab02e45b7e81802",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6610,7 +6610,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part I, Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "c968431f20eb8b2d8c68a0a2736569b275e61b2de5b553e5692d4177e34844be",
+      "cache_key": "76fa4bc2f9f6f39b97f1fae57ea51ae498d0e7f8088d85157fbdc01ed5c0d92a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6629,7 +6629,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#I. Silver Blaze"
       ],
       "confidence": 0.9,
-      "cache_key": "5e75171ee97ea16b40e5f55a27cd05fd0d99b9a181d1e4a71c2447333432fff4",
+      "cache_key": "d5322b11bfabbc4d6855238c1e4acb176b32cfeeb01e2714643d80de91ce249c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6648,7 +6648,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#II. The Adventure of the Cardboard Box"
       ],
       "confidence": 0.9,
-      "cache_key": "d8b06924d8c30f21aa22795e58f205045130f75a13cd20e5a142e102afebe265",
+      "cache_key": "4789faeee6a2215c22be28b5a56d348f2ab321152b3d385114a7a217f24c950e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6667,7 +6667,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#III. The Yellow Face"
       ],
       "confidence": 0.9,
-      "cache_key": "f5d1ad4e22217bdecf9a435e70234fbf08eb4f2d5a72021527f59476cf31c13a",
+      "cache_key": "301cec0275bffaf3acc7b208e6e233fd9dd0f91dbd8a78770b6986375ec7918f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6686,7 +6686,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#IV. The Stockbroker's Clerk"
       ],
       "confidence": 0.9,
-      "cache_key": "baf772cd6829fa9a3a93bfe18b46077fb041f2fd5b25518dde9c7ac634df3df9",
+      "cache_key": "6e9ab3bb558cdb2796537b5b71e092763b3e135e4f8646df87cd7db09d9e2995",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6705,7 +6705,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#V. The 'Gloria Scott'"
       ],
       "confidence": 0.9,
-      "cache_key": "79eab088b0b5ad7eadd48321c7cf193c9931247addc1c2d1005e293344419eee",
+      "cache_key": "2328004c6e468a9995f6bfe57d3f77d438b140df78f2b1971d8fdb061a3717ad",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6724,7 +6724,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#VI. The Musgrave Ritual"
       ],
       "confidence": 0.9,
-      "cache_key": "7f782c209a50fc7a4bbe93a2aa67531009fd31e107dba2dc24cf71074aa21f22",
+      "cache_key": "c9398cb11c665e49da36ebf8d335aae9179f78f58e6c528e9bfc846fb96b98a9",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6743,7 +6743,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#VII. The Reigate Squires"
       ],
       "confidence": 0.9,
-      "cache_key": "d26241db0b97b704c478b78077af18021aa4e0fcf17e72088c2d2cd1bf7b6191",
+      "cache_key": "f72f94c03fa4a055290020c5fef3ebfc2c543d6c5e1a2624b437edc7cc48aad4",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6762,7 +6762,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#VIII. The Crooked Man"
       ],
       "confidence": 0.9,
-      "cache_key": "4350093937211b408cded1d641f73dd834333a624ccef2d373a37cbf036c5e8e",
+      "cache_key": "26f5da1407f6c1dd73ecaa26a94e563b39c6099fafb59946fa9c5ec864700e47",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6781,7 +6781,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#IX. The Resident Patient"
       ],
       "confidence": 0.9,
-      "cache_key": "c2fe37f23125aa7bf1cb6e4191286b094eb4f06aa9e8ebec00d8899abc311204",
+      "cache_key": "0619b45bce9554a9bf12a84abc9fc183a3e2a94c2e218dac78b8179cbd0d6e4b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6800,7 +6800,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#X. The Greek Interpreter"
       ],
       "confidence": 0.9,
-      "cache_key": "5083dc603f3100d107dfc04b410c58e065494e10617579701273fc542a4364f5",
+      "cache_key": "a8f3895d083664168a367ecaaae42ea9fc42fc78c665f6a43e354516c5eacd13",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6819,7 +6819,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#XI. The Naval Treaty"
       ],
       "confidence": 0.9,
-      "cache_key": "c932d40d344470b86637d00d6688d0c920a85dff1822b9acf188cc5e0275757f",
+      "cache_key": "766653b2d8e77ec218cbdd2ee729152bdbda938b61cae954217552d8ae27e8b0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6838,7 +6838,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#XII. The Final Problem"
       ],
       "confidence": 0.9,
-      "cache_key": "41e1532d6d71511988e2cb5d6ccaadcbbcfc2d5dab0ee5484cd0c36f77ae6a1d",
+      "cache_key": "4c9264ef33a69a7fd8ef7bad9c72f817abed1fd6b056a5446ee1f1411cfb8d9f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6857,7 +6857,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#Silver Blaze"
       ],
       "confidence": 0.9,
-      "cache_key": "4e297f4fec205ce15927fec1bc5d7ccd1aff9cfa0335587c0db0a92d03388458",
+      "cache_key": "00c3e587a0113ba9db962e348608fa8d7109710ceb4d34f8529a954792a0d072",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6876,7 +6876,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#Silver Blaze"
       ],
       "confidence": 0.9,
-      "cache_key": "f192fafa2c72a380eaf10fa2c392424320bce1e499ef1d850bcc8637683693ae",
+      "cache_key": "dfc9021cbb410f524d7ce7a7822461be2ba24f2f8c3062f3a64f0b5350894110",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6895,7 +6895,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#Silver Blaze"
       ],
       "confidence": 0.9,
-      "cache_key": "ead0efeb69e7946bc21153163b076a5647d9a1967ba0af521473fdd8653bd9cc",
+      "cache_key": "70d58c78d53054c283f20f80a6cfcb43f46328d87db914718d2dbc4e373e185f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6914,7 +6914,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#The Adventure of the Cardboard Box"
       ],
       "confidence": 0.9,
-      "cache_key": "e72a882f204c7148d304015f72d64b2653270a966676d4010b349b67fae985d5",
+      "cache_key": "d9062757e23e0986f513d76d328ba5725976df080d2c1b708c8a0a2892fdcd07",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6933,7 +6933,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#The Yellow Face"
       ],
       "confidence": 0.9,
-      "cache_key": "28144931b9d9667713f53c0c1e8aae48c1a1cab3fddfe53234e7fa2855ca0eb6",
+      "cache_key": "3a2d93653d0055b334675a748a8da9f076d27839642cfb7de2545b68fd6148ec",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6952,7 +6952,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#The Yellow Face"
       ],
       "confidence": 0.9,
-      "cache_key": "8e57bbc2f7e780237e667311479ecc6f51a0baacff2255ca551da3bd2e9b9dc0",
+      "cache_key": "40809e25b9621e2e800883138aec8a60708b87ae47f208a9091912ee3bd877d8",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6971,7 +6971,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#The Stockbroker's Clerk"
       ],
       "confidence": 0.9,
-      "cache_key": "e57d8b205a36aeb144ed98a2c8d1fb882c2c5ae37ccac5881213f3a9152324f2",
+      "cache_key": "4037c4145aa3f90f5e611e53a70e4c608bb2273c1f1630231dbbf3c19fb6eca4",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -6990,7 +6990,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#The Musgrave Ritual"
       ],
       "confidence": 0.9,
-      "cache_key": "933ce102e782bb9926a1c6132037095b45cc140070125c20fd63ba81c39f48ad",
+      "cache_key": "fefcb3760c40102e65dec0cf534249a063d49e24bf5a8ab03b0d647c9f3f046b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7009,7 +7009,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#The Musgrave Ritual"
       ],
       "confidence": 0.9,
-      "cache_key": "7e0a545c2535a4104eda5aadb9cda66ec8d7f309c9d219de77ff3c25971d28a4",
+      "cache_key": "d47cc93460878e9be4c26dec8d512b5636ed9e1ae902fd04455fd53c0a077cfc",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7028,7 +7028,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#The Crooked Man"
       ],
       "confidence": 0.9,
-      "cache_key": "7e5ec9b6c2e9c3839543104c294f5d1e7b43c060d3db36dd35a52f9f55051698",
+      "cache_key": "c6c933ab4e9c68b6bdaa992a8abca008ec2bdfa24f3e5ccfaf5fc259319b8e3c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7047,7 +7047,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#The Crooked Man"
       ],
       "confidence": 0.9,
-      "cache_key": "d9b6cc748b1bd0ffb977332000490ca3d2cd9c804ac1fa2de875c50cd75ddac2",
+      "cache_key": "c4ae3850b7696d542a3d4a99bcaf80b455cfb0389171daf3d6fb9dc1b8a2175d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7066,7 +7066,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#The Greek Interpreter"
       ],
       "confidence": 0.9,
-      "cache_key": "81b049aeb72c24306d660c062d76a822e3c872eb3430958eb589aaab53280267",
+      "cache_key": "4be1c20770df876da890f7621a3e530cb20d7a6cae27da43eee89e1e8f6319ea",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7085,7 +7085,7 @@
         "corpus/sherlock-holmes/the-memoirs-of-sherlock-holmes/text.txt#The Naval Treaty"
       ],
       "confidence": 0.9,
-      "cache_key": "e851d8cb4e23eece22d9a2bd2ff28cf07b29594b47ce587ce0597c6e22c3994a",
+      "cache_key": "3abb3037ec0459c85a5d505de0961f84d755f7022cb3acd4cb423e6f585a7e7f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7104,7 +7104,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#Title page"
       ],
       "confidence": 0.9,
-      "cache_key": "0f0d7c6e9cfabc4e1f3e3e84ca1b9de6549f0a5d2f997eb34c981dfda1096a8f",
+      "cache_key": "77b6c79e3292b154ea2b2651d0435d1ba00e82bb35f678615e2b6ff12ff0ba67",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7124,7 +7124,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part I, Chapter II"
       ],
       "confidence": 0.9,
-      "cache_key": "b0a100c125b13d9ad7d49e261d092675c6bfeb0930956aae556380e1cf7b8184",
+      "cache_key": "c2a4f5d676d2056949fe355f14e728053f143e59027441e3130dd4a7e7de6de8",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7143,7 +7143,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of Black Peter"
       ],
       "confidence": 0.9,
-      "cache_key": "89f444b235a036cae293478f87014bf811b9de36105fb97241dc974d4f5b4b82",
+      "cache_key": "60ae34ebcf809f29a1c87035e558cc5b41fc5d7706a7f931073867d7706e14ff",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7162,7 +7162,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#THE ADVENTURE OF THE EMPTY HOUSE"
       ],
       "confidence": 0.9,
-      "cache_key": "786a3f6fd0e328bcd2932c46d6f12f3f0e111cabfb59e94f094d368fd2f8122c",
+      "cache_key": "8c01547fe95eaf0fbbc0d5edce9cf527a5b8a75d2e1934e9e68728e862b857df",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7181,7 +7181,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#THE ADVENTURE OF THE NORWOOD BUILDER"
       ],
       "confidence": 0.9,
-      "cache_key": "54ba1e6562d78f2d41175f8c46d94e6507ca3594e587830bc1f3063d065c693f",
+      "cache_key": "9ac60f064943e7bd07e265d205a30b08354b3778a716d54977dcbe8415976f97",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7200,7 +7200,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#THE ADVENTURE OF THE DANCING MEN"
       ],
       "confidence": 0.9,
-      "cache_key": "5ec6dcddb2c8eb7b48fc322cec48712981ad90990e27fe3ab6afbe423dce210a",
+      "cache_key": "a48c07c1c19f66a327b70a409db1760f94a43258187d5fef428f0e885a24efbb",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7219,7 +7219,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#THE ADVENTURE OF THE SOLITARY CYCLIST"
       ],
       "confidence": 0.9,
-      "cache_key": "31e877c13c667c419d48d7174f32ff20149e6f2f1fe8f91a34bbbaea717dca30",
+      "cache_key": "7445d04e96519e37d3bd1c4257ad35b588676b3b982a099990028e86a4d20d70",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7238,7 +7238,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#THE ADVENTURE OF THE PRIORY SCHOOL"
       ],
       "confidence": 0.9,
-      "cache_key": "f6617731b4b1d0e75cc6f8a82efc8c1db02ad837d92cefa86decced71b923f32",
+      "cache_key": "e79b6437533882b786e0641fce659b1b4473228bed4950139933264922e3776a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7257,7 +7257,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#THE ADVENTURE OF BLACK PETER"
       ],
       "confidence": 0.9,
-      "cache_key": "80e5591e17eb30875d1155dd3ad86a7332a67dd52a938fb6dae192fce91e2812",
+      "cache_key": "3ae6e6542b4c21a80fa2040030c893dd9e2a7fdb3775ed48ea15b97b0265e975",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7276,7 +7276,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#THE ADVENTURE OF CHARLES AUGUSTUS MILVERTON"
       ],
       "confidence": 0.9,
-      "cache_key": "0c20f30bb4259ecbf5efb2eba565421fad5d02279a1b3786d33fdfd2cc144abe",
+      "cache_key": "485bea6d4054bf40017003c768cc2aaf1686688e090d5de9bc0b9ecca7815427",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7295,7 +7295,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#THE ADVENTURE OF THE SIX NAPOLEONS"
       ],
       "confidence": 0.9,
-      "cache_key": "1c12f446a3bb1f429756a360ad729c83a2adf5724b8682688151025f8069bd47",
+      "cache_key": "cd198b22a4748b81e0df4497227b569c3e3a605203209072e58a9a944d954c72",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7314,7 +7314,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#THE ADVENTURE OF THE THREE STUDENTS"
       ],
       "confidence": 0.9,
-      "cache_key": "82ef8c14f486651b6a78c279343a6b263c3c906d222f2c229aaea699a7b547af",
+      "cache_key": "788f40041568749e7d1c3f8e7c3c783c7a3657245b171505238f1ac378049a99",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7333,7 +7333,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#THE ADVENTURE OF THE GOLDEN PINCE-NEZ"
       ],
       "confidence": 0.9,
-      "cache_key": "0dd7d105a8cf44689380dbb7a2205b8f61a7f6beb6ca28d34d2f66077b8d3763",
+      "cache_key": "4fba06b3ffec9ef3e5c61b2c31992e4635c2816f603c8f92dd4e008a996dfd25",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7352,7 +7352,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#THE ADVENTURE OF THE MISSING THREE-QUARTER"
       ],
       "confidence": 0.9,
-      "cache_key": "69a2ccc8daa3219a3dc666b162cc83df3f5214d8dfc6726c16c77d93b7793e1c",
+      "cache_key": "614ed6ede7fc33699214c7bb6f0f1f31c85f60f02e9b547188c741123e84e404",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7371,7 +7371,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#THE ADVENTURE OF THE ABBEY GRANGE"
       ],
       "confidence": 0.9,
-      "cache_key": "74e4a133586020b3180389f9d672bc4b71e9c2681db22688cf4eb4e79f7bfdda",
+      "cache_key": "a5813efd49f2c3c36bfe7a0fc94c7ba0a56b86c2b5d38b8d03c094f1312ddd7b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7390,7 +7390,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#THE ADVENTURE OF THE SECOND STAIN"
       ],
       "confidence": 0.9,
-      "cache_key": "c011424f8785cb1e2edae4bcff2cf49c1b2371c6c51bf3f70d72692d283d93af",
+      "cache_key": "51750255b2adaab0b4bbdb5c36cde9dd1ff0d62dc221b3fc7664fb13648c4344",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7409,7 +7409,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Empty House"
       ],
       "confidence": 0.9,
-      "cache_key": "c05a18c390d6659b2426b3b4c1ee41512329397ee5521b638751caf0576f9678",
+      "cache_key": "e6bdd3d8215b6d2062ec895d70e325a679ffe3f8073149653003e45bb781f6c1",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7428,7 +7428,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Dancing Men"
       ],
       "confidence": 0.9,
-      "cache_key": "9c2e719334f32124410eb892b67d1e476f291d9460849e583005cee4aac48194",
+      "cache_key": "e65c374988a0575b3763d9bfc0156bc02d9a1c5237a976c916b4068917863651",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7447,7 +7447,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Dancing Men"
       ],
       "confidence": 0.9,
-      "cache_key": "5c598361a52d42b85c5ed8f7c1ac07f377cb80d07ce7b665457aedc289e15c16",
+      "cache_key": "b7b250368176ba3332addc0a29d4a5c3c569fa5b20d6bf4d8618db69591ca359",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7466,7 +7466,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Dancing Men"
       ],
       "confidence": 0.9,
-      "cache_key": "8321cab5498ec765f0f4ddfd344675acc991d6dcabae3eb7700d3274565b8701",
+      "cache_key": "5f4a0e73ba67f51edfe0c9a8b1a90c2da6ae94457e71cd72729e6669c1da5262",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7485,7 +7485,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Solitary Cyclist"
       ],
       "confidence": 0.9,
-      "cache_key": "6cca76a7fca4e7f8ced9ec4b7628652c94c0dcfcbfc32dc4f4a456474170a39c",
+      "cache_key": "eba0f029db9b50fdc3fec49b5b424add86ae3b59fa8094406fc82b5b24e12cd0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7504,7 +7504,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Solitary Cyclist"
       ],
       "confidence": 0.9,
-      "cache_key": "00d8a6735ea6bf00aaea03af9faab17ae84974b75d3bfdbf9dfbcb8e9a28cfe9",
+      "cache_key": "2a9dfc9d66a18f02c69896fb743afef23a119527772aa0a5763e4d9dd0ce65bb",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7523,7 +7523,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Priory School"
       ],
       "confidence": 0.9,
-      "cache_key": "4fe65e5ed87ffdb8ceba19224cec64b927a1f226a25483b859d40298cf02698c",
+      "cache_key": "302c8ecaecae3114ee5cced6ef124f0231661f7148b5b916f49c3102dd9f754c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7542,7 +7542,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Priory School"
       ],
       "confidence": 0.9,
-      "cache_key": "ff54399f1fd7bcd419bf33457d8f432fa2ccffbb279f7b5b34cb12ee48cc00bf",
+      "cache_key": "2044d82117081ddf1034fb3fe6fcd12b9b72ac2e25b998dc31cfadad33faf70e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7561,7 +7561,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of Black Peter"
       ],
       "confidence": 0.9,
-      "cache_key": "4f4b6aa49c875094b4979a5b05d8f5620219be4d41b73a5712500d4e72369699",
+      "cache_key": "51d6de841972671d564415d5f35cded6ac9a348e48edab50a2c38705e1a74133",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7580,7 +7580,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of Black Peter"
       ],
       "confidence": 0.9,
-      "cache_key": "7ed11fb843ab1ef057cd471d90b2d6a4c70a5305a7d06db71a733ba6a42da52c",
+      "cache_key": "530495e2fcbf561a289ef771742efb053be8b168484979286144c750d3066263",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7599,7 +7599,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of Charles Augustus Milverton"
       ],
       "confidence": 0.9,
-      "cache_key": "0f79dec5ef65d993f60d4f317cd4ba05b656c35c2d1219b2be1d75ac54866629",
+      "cache_key": "2344a3a4d00c2caa30b3224c9693dcdd5f9b4b4d179471aacabd4eca62d31c3c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7618,7 +7618,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Six Napoleons"
       ],
       "confidence": 0.9,
-      "cache_key": "c35d82e40aae81f76f008ff3abd84af6a810a10c0f497d4cfdcadeff6cf1de4f",
+      "cache_key": "99c3f2fcf6f4887b5b52d60bddda3d8ec2b9ad1f7a889bba14e1bf1d38e84060",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7637,7 +7637,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Golden Pince-Nez"
       ],
       "confidence": 0.9,
-      "cache_key": "15ad2fed5b6010b0b8102202f46806f58e64fcc248fcb0a94d2036aae7a8c282",
+      "cache_key": "a0cd5cbfb568439301a1d1392efdc20aa65d2ee71d13f95cbf6b8520e5d7b314",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7656,7 +7656,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Golden Pince-Nez"
       ],
       "confidence": 0.9,
-      "cache_key": "02e17d7e6fdf41bf20b44ed0cb385b1fd55d5a6f5a82780f169a6f0306632977",
+      "cache_key": "974132931dc2ce544847ae50069c59e7c9102d0a59a2dd7cfd54ecac682953fe",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7675,7 +7675,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Missing Three-Quarter"
       ],
       "confidence": 0.9,
-      "cache_key": "e53a1be784c79000410e3d49e174e0da7a16dac2d883641926f32d5d56a08813",
+      "cache_key": "40711059d9a4a92d664dbb96b204b83388f1bf2ef89fb5d3c9a9c04f094d8a21",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7694,7 +7694,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Missing Three-Quarter"
       ],
       "confidence": 0.9,
-      "cache_key": "82ff4fbc79638a9626df2408ef40a2cc4fef4df2b0363066f485c850ff8f765a",
+      "cache_key": "bbe0e959c2d3b47668fdad9658301f585a2f41e9115119cc9e8e2467efa727bc",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7713,7 +7713,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Abbey Grange"
       ],
       "confidence": 0.9,
-      "cache_key": "f8ea74529ab22d395a7b3ffb443f9b7bb483aad537a7e4238d04c15eea102ef9",
+      "cache_key": "7bb120c116baea3f1dafed3daa95634837207da5a94d702f063477fad577aa4c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7732,7 +7732,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Abbey Grange"
       ],
       "confidence": 0.9,
-      "cache_key": "4511bdd701166cf77c84c75b53ce6d70bebb762f0c554c25c85f4e9d1ff2ed62",
+      "cache_key": "94ceb8cf531770ea78a60bdcf85787c542c625cc98d6f12444eb299f7a3f4ed2",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7751,7 +7751,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Second Stain"
       ],
       "confidence": 0.9,
-      "cache_key": "4e323787934da6d389d9870d7d4030ac2e362a98d6d293fc06c0dea4c1a8356a",
+      "cache_key": "94f3c37e8579bee711e037b2603fe3ed86866b2ce89a4ae17297e5d7c591a16a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7770,7 +7770,7 @@
         "corpus/sherlock-holmes/the-return-of-sherlock-holmes/text.txt#The Adventure of the Second Stain"
       ],
       "confidence": 0.9,
-      "cache_key": "f773a80483b7733281e443b2f7670441edbc6b6c44c12343d3dea6452a9565a3",
+      "cache_key": "1d0d86f25b75783dc1783eb5a02b95fc8c83ab5222f69d32c8b44952185193ab",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7789,7 +7789,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Title / Contents"
       ],
       "confidence": 0.9,
-      "cache_key": "ebf3e4d371c855fe943a74ce13189734d1b673cb22aa3d2ac6f374db56d05df9",
+      "cache_key": "b8809100bad7c09bdf2f916fe4384d2e31b5a33821aa8db7cd25481f10ba7788",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7808,7 +7808,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter II"
       ],
       "confidence": 0.9,
-      "cache_key": "43957b1608fd75c3801cc47eea529863c08f6893be7053720428e4ce412a6c57",
+      "cache_key": "ae95dbf78597ebd60bc8ebc09c206a5aa6717192108edd9bf86f5abf7165831c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7827,7 +7827,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter IV"
       ],
       "confidence": 0.9,
-      "cache_key": "84bbbd55c87de88874edac206e3dbc63295f2407e9194d04614cfa3946a986bb",
+      "cache_key": "f56d69fc88127ba9f2fa5bbf52d2146db97dffb08568ff8f35f1bba2c4129d26",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7846,7 +7846,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter IV"
       ],
       "confidence": 0.9,
-      "cache_key": "162fd20709db2bf59a77fd12f115a455f72f343d258a6f711b9fc4e1c16f4399",
+      "cache_key": "1fd3de70d97f2d152ee6086177428236d4036c93935aac4ccec3f7f1cd15cfdb",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7865,7 +7865,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter IV"
       ],
       "confidence": 0.9,
-      "cache_key": "74b37ee15b6eeab749f3c9f1d141325cb9cae2194e5301dc555933b8730e2706",
+      "cache_key": "a8b80e99d546e3325e68ec22d1368942bf9a423ddd15d0b67d2f8f4d0062a8d6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7884,7 +7884,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter VI"
       ],
       "confidence": 0.9,
-      "cache_key": "56b7d9d5ed0b067dcc31d231e1394534390bad86313503fc884b0b1f7bd94126",
+      "cache_key": "4b01bb27a1b8e8faa1f4589d7e5935bb0b78dc11606395de072d911850782c0c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7903,7 +7903,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter X"
       ],
       "confidence": 0.9,
-      "cache_key": "096b57d53b920c56c3f53d56709c78afffc8da3f94e9c93df3c0f30e3ebece53",
+      "cache_key": "d498e238791d49587a502e52467bf25fb81218496d6b12ca17f35898f0207bce",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7922,7 +7922,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter III / Chapter XII"
       ],
       "confidence": 0.9,
-      "cache_key": "ed422874e1d5fddbaa1922e556903ffb0d5afdc82f23ed37a61cbfee688b2306",
+      "cache_key": "f5c084013394fc00dfef4ce6379d1e329332cc410cfee56df4c1ca91d4f558fa",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7941,7 +7941,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter III / Chapter XII"
       ],
       "confidence": 0.9,
-      "cache_key": "c145e843c8817c4bde5aa1f827f891192b484e47a0c8d335d107e70e2d73de38",
+      "cache_key": "8787b567cd3d0fa114d09153cb57af2f384e4118a8f314a918567e581e37781d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7960,7 +7960,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter III / Chapter XII"
       ],
       "confidence": 0.9,
-      "cache_key": "2cc55f0f3ceaba13b431e77115c2dab3ab00986da62a89ad8ddddb0c546d474b",
+      "cache_key": "f50bcaf5c325abb1c0ed38264da1b8acd860ddde69e2ead36e81a7cbb93c0b29",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7979,7 +7979,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter VI"
       ],
       "confidence": 0.9,
-      "cache_key": "de3953f86abc58996a65a1a7afdb404dae23401e51db4d1a5bbca90ecdc6d441",
+      "cache_key": "173bfd26198c28016e9b290e87e48d4588a0d3defbec88930bfed652ede8e83b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -7998,7 +7998,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter VIII"
       ],
       "confidence": 0.9,
-      "cache_key": "c1bccb78309cf249028960927d2e84b637b2deaabc6869ba72067b56e204021d",
+      "cache_key": "28baab759261557cc9c7c45c6637ad46b9b175dea91819253c85b22482254bc3",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8017,7 +8017,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter II / Chapter XII"
       ],
       "confidence": 0.9,
-      "cache_key": "82f423dc5749a7ff942d7fcb79fa6a3216b58cd654cb8d5f309fc77459a18d8a",
+      "cache_key": "c5edf7f3783a1a8c98f7f4e77e19ab531b7f4e859bd7b06ccb857ebfa5a18050",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8036,7 +8036,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter VIII"
       ],
       "confidence": 0.9,
-      "cache_key": "0c20ccc3c6d82a40772f1b9fdfa9994b9bf7c03bc86bfd66edc313cc01d32804",
+      "cache_key": "49e7fe1250522ef79263e3f0316a2d336b3721c9a0c32995752f21d49d08986e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8055,7 +8055,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter II / Chapter VII"
       ],
       "confidence": 0.9,
-      "cache_key": "8fc23065ad26c35b176728380c8d5515c33e184c87c7d7b33e32345001213a4b",
+      "cache_key": "a5620aa68164a2a39b85a5810e207b4270dfa15b79dac8e644ca3da89871586c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8074,7 +8074,7 @@
         "corpus/sherlock-holmes/the-sign-of-the-four/text.txt#Chapter XII"
       ],
       "confidence": 0.9,
-      "cache_key": "b169131582c09ca660d1bd94ce9dcbcfa1485c2348fe13037a93a9c177ed409e",
+      "cache_key": "7f677de08337383f9970f0593e2a64b04d23c8d8c07ffd427275bd6fbcf21c14",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8093,7 +8093,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Title / CONTENTS"
       ],
       "confidence": 0.9,
-      "cache_key": "a974a1eca7c3a60bd205e7e47a61e013ab3e0e1b611863f0a05306762c357a07",
+      "cache_key": "8e262f6b2b3e078f23953e1862f19921c83b6f81f7bbd4b1b911c30b79b157c9",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8112,7 +8112,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part I, Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "61e8e0cb871a4ebe54d2e303b8d3a31f44543b1651e297ceb61edcc22c18a6e6",
+      "cache_key": "3f8547e659f2288a1fb3f502994d4d8234b088b505652e7cdddba9399fde52b6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8131,7 +8131,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part I, Chapter III"
       ],
       "confidence": 0.9,
-      "cache_key": "933cdfacc2c4a570d83aa3719584697f94e09e988b416c3ea2ae00c5757623a9",
+      "cache_key": "3f8557ae44ed06af5a8c90fac2a52c18b9f58454203bd2e0c6058f5aa3bc359c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8150,7 +8150,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part II, Chapter VI; Part II, Chapter VII"
       ],
       "confidence": 0.9,
-      "cache_key": "48fafb7f3d526b811a57e47b3b208b2de092b8c9468a4f19737ead1b3097f261",
+      "cache_key": "6895d72bd90a8e5038ca9b876021ec7886eb44c409458271499ad7e11340804c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8169,7 +8169,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part II, Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "ba8d8622254b57a6794dfae451fc58dc4efd18be3133151c9cc159b815914297",
+      "cache_key": "6ec68dd528635c6d05e0bbd98d26454b96d5b3aa4b7645052c1c1c6278f7bd17",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8188,7 +8188,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part II, Chapter II; Part I, Chapter VII"
       ],
       "confidence": 0.9,
-      "cache_key": "05127ba60074af92d9258285109128ca5edeff330414f15fa0f30d2793e4aba9",
+      "cache_key": "089b4e192ee33fb797d8bd343bc2e8d8974570d52f02b462635bca654fc0c86c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8207,7 +8207,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part I, Chapter III"
       ],
       "confidence": 0.9,
-      "cache_key": "b5803325d6de5770839cc7aa762dc3f875bfceda114547af44557800e29a99ac",
+      "cache_key": "0091ed878b7872e0ef6375df09ce4ca1ce062db800e276ffe7c4a6cc736f3404",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8226,7 +8226,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part I, Chapter III; Epilogue"
       ],
       "confidence": 0.9,
-      "cache_key": "42d8175d972860240b749a6efc382ab1ca62c6694cf03845b72bc4e5aaf35e78",
+      "cache_key": "e6f85f7129de4ba785e5b71eb30918407b04aac15f9cfe305ade5c928eb52cd6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8245,7 +8245,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part II, Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "424d54b30ccd3c9d1aeafc6f5665e23fa330962f10c5b7120a809c019a63a757",
+      "cache_key": "23f3f54a4f1c3fbe65504acc9e9e80b3052a9a5b911a7b9615be803f366397eb",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8264,7 +8264,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part I, Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "ee6d4e10571f8397b787f795d5b9351c2e35b203b38c621fbe427ad204b779f0",
+      "cache_key": "66f51486e1ed3077c5469cee439722505957c46f38ef580c4242591231fe4674",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8283,7 +8283,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part I, Chapter II"
       ],
       "confidence": 0.9,
-      "cache_key": "f62519a9689638a87ef6e4e68f3ed9e94bf11bff6b5bb0507559dda855562ad8",
+      "cache_key": "05906758dc4d917c16275d16d28f055a42b103f0a7ddf915090e7f704541d743",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8302,7 +8302,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part I, Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "aab487205e16a6a0681357bc1e275164c3e093f7b8287c400f23fac62fb2f3f4",
+      "cache_key": "9de809cdf2340402e866a364c0302ba0c87b9cc725871b16ceb444361d778f04",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8321,7 +8321,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part II, Chapter III"
       ],
       "confidence": 0.9,
-      "cache_key": "8d38d8498c6459baa954caf155235ac31d6721c4c3294ac90f8dfc2e38f6cc50",
+      "cache_key": "9a42328c44163d273a4617c64d03c11d7bb2bee8cdb93cd9467db3e77c0da6fd",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8340,7 +8340,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part II, Chapter III"
       ],
       "confidence": 0.9,
-      "cache_key": "562caa7003fdfdd48dc1ab717f13682d5c319c0fc5e566a124be9535a43996ce",
+      "cache_key": "51313280fa17309e66a816a926a74065bae543b15f5a4b4b514846bcc1e66994",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -8359,7 +8359,7 @@
         "corpus/sherlock-holmes/the-valley-of-fear/text.txt#Part II, Chapter I"
       ],
       "confidence": 0.9,
-      "cache_key": "8c23a7510b1ab91e3ab5e1f9efcce34000294e1cf7b4ef886fb6dd7db1b75ba6",
+      "cache_key": "3a3bd3a4a0cf47755bb875e2074d0771cfcfc4c7667a0c6a5c984b147208fc60",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
