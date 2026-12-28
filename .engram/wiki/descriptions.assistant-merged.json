@@ -14,7 +14,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#work"
       ],
       "confidence": 0.9,
-      "cache_key": "8755f6e7c44d64e8c452ee73a842b755d3a7fc7ce933bbd8cf73e10610f6e989",
+      "cache_key": "392b936504050ccf5d9d9fa41a3c9f43d7a1c384ac8a027d23202e1f7a142899",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -33,7 +33,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#work"
       ],
       "confidence": 0.9,
-      "cache_key": "418c1d218a39e391ae04d3cafd30c4b847bdca2e18ddac6078a1b57ec1c97997",
+      "cache_key": "f2cda8c20a2d6b4815d2b117b076ebec8464e1ee5626ea89ad7abe78c820c8a1",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -52,7 +52,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#work"
       ],
       "confidence": 0.9,
-      "cache_key": "b86b9ac1d0c08513316ae039c4a65fc87b175cee0c9328a037368431bb7575bb",
+      "cache_key": "766cee0e33ae0c33f10851ca6b2faff7583196f51016e70d30f992c7717615a8",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -71,7 +71,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#story"
       ],
       "confidence": 0.9,
-      "cache_key": "33363492b7b6f4330a3ec76f8f32bea66c2b8ca8bbc30d68e7ebe0a73cdb6c54",
+      "cache_key": "138169baddb936eb16d8bad8d2dfe449bff3d04f160473f700588ec664ad904d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -90,7 +90,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#story"
       ],
       "confidence": 0.9,
-      "cache_key": "38ce79aab34905fdda2d68fe6c588dfa6d525ddfebf7cf83eab246b7a4f92f9f",
+      "cache_key": "638244f0f1494dc8aa1c81b9de57095c7b3672645fb1e4f7e8b53b707352401a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -109,7 +109,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#story"
       ],
       "confidence": 0.9,
-      "cache_key": "633648fa8d2fa98e4ab7b76ff2ea955ff92a84b68eaef953e2ccb945585b0746",
+      "cache_key": "dbd09bd3185606e4f0c6cf02fa4c6ee8566936b12b6b18695070787035d17920",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -128,7 +128,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#story"
       ],
       "confidence": 0.9,
-      "cache_key": "e2b7971e6b2f404882861cb927bf2b595271f11cec5f32bc93914fcce6d86f8e",
+      "cache_key": "821d41a50539ea2bd6a0e459f21f68a7c820107c4c21f2be8e64cc63a1011e52",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -147,7 +147,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#story"
       ],
       "confidence": 0.9,
-      "cache_key": "e020547e9e74f39e2cf6f766fcd1134e936636b04b4b406d770f17b0439d2163",
+      "cache_key": "ab1be5a9cffe146967e74c8d6cd4f8e9898e6d02e94e9db98ec525225e6f129c",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -166,7 +166,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "084d8fd7b40acd0bd668bf549e67a6a49dfda613ba524735b0637710d1d63ee0",
+      "cache_key": "47fcf48c7aff4ed9372f38e85f7283eca72e1b67ab111deaf0908a607a7c2b9e",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -185,7 +185,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#a-scandal-in-bohemia"
       ],
       "confidence": 0.9,
-      "cache_key": "08614b28135f76f234a7c6a8935959fbb28a12bccf19a45101eba800ad48f99e",
+      "cache_key": "3afbf00274082b51d94ce3ca6585aff09d1363637bea3ea28f23392ff7e14660",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -204,7 +204,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#the-arrest-of-arsene-lupin"
       ],
       "confidence": 0.9,
-      "cache_key": "3bfdb21488d552a29297c0c542f84584222aa637fe9ad636cd10e22772b11e78",
+      "cache_key": "37c8aaf00b761a1d1a6b16cb7ec14c3c8ed5317b39375b2465f2ad2ad3a28f3f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -223,7 +223,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#the-queen's-necklace"
       ],
       "confidence": 0.9,
-      "cache_key": "33e1f17779752850a8254c0de54a43003ff50cb34f6d8b2d1dbbfccbb993c966",
+      "cache_key": "2be24150100045606258d2780ab6051760f148e4f316d470d62e63a99c29300d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -242,7 +242,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "cbc8ed3cf8f9e3c4e1fe742bcfcb03f5179f89f30a0d4e35d9d3be858b63a336",
+      "cache_key": "e154dbcc11ea23724937a5ff69058002da819829ebd65c180240d6253b7d9403",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -261,7 +261,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "52372643325c2823a61c5e72ba00fbb0855a916e85c9eac73913f8de0b099e74",
+      "cache_key": "702a8695f38ccbfea6394bf34a1935ef3d9db7ef1dfcb9edab9a98c41dd47700",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -280,7 +280,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "dacce61049d169765fbb0ec5f3d3dcbbd1514089983c6dcd81e0e168fe041a23",
+      "cache_key": "6b04475b95f390fd929ca1b05e0161d3be65a29d3f69904b850b17f0ad870a7d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -299,7 +299,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-2"
       ],
       "confidence": 0.9,
-      "cache_key": "f5c0ea8641c2b974bd087949641adaa2b5ba5ed8e7ee8de28fdba1152b9965d8",
+      "cache_key": "c3a0cea69c5cad6369869489f79f4cf8494ad2b84713b3c924edac39ee21e53a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -318,7 +318,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "8d000a002539293101af04d75586ef9b0723f23388aa2d79e6b016e4f01efcda",
+      "cache_key": "3967cd0bec1a3a6c9c3df3ffff97caa5bda5dcf981fb2374728b8801f100f360",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -337,7 +337,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "c682407f55a2fcbc8a604c9e371ab9202f54447db71e8ae9cd8a95a7c16d655a",
+      "cache_key": "77ddcd6e3d601727b7968f7b2523dab7873ec000eff19d1adc4d5913516061ff",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -356,7 +356,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#a-scandal-in-bohemia"
       ],
       "confidence": 0.9,
-      "cache_key": "8a652c660b79c25d82980bbd3890307ce9a955ab089c814e5c58b05a95c90ac8",
+      "cache_key": "0f259f767ebf8eea53ae937e6b5c06ef3f84d5df01f9fc7955132d8d94300e09",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -375,7 +375,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#a-scandal-in-bohemia"
       ],
       "confidence": 0.9,
-      "cache_key": "af0ea6595a1cccd6ba57408555d0a63d83ad6cb82039b3e2410962e744ebe8af",
+      "cache_key": "c22691b098d2570169ac30a8fcf9ca22375bb8510906980e066563cdb1958db9",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -394,7 +394,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#the-red-headed-league"
       ],
       "confidence": 0.9,
-      "cache_key": "2f160400f46ab017f088ea65d93fa877edd189c9f3a1cc70258172d6e1b6a8e3",
+      "cache_key": "9e6e349eb2ca584a6c1b738a6226de5d246cafdc991b914d497e160b7058b04b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -413,7 +413,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#the-red-headed-league"
       ],
       "confidence": 0.9,
-      "cache_key": "2039f2b602a957f75078271d5d5cac90c5a384a4a757381c6ac8bb83730ec3de",
+      "cache_key": "20c4b1d94e40257ab4e9840d5512dd1f24f3c1dd85b1f8552fe0e328b9187a3f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -432,7 +432,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#collection"
       ],
       "confidence": 0.9,
-      "cache_key": "1cfef2992402cc14b5f90b196a924d414ebb85b9522c9f7706ea71aeb4a75110",
+      "cache_key": "513202dbd4e9535704a7b5384581aa7b469e751b328fdb12e96da102c8177ed6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -451,7 +451,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#the-arrest-of-arsene-lupin"
       ],
       "confidence": 0.9,
-      "cache_key": "57bd5d9a8512e791d2c73dc5f89025e25947fee71feed190a214f9ce0ddd6dab",
+      "cache_key": "a64c9d744bbc96c08ac4f3c1421c8220d1050b2f91734cbe30480c36364c2c63",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -470,7 +470,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#sherlock-holmes-arrives-too-late"
       ],
       "confidence": 0.9,
-      "cache_key": "44bcdd2f19961dd9d8f75858b9244633166035152f1a14a819cbc3251674f3a5",
+      "cache_key": "c23e068728ef13b21e77fc34427ba7b03d4a66efc0ebe359090d32c1a272bbe3",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -489,7 +489,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#case-evidence"
       ],
       "confidence": 0.9,
-      "cache_key": "bd83443d0ef352ad65a33d9af83ec56da64130c7fd60d7832f46ee31ab2f60e3",
+      "cache_key": "c74e0e10a664ba6ab60b07c2efce8592277dac9bac6e2666509aa98a13d233b1",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -508,7 +508,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#the-red-headed-league"
       ],
       "confidence": 0.9,
-      "cache_key": "82c02892436a64eff4af730f1dd399c776de69a588b2adf5d44cc95cc5649c4b",
+      "cache_key": "cef70b316845e9f4864cf3db864d9e13af01e2838a18bd99856f69f3334f82e0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -527,7 +527,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/metadata.json#metadata"
       ],
       "confidence": 0.9,
-      "cache_key": "cb43e8ef6f6abc0b87e81b2df57488dab53052af07149dbcd77115b78451db9e",
+      "cache_key": "b1a51a69c2ecd92fc1349e41f4909f04d5655bae1ef0a79f747302263b5b5923",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -546,7 +546,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/metadata.json#metadata"
       ],
       "confidence": 0.9,
-      "cache_key": "195fe0dea3870d7c80b1bb0db03cb77596e3e87b59ebd00c05cde2f33ba974e7",
+      "cache_key": "71c46758bb0b2d6227ee12fcd6b222253108bfcf5a76e4ee40742f974f5a33d7",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -565,7 +565,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "4afcd721a05231bda9e9aa5a26dd66fa430485c6a7627100648a9f92f8025fd0",
+      "cache_key": "6677545b21019e02cea13af8dd44e334153ba3ca143a51eb586f74a0d6a40e04",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -584,7 +584,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-2"
       ],
       "confidence": 0.9,
-      "cache_key": "f1aab4b56d07e391c63656f387603f9cc42302ac04162206ef019fdc5fc142d1",
+      "cache_key": "99fb076eb51f85db760b5450e085519585de709c82a3634a98ff6306ec0c8f79",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -603,7 +603,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#laboratory-scene"
       ],
       "confidence": 0.9,
-      "cache_key": "ac94aece923f906f56e1bf13d497a6548da95c6800369175a11f2a6327bed673",
+      "cache_key": "ddab71c30289924f277a52f590aac1b2c9f974897490db45892b7d59745dfeab",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -622,7 +622,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#a-scandal-in-bohemia"
       ],
       "confidence": 0.9,
-      "cache_key": "029b1a5c125947c8736e312ec03046b55345a7e1411ef55f8598de7fbd7871cd",
+      "cache_key": "1d1dcbf87067895dd76d70c0728d36a33908d495b06d704603b2806cebf1bee9",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -641,7 +641,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#the-red-headed-league"
       ],
       "confidence": 0.9,
-      "cache_key": "4b14a0f1de2e16ecd585f7e80e45aa7095960ffc925bd3ae3ddc140d57d128f0",
+      "cache_key": "bd5be25f859dec1ef7f2c921d1363e1431c5b78888bb1a0de0a02813f2a7bc69",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -660,7 +660,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#the-arrest-of-arsene-lupin"
       ],
       "confidence": 0.9,
-      "cache_key": "4ad2edd75bb4fc3001fad1a463abb5a1afe26cd6765e815e175e9107a03abf42",
+      "cache_key": "969f1228067e725ed54e397a708d9a559ad93a46c2ef44e383b4f5676c3b5c5a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -679,7 +679,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#the-arrest-of-arsene-lupin"
       ],
       "confidence": 0.9,
-      "cache_key": "622e2d51acd16ddd4623d3d8d6ba43d57262b619862cc9e12d282180f9a39cb4",
+      "cache_key": "d35770a7f1e3c9faddb85971e20cc40a4e455010c185cf094bd1d9da2d6ab88b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -698,7 +698,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "3bb7e4ec3d22c3a26b391962f0d58ddf96b7664967c1a6c2fbacd393381e0745",
+      "cache_key": "02902f9cbff5a45ef5ef1c735e4fc468cde1791e115c7c2ea508ad93055a5c5a",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -717,7 +717,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "091010b666552be82044ee4a3cb6e4b2828c442051bdd44cc04da6d46623cf27",
+      "cache_key": "b0662b95042876a43458b026917d0dd0370a6d35d4910148623bb04d0b859d13",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -736,7 +736,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-1"
       ],
       "confidence": 0.9,
-      "cache_key": "3c0e691a7cf130ff0159f891fecfe7e770c24dd86eaff0c591fc2b22cb6ee597",
+      "cache_key": "d335b20a07d66d702b8630a735b9469d1b7ee88074282e74ab71ff8066b7d324",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -755,7 +755,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-2"
       ],
       "confidence": 0.9,
-      "cache_key": "66d76b56a2ab14531d113e767a0cab882ff3d708a330bcb760c8b7492650a408",
+      "cache_key": "4b501eb684dcbb6edfbf34280a0109bf8f7fca930354f3dcc9705a4ebb360eea",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -774,7 +774,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#part-2"
       ],
       "confidence": 0.9,
-      "cache_key": "54271428e900ef06819abae8290124721620e0cf8014f843fe97dcd02a0ce3e6",
+      "cache_key": "251b34154904034d57a09682c2e4ccb48a5083be0f14486414e7cc04577382aa",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -793,7 +793,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#a-scandal-in-bohemia"
       ],
       "confidence": 0.9,
-      "cache_key": "1441d5dba453799078e2d23524d6fceebb24ec9b417bdf5d999646a6e68b1216",
+      "cache_key": "37a8573aa3a0136d59997a6c0f4498be72d52c9f7f4d282e6695f9cc690d8774",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -812,7 +812,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#a-scandal-in-bohemia"
       ],
       "confidence": 0.9,
-      "cache_key": "5389f18f6cf19e1336553709b78ab8568de58d4ec192b671148b439efb7d5d0f",
+      "cache_key": "dde3b90dc73ca262b5d6e89e54fb389c231690d318c929153e6a5c70327b1d25",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -831,7 +831,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#the-red-headed-league"
       ],
       "confidence": 0.9,
-      "cache_key": "e6bb15edb8df8b0a1961a231a8771e3eb5f83f46b66a16ec5d0cae50975ea2f4",
+      "cache_key": "fcd50194e04de65208e86605a9802c23d18b3b152cd25a4ffc8a5db04bf2ac8f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -850,7 +850,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#the-red-headed-league"
       ],
       "confidence": 0.9,
-      "cache_key": "d3b5bb5c9cb4a10a5de9efbf80965ba8efc4563830c6b5b314f2342c186216d3",
+      "cache_key": "b3ee6015bc1959cfea69fa7416e60992120f2b12ecbd4decea68bed93b7a4801",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -869,7 +869,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#the-red-headed-league"
       ],
       "confidence": 0.9,
-      "cache_key": "569d2a9033f9531e73343bdb46a47ef9af815dae054448e2fa3d45e5177430b5",
+      "cache_key": "1601895fd158373ed5119011058b882cf4a29f464c4b05871c97ed188534c94b",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -888,7 +888,7 @@
         "corpus/sherlock-holmes/the-hound-of-the-baskervilles/text.txt#work"
       ],
       "confidence": 0.9,
-      "cache_key": "49db428c4b57832a57684b702f2e497aa3f42ab2ea7f4a3b1b92b174639a6f44",
+      "cache_key": "e97a89061105a032122c68b3acfa80d1ec3465f91f344a366d3a119a6cb83e1d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -907,7 +907,7 @@
         "corpus/father-brown/the-innocence-of-father-brown/text.txt#work"
       ],
       "confidence": 0.9,
-      "cache_key": "27d294afc1edc17a875868e94f89779e40b8ae01b934b1536ec01b8fd1f8966b",
+      "cache_key": "a00a5c240e70d0b5391a52e949ede08daeaf66b4dc6f6e2ce84d516543a458c0",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -926,7 +926,7 @@
         "corpus/father-brown/the-innocence-of-father-brown/text.txt#the-blue-cross"
       ],
       "confidence": 0.9,
-      "cache_key": "48960fdd3d401b3ada4022a66c26ce1f09750e0b73ef964be4b2123def922626",
+      "cache_key": "af7b645181af1e90d3cf58c72f8462a0a4fc4c60303180fbc4ce31b1542a3a96",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -945,7 +945,7 @@
         "corpus/dr-thorndyke/the-red-thumb-mark/text.txt#work"
       ],
       "confidence": 0.9,
-      "cache_key": "f92d902617f9c66ee33820b404c0e3622e595eebb1a6efae438865fa1578e9dc",
+      "cache_key": "82bdd76f83e23fc6cd75cd915453c9c298d7919e66100b65851fef93d9653485",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -964,7 +964,7 @@
         "corpus/dr-thorndyke/the-red-thumb-mark/text.txt#case"
       ],
       "confidence": 0.9,
-      "cache_key": "63e73b274e9d48d33f2f27382d8152f83e76f316ce073d9cbd741308f6c38d54",
+      "cache_key": "f93644e23d04cde61f6368c1b42c9c66ca67c12364fc3ae54ed02edbbedabd07",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -983,7 +983,7 @@
         "corpus/raffles/the-amateur-cracksman/text.txt#work"
       ],
       "confidence": 0.9,
-      "cache_key": "5a9683905a8ea308ca5fb8c8b7bfb59a312b7f0d921f6b87faa5d9bde275b4fb",
+      "cache_key": "57fc9b4a13b488143f729ac69bbde5376d52b27cf0c0b079d9a79d5718c27ca6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1002,7 +1002,7 @@
         "corpus/raffles/the-amateur-cracksman/text.txt#the-ides-of-march"
       ],
       "confidence": 0.9,
-      "cache_key": "f13b7d626dd2c0bcd4a2011c68fd42c9b3763d311224878eebd3070f19a341ed",
+      "cache_key": "fe109873a9df468ad478a2fe12a036b7ed5e93c7ee6aadd8bf5024a33991bf29",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1021,7 +1021,7 @@
         "corpus/father-brown/the-innocence-of-father-brown/metadata.json#metadata"
       ],
       "confidence": 0.9,
-      "cache_key": "b8af125b398494e54f1669aca22517d54e8107315cb9ddcc700fba45061d9556",
+      "cache_key": "64e6d8eb4398ab27982111fe3430f9f4e951839ea946afd14d05e091fa57e42d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1040,7 +1040,7 @@
         "corpus/dr-thorndyke/the-red-thumb-mark/metadata.json#metadata"
       ],
       "confidence": 0.9,
-      "cache_key": "c88b0e849c58ff98ebb0b0c7c7a5fc335beb338c3fd1434d0557ea87b5731c6b",
+      "cache_key": "3448fb0e0869c5bd03cac04c42e3ee52d72344fc15272c65316f4e131f10aa4d",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1059,7 +1059,7 @@
         "corpus/raffles/the-amateur-cracksman/metadata.json#metadata"
       ],
       "confidence": 0.9,
-      "cache_key": "c4dbd1cd1a3b7dba0d5e3ca897b6dd6cec7271e57873bf94ce8bd22205794530",
+      "cache_key": "bc299b9710b3d49e4a2d90db4b9b1ad9632ae69fd7f7f33654122afe8e5b03d6",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1078,7 +1078,7 @@
         "corpus/sherlock-holmes/the-hound-of-the-baskervilles/text.txt#case"
       ],
       "confidence": 0.9,
-      "cache_key": "86f3944bb9bbbed9b3a02eb7769314b62f72777f17a837751d4370c0dda4dcba",
+      "cache_key": "a88c5da46b90905d8a5d38496bc74da8eb91ed392fbaf6f404f8718cf3bd094f",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1097,7 +1097,7 @@
         "corpus/sherlock-holmes/the-hound-of-the-baskervilles/text.txt#case"
       ],
       "confidence": 0.9,
-      "cache_key": "32270a9486d04de451e20eef64322d5ed053790496b5297144ab8af935127ada",
+      "cache_key": "0aca605d9d92095a7925e41b1e6543e24d034db6a9f5b83afc5685dd582bce97",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1116,7 +1116,7 @@
         "corpus/father-brown/the-innocence-of-father-brown/text.txt#the-blue-cross"
       ],
       "confidence": 0.9,
-      "cache_key": "5a6f46d1e10c69a0de3e974863207c735ed863a83507a208c5353638b86249d0",
+      "cache_key": "e5c2380e59f456ffa1a5f7df4f74bc09304f0c94c3b82c8d7f58a6d0c82990e7",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1135,7 +1135,7 @@
         "corpus/father-brown/the-innocence-of-father-brown/text.txt#the-blue-cross"
       ],
       "confidence": 0.9,
-      "cache_key": "ecfaa98aa3387d48da3929fa5ff9608bd7a55f225a9a57bb3345f110a80217d5",
+      "cache_key": "db81ad503dcc2cb7338196ecf0656a4f89348ce23afec0a500be65e5e7121c45",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1154,7 +1154,7 @@
         "corpus/dr-thorndyke/the-red-thumb-mark/text.txt#case"
       ],
       "confidence": 0.9,
-      "cache_key": "1e76d23b5119e04bdb734bb1c04865faba5141c602196be3082b504462c2de5d",
+      "cache_key": "fa3dd02477a1ce2d0a7111c7ff4d75fef4d7c2bd1c0726ff0d70460f79770f79",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1173,7 +1173,7 @@
         "corpus/raffles/the-amateur-cracksman/text.txt#the-ides-of-march"
       ],
       "confidence": 0.9,
-      "cache_key": "4b59911cfbb5fcc8d66c1254c9dd59b8a26dfca9fa4227e297226e1a4115898d",
+      "cache_key": "c629c6f3be48142931f9bda69d22f30f3646042c9a85ccf9054c967ec471d674",
       "generator": {
         "mode": "assistant",
         "provider": "pack-curated",
@@ -1192,7 +1192,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#scene_lauriston_gardens"
       ],
       "confidence": 0.85,
-      "cache_key": "a19d97dd301c028d1c73f07a61952f55134e1c6655fdaa2d288bbbf07c73348e",
+      "cache_key": "072eaefb2a27ef138a29bc9ed196db278d9793ce47841555d8f3d9225b6433d4",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1211,7 +1211,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#location_briony_lodge"
       ],
       "confidence": 0.85,
-      "cache_key": "cd4e8ab23d3e700b195e1179ac7f03336583b7033682790053953158b53df6d7",
+      "cache_key": "0f4fe0e17057eb2105e426e1eb1fef0e9b2b9c1b0d15722117ca7edeb26f7e55",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1230,7 +1230,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#location_la_provence"
       ],
       "confidence": 0.82,
-      "cache_key": "1800814d27215c1dda4a679ec8bf09516c5590f57fd91ead359aa106f026b905",
+      "cache_key": "198592b6890148932f1e6e77df79d0c03917c879d8387b706d74be9839dc2a39",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1249,7 +1249,7 @@
         "corpus/sherlock-holmes/the-hound-of-the-baskervilles/text.txt#location_baskerville_hall"
       ],
       "confidence": 0.8,
-      "cache_key": "77584aa508c2b490ae844cf455f6cb6c40c5c1e0c9bc07a25bf4949601d39443",
+      "cache_key": "7072f8c8f6977dbe4590f84249847c411621cf123ba875344b7166e471973576",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1268,7 +1268,7 @@
         "corpus/sherlock-holmes/the-hound-of-the-baskervilles/text.txt#location_grimpen_mire"
       ],
       "confidence": 0.85,
-      "cache_key": "ca35caa9c27aaff078acf7b7bef1aa01e735fa659ebef4c95221e55efcfefb1b",
+      "cache_key": "27c80e154bfa58e74ca7d294df9a49318489772148fedc291aa8f9540e22a4f8",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1287,7 +1287,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#location_city_suburban_bank"
       ],
       "confidence": 0.82,
-      "cache_key": "1f3d2a83401f4b6d14480a5b7a10de2989ee7e5f234f3908eb92cb5d563b1955",
+      "cache_key": "fb7b0600253165b7deeec23a80e6a414583499f5536d58a07c1be18d00a43892",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1306,7 +1306,7 @@
         "corpus/raffles/the-amateur-cracksman/text.txt#location_albany"
       ],
       "confidence": 0.78,
-      "cache_key": "675d2c2912b63f6eed1a021c2842e4a7d682e990a36e1677af714ff132c42e09",
+      "cache_key": "cab4f14164e74cf7ce83f05ca41ece4524436b46ef2e28ab12375919b6aa4b95",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1325,7 +1325,7 @@
         "corpus/father-brown/the-innocence-of-father-brown/text.txt#object_blue_cross"
       ],
       "confidence": 0.8,
-      "cache_key": "1d25a755cd95cfc04aa1f3edf17ca9a1af2dd1b6e75ff1b86586426e8d7b0270",
+      "cache_key": "6f2b657b994223e869f38c364b49599cf95ccf1ecd0bb54bc0dba21fac5f1a68",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1344,7 +1344,7 @@
         "corpus/arsene-lupin/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/text.txt#object_queens_necklace"
       ],
       "confidence": 0.72,
-      "cache_key": "368865c211d1385f2c1b7c835100a42171f16f543ab0268e2dff6898666ccdb6",
+      "cache_key": "6b0ca9c88e27060906f908539a5a360b48790179b372df546170da4bebf4d38f",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1363,7 +1363,7 @@
         "corpus/sherlock-holmes/the-adventures-of-sherlock-holmes/text.txt#object_bohemia_photograph"
       ],
       "confidence": 0.8,
-      "cache_key": "b6805d44cf984554c0357c4e6af729039ae0f38135f96b568daea125fb56db24",
+      "cache_key": "a38337880735ededfb7d7fced0f4051a56760bae5308a71843eb7c827737967a",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1382,7 +1382,7 @@
         "corpus/sherlock-holmes/a-study-in-scarlet/text.txt#scene_rache"
       ],
       "confidence": 0.82,
-      "cache_key": "7aba24f1941a2164f888c690ec3ac1ba0c434f61bf52982c2b2a3431de41de18",
+      "cache_key": "7dd8bc334cbb019bf19283c02c0247e290415df35c425df784ef7dcc4b4358fd",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1401,7 +1401,7 @@
         "corpus/dr-thorndyke/the-red-thumb-mark/text.txt#method_fingerprint"
       ],
       "confidence": 0.82,
-      "cache_key": "fc4df523c4c99b0a1e8a6443e63b552691faab5d4211a64c8d5698b492d1f221",
+      "cache_key": "e0bc35ff50098fa8e4e2fa1e050abd719d828347d45de80e767b2c6446c50d5d",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1420,7 +1420,7 @@
         "corpus/raffles/the-amateur-cracksman/text.txt#method_social_access"
       ],
       "confidence": 0.75,
-      "cache_key": "e2930a97994f70042336cbec0b838799f39666cdaf970d481d1ac70a91e2a7fc",
+      "cache_key": "c3a88cca5a8ba481b5b7711dcb67745196c71c4089eec3052fed2d5d9450368f",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1438,7 +1438,7 @@
       "reason": "Author metadata node (sourced from metadata.json), not an entity grounded in the narrative corpus text.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "9b699a91c5d5cb202dacacaf5c7ccc8876a155c76ffb5008844209f384ae34f3",
+      "cache_key": "233d5bab0f370f04a8ae0ec86cdfccb727d4402e0da1d28b482e9ebdbecd00a5",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1456,7 +1456,7 @@
       "reason": "Author metadata node, not grounded in narrative corpus text.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "b3cb67489196444eb3e71cc19822afebb4f5f4dd61d1fb1809f10b545f61ffc0",
+      "cache_key": "2d37d2da82ee280d66941af819992c4d9a94636932aa073252108684c2352138",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1474,7 +1474,7 @@
       "reason": "Author metadata node, not grounded in narrative corpus text.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "0912b58638b87840d19da93d8c4469a7f9373b50f5d9e80e0840149d2c5b4967",
+      "cache_key": "6363c2c3ec7ddf0962715ed47e23d167a02de3e9d1def86eda38d01863ac3304",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1492,7 +1492,7 @@
       "reason": "Author metadata node, not grounded in narrative corpus text.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "5189aa1638f4605b18616f235f8e466ee8f4e50969244c51e149bae9832b60ca",
+      "cache_key": "295d8c7237663f8eb9199a5655d6e082b56e0969e18616edcb6a25cc854e0a38",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1510,7 +1510,7 @@
       "reason": "Author metadata node, not grounded in narrative corpus text.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "e102972684c76be3f8ca0bbe20db5cc57677f7da761efe36559db50ace709846",
+      "cache_key": "1f71daf5de122617c17daaac8d726c735f81e1f43331a66aa8fb2228668f36e2",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1528,7 +1528,7 @@
       "reason": "Mislabeled node maps to the Utah/Salt Lake backstory of A Study in Scarlet (and the name belongs to The Sign of the Four, out of scan scope); no reliable in-scope evidence for this specific node.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "070d6873b63aa8998ff8354a4662ff80e46cdcf26f26d07bdab348bb50653b13",
+      "cache_key": "4845c3f2e37ce50ba7832a0ca71209278dcda533003ce8319384bd7f988c74d4",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1546,7 +1546,7 @@
       "reason": "Duplicate of object_red_headed_advertisement; no distinct grounded facts.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "7930c5ccd948db0b6d59d879b6ad851b936da5c85e519e57f91925ff179fe894",
+      "cache_key": "30b071c8aecc8e7445bd32f945230d51c9f74a8d6840e0ff2bfeaaf1532b3073",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1564,7 +1564,7 @@
       "reason": "Duplicate of object_queens_necklace; no distinct grounded facts.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "16b9a857fac728ab72695d961879e2f03a8569a696bddcc846bb5b0cca6693f3",
+      "cache_key": "8590daab8239f72c546d04c3ced4a5a8c14537eb3de6ed69c74cea46810a8fd2",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1582,7 +1582,7 @@
       "reason": "Near-duplicate of the Red-Headed League story/organization entries; only a table-of-contents mention found, too thin to ground distinctly.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "526dcc621568c888ce47cccedb92d9b7566fe34802c3ce0afefdcd2afbefd649",
+      "cache_key": "d076960015d8431d2b7e16440d32787bf5110ec05a105e191525ba7211b101c8",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1600,7 +1600,7 @@
       "reason": "Abstract method label inferred across cases; no single quotable passage to ground it conservatively.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "558571108b6eca6e38659c36a1e5f2590b3b79a94432db997abed34003464d81",
+      "cache_key": "af5c05e18537d34f67e18ebf9ac4feadd872495205f9ab576ed339b79c01b04b",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1618,7 +1618,7 @@
       "reason": "Abstract method label; nearest anchor is a generic 'Found' advertisement line, too thin to ground specifically.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "f8ab2d1c8cec2085deb8f394e53c73719964f6f84f691ae8a37dc71db82a1fb8",
+      "cache_key": "f6fdc41cdb8a66cf8c6a9f7ce5567f1ef7f915c92c353713fcb42a87f41b6c6e",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1636,7 +1636,7 @@
       "reason": "Abstract method label for Father Brown's approach; no single quotable passage names the method.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "cdddac5fd600ab2168ae2ad84d69ec4e9ca1e68bfaa5524d57de9fbd2255cf8a",
+      "cache_key": "9aa4caaab3dcd708e650c1b9cf840ce9a3ffd28a28d16bd6a2de54b05525dfa1",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1654,7 +1654,7 @@
       "reason": "Abstract method label for the Red-Headed League ruse; covered by the story/crime entries, no distinct quotable passage.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "ca881ba35e2167a74a35ac407e3de0bb0e9cd181d632ecea8ef525e3cfca18ac",
+      "cache_key": "923b06319cc3458477999a4b3a4870574a2cf8cd4c5d00ae0e61695713245947",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1672,7 +1672,7 @@
       "reason": "Abstract role node; Watson is already described as a character, and no distinct quotable passage grounds the role-node separately.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "085f018d7260a335072580de1223a448cce54c61e18ed6b36aef91ebbdaf6478",
+      "cache_key": "2f6e539cdee317fdc70165264945fc50628519850090048fa2a554f5829bfc4c",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1690,7 +1690,7 @@
       "reason": "The poison-pill scene exists ('a couple of pills') but the specific 'pillbox' object lacks a clean distinctive quote to ground it conservatively.",
       "evidence_refs": [],
       "confidence": null,
-      "cache_key": "85270e7262f614569524d94d78c49cde9ee92ce382c6445f6cb669e560e52d70",
+      "cache_key": "80658ebe84149e67a04f7363d4ef12cc4bc327b66df5578ff096d68ca1b5db10",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1711,7 +1711,7 @@
         "corpus/#community_0"
       ],
       "confidence": 0.75,
-      "cache_key": "f8960e73bd2a121347aacbdf46f497cd16980e3dfc8cca3f5f22008a661ad883",
+      "cache_key": "51e8cf38339c4819503b6e0377183794b80d2fee2c13fa4e371fdc17215738c7",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1730,7 +1730,7 @@
         "corpus/#community_1"
       ],
       "confidence": 0.75,
-      "cache_key": "9246623067ae36acabd5de1d4ee6581736c27f24a7bf7a36aab28b245a91674f",
+      "cache_key": "b3b7b09190921d3a4ee5c4919791fd7ab5456fc260153c1a4d941989cdfdc535",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1749,7 +1749,7 @@
         "corpus/#community_2"
       ],
       "confidence": 0.75,
-      "cache_key": "65ee3ee3b9a4eabd2916b6547b8b5d115fd9977d1abba66e6c78fcb34acf8ba3",
+      "cache_key": "35c7b4f83317d122d24c77c8ba94625664e3d1ed11a58c36b0dc00be1dacf9db",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1768,7 +1768,7 @@
         "corpus/#community_3"
       ],
       "confidence": 0.75,
-      "cache_key": "13aa759b913f97f2f8ab52d0e290c9d989f4f7fd297554012b929d65fd5e8f18",
+      "cache_key": "af5528c4389a752ce11067dfd3f1306184cf524b01d007aac8ad46a9992d6edf",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1787,7 +1787,7 @@
         "corpus/#community_4"
       ],
       "confidence": 0.75,
-      "cache_key": "29bce7d90a33fb8578caa3d1154f43ba2cf16b00eca7cb18cad18919d52b043f",
+      "cache_key": "00c0eb45d2fe9b20fc122600ce79d8c04a97a91476a92348a596d8872664c227",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1806,7 +1806,7 @@
         "corpus/#community_5"
       ],
       "confidence": 0.75,
-      "cache_key": "71fb24517253d5229f22e634d63dd08a835cceb80ec1c085f83ffaafeeec084b",
+      "cache_key": "cb06ade968e0c5d7f4e3e8d7255bbcd42951d434cd14e5147db46201ca389eff",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1825,7 +1825,7 @@
         "corpus/#community_6"
       ],
       "confidence": 0.75,
-      "cache_key": "d0e3e96f2bdb43efb862f80bf6c18ebf10d72a9dcdd19643309473536a6ee08b",
+      "cache_key": "fd7cf3568eabac12153e35562d5fbfc5621ab860526b3e5d5025083ea1121b09",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1844,7 +1844,7 @@
         "corpus/#community_7"
       ],
       "confidence": 0.75,
-      "cache_key": "13610e6a9f61ddd768fb94510687455490531505a07a0fa63055a2f74f4f2158",
+      "cache_key": "35a2b71f02472037444cdb9578b6baf3f09b4ba7dcbbf16498cd034846082c5a",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
@@ -1863,7 +1863,7 @@
         "corpus/#community_8"
       ],
       "confidence": 0.75,
-      "cache_key": "0fd420ea9ed3c9c34f8f8f98d432ade00be8135e886d99b5a1910e64cf265d88",
+      "cache_key": "6b2b1b38a43678c4f0a97d719de449b87b16d5404e4d0a17d77990a324b737f6",
       "generator": {
         "mode": "assistant",
         "provider": "assistant-llm",
