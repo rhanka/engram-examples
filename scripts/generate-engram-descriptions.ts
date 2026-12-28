@@ -5,7 +5,7 @@ import { dirname } from "node:path"
 import { buildDocumentaryDescriptionIndex } from "../src/engram-descriptions.js"
 import type { SemanticGraph } from "../src/engram-deepening.js"
 
-const semanticPath = process.argv[2] ?? ".engram/.graphify_semantic.json"
+const semanticPath = process.argv[2] ?? ".engram/.engram_semantic.json"
 const graphPath = process.argv[3] ?? ".engram/graph.json"
 const outputPath = process.argv[4] ?? ".engram/wiki/descriptions.json"
 

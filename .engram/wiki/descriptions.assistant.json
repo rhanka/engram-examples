@@ -1,10 +1,10 @@
 {
-  "schema": "graphify_wiki_description_index_v1",
+  "schema": "engram_wiki_description_index_v1",
   "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
   "prompt_version": "wiki-description-v1",
   "nodes": {
     "location_lauriston_gardens": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "location_lauriston_gardens",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -23,7 +23,7 @@
       }
     },
     "location_briony_lodge": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "location_briony_lodge",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -42,7 +42,7 @@
       }
     },
     "location_la_provence_ship": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "location_la_provence_ship",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -61,7 +61,7 @@
       }
     },
     "location_baskerville_hall": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "location_baskerville_hall",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -80,7 +80,7 @@
       }
     },
     "location_grimpen_mire": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "location_grimpen_mire",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -99,7 +99,7 @@
       }
     },
     "location_city_suburban_bank": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "location_city_suburban_bank",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -118,7 +118,7 @@
       }
     },
     "location_albany_chambers": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "location_albany_chambers",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -137,7 +137,7 @@
       }
     },
     "object_blue_cross": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "object_blue_cross",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -156,7 +156,7 @@
       }
     },
     "object_queens_necklace": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "object_queens_necklace",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -175,7 +175,7 @@
       }
     },
     "object_bohemia_photograph": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "object_bohemia_photograph",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -194,7 +194,7 @@
       }
     },
     "object_rache_marking": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "object_rache_marking",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -213,7 +213,7 @@
       }
     },
     "method_fingerprint_comparison": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "method_fingerprint_comparison",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -232,7 +232,7 @@
       }
     },
     "method_social_access_burglary": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "method_social_access_burglary",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -251,7 +251,7 @@
       }
     },
     "author_arthur-conan-doyle": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "author_arthur-conan-doyle",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -269,7 +269,7 @@
       }
     },
     "author_e-w-hornung": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "author_e-w-hornung",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -287,7 +287,7 @@
       }
     },
     "author_g-k-chesterton": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "author_g-k-chesterton",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -305,7 +305,7 @@
       }
     },
     "author_maurice-leblanc": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "author_maurice-leblanc",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -323,7 +323,7 @@
       }
     },
     "author_r-austin-freeman": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "author_r-austin-freeman",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -341,7 +341,7 @@
       }
     },
     "location_pondicherry_lodge": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "location_pondicherry_lodge",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -359,7 +359,7 @@
       }
     },
     "object_red_headed_ad": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "object_red_headed_ad",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -377,7 +377,7 @@
       }
     },
     "object_queens_necklace_artifact": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "object_queens_necklace_artifact",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -395,7 +395,7 @@
       }
     },
     "object_red_headed_advertisement": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "object_red_headed_advertisement",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -413,7 +413,7 @@
       }
     },
     "method_laboratory_reconstruction": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "method_laboratory_reconstruction",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -431,7 +431,7 @@
       }
     },
     "method_ring_advertisement_trap": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "method_ring_advertisement_trap",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -449,7 +449,7 @@
       }
     },
     "method_priestly_moral_inference": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "method_priestly_moral_inference",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -467,7 +467,7 @@
       }
     },
     "method_decoy_copying_job": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "method_decoy_copying_job",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -485,7 +485,7 @@
       }
     },
     "role_watson_narrator": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "role_watson_narrator",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -503,7 +503,7 @@
       }
     },
     "object_pillbox": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "object_pillbox",
       "target_kind": "node",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -523,7 +523,7 @@
   },
   "communities": {
     "0": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "community:0",
       "target_kind": "community",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -542,7 +542,7 @@
       }
     },
     "1": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "community:1",
       "target_kind": "community",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -561,7 +561,7 @@
       }
     },
     "2": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "community:2",
       "target_kind": "community",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -580,7 +580,7 @@
       }
     },
     "3": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "community:3",
       "target_kind": "community",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -599,7 +599,7 @@
       }
     },
     "4": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "community:4",
       "target_kind": "community",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -618,7 +618,7 @@
       }
     },
     "5": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "community:5",
       "target_kind": "community",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -637,7 +637,7 @@
       }
     },
     "6": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "community:6",
       "target_kind": "community",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -656,7 +656,7 @@
       }
     },
     "7": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "community:7",
       "target_kind": "community",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",
@@ -675,7 +675,7 @@
       }
     },
     "8": {
-      "schema": "graphify_wiki_description_v1",
+      "schema": "engram_wiki_description_v1",
       "target_id": "community:8",
       "target_kind": "community",
       "graph_hash": "ae71742556faf5353391b3f33c20cfdea7585b610b3c3f499a0f4acf5827ef0e",

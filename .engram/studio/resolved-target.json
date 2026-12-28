@@ -1,11 +1,11 @@
 {
-  "schema": "graphify_resolved_target_v1",
+  "schema": "engram_resolved_target_v1",
   "target_id": "mystery_public_studio",
-  "target_hash": "sha256:325b30962732f68dcb3d609ada4bd78d26a98e379fa28f0ffdff10950baf6e3a",
-  "graphify_version": "0.14.1-qa",
+  "target_hash": "sha256:b2a8fa7c48955451e5628d29d220ee0b87dcd6a6a1a7a9a61a2f5a2112227559",
+  "engram_version": "0.14.1-qa",
   "producer": {
     "name": "mystery_actualize",
-    "source_bundle": ".graphify/scratch/republish-0.14.1/bundle",
+    "source_bundle": ".engram/scratch/republish-0.14.1/bundle",
     "note": "Republish existing 0.14.1 reassembly with full citation sidecar and resolved QA target."
   },
   "artifacts": {
@@ -31,19 +31,19 @@
       "bundle_path": "reconciliation-candidates.json",
       "source_path": ".engram/studio/reconciliation-candidates.json",
       "source_kind": "generated",
-      "sha256": "sha256:1233b4a06ad79800a9c69f25400ea5151e26c4f36389a0bf218ea2d16f20f6f3"
+      "sha256": "sha256:121ebb52c5248569e34c447017e9cf2641c636d90e437b15dce01122d0a1cbc2"
     },
     "workspace-manifest.json": {
       "bundle_path": "workspace-manifest.json",
       "source_path": ".engram/studio/workspace-manifest.json",
       "source_kind": "generated",
-      "sha256": "sha256:df74b497176ae273d25da53926d3d752582361d633de02c141457768fb33a884"
+      "sha256": "sha256:ca8a414b338367578e6c76e4ab5775223b95ccb61ae1bad481348c926bd5ec48"
     },
     "ontology/citations.json": {
       "bundle_path": "ontology/citations.json",
       "source_path": ".engram/studio/ontology/citations.json",
       "source_kind": "generated",
-      "sha256": "sha256:c6d5daf15809ac2974a5905a2bd6192b15c669ac48d3857456943f3fa11a653b"
+      "sha256": "sha256:8896d2be454eb324dcf28c4b64bf3828b8d6f00516dbc8e720cdb2e76fbacf2d"
     }
   },
   "resolved_policy": {
@@ -51,11 +51,11 @@
     "citations": {
       "extraction": {
         "mode": "all_extracted",
-        "contract_id": "graphify_all_extracted_entity_citations_v1",
-        "contract_hash": "sha256:c4f4f4dd1d972896681723daa9388dc8e1bb33fbdc5b8a8f6ede96362d83e916",
+        "contract_id": "engram_all_extracted_entity_citations_v1",
+        "contract_hash": "sha256:2ab13c539418234a812beebd59922a38c8e52473cfebe9c6fb5ef864488891ed",
         "contract": {
-          "schema": "graphify_citation_extraction_contract_v1",
-          "id": "graphify_all_extracted_entity_citations_v1",
+          "schema": "engram_citation_extraction_contract_v1",
+          "id": "engram_all_extracted_entity_citations_v1",
           "mode": "all_extracted",
           "requirements": {
             "emit_all_extracted_citations_per_entity": true,
@@ -98,8 +98,8 @@
     {
       "id": "republish-0.14.1-reassembly",
       "source_path": ".engram/studio/graph.json",
-      "contract_id": "graphify_all_extracted_entity_citations_v1",
-      "contract_hash": "sha256:c4f4f4dd1d972896681723daa9388dc8e1bb33fbdc5b8a8f6ede96362d83e916",
+      "contract_id": "engram_all_extracted_entity_citations_v1",
+      "contract_hash": "sha256:2ab13c539418234a812beebd59922a38c8e52473cfebe9c6fb5ef864488891ed",
       "citation_mode": "all_extracted"
     }
   ]

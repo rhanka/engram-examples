@@ -1,5 +1,5 @@
 {
-  "schema": "graphify_ontology_citations_v1",
+  "schema": "engram_ontology_citations_v1",
   "graph_signature": "fdf400a9de1286635ee8b7c66191a0ee685575cba49e35838445f542c02309f9",
   "nodes": {
     "alias_bunny": {

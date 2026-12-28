@@ -44,7 +44,7 @@
   "needs_graph": true,
   "warning": "Large corpus: 32 files · ~1,748,252 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder, or use --no-semantic to run AST-only.",
   "skipped_sensitive": [],
-  "graphifyignore_patterns": 36,
+  "engramignore_patterns": 36,
   "scope": {
     "requested_mode": "all",
     "resolved_mode": "all",

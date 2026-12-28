@@ -5,7 +5,7 @@ import {
   type SemanticGraph
 } from "../src/engram-deepening.js"
 
-const inputPath = process.argv[2] ?? ".engram/.graphify_semantic.json"
+const inputPath = process.argv[2] ?? ".engram/.engram_semantic.json"
 const outputPath = process.argv[3] ?? inputPath
 
 const raw = JSON.parse(await readFile(inputPath, "utf8")) as SemanticGraph

@@ -1,5 +1,5 @@
 {
-  "schema": "graphify_workspace_manifest_v1",
+  "schema": "engram_workspace_manifest_v1",
   "schema_version": 1,
   "contract": "workspace-bundle-contract-v1",
   "generated_at": "2026-06-18T00:00:00.000Z",
@@ -27,10 +27,10 @@
     {
       "name": "reconciliation-candidates",
       "path": "reconciliation-candidates.json",
-      "schema": "graphify_ontology_reconciliation_candidates_response_v1",
+      "schema": "engram_ontology_reconciliation_candidates_response_v1",
       "present": true,
-      "sha256": "1233b4a06ad79800a9c69f25400ea5151e26c4f36389a0bf218ea2d16f20f6f3",
-      "size_bytes": 334244,
+      "sha256": "121ebb52c5248569e34c447017e9cf2641c636d90e437b15dce01122d0a1cbc2",
+      "size_bytes": 334242,
       "role": "reconciliation"
     },
     {
@@ -45,10 +45,10 @@
     {
       "name": "citations",
       "path": "ontology/citations.json",
-      "schema": "graphify_ontology_citations_v1",
+      "schema": "engram_ontology_citations_v1",
       "present": true,
-      "sha256": "c6d5daf15809ac2974a5905a2bd6192b15c669ac48d3857456943f3fa11a653b",
-      "size_bytes": 973110,
+      "sha256": "8896d2be454eb324dcf28c4b64bf3828b8d6f00516dbc8e720cdb2e76fbacf2d",
+      "size_bytes": 973108,
       "role": "citations"
     }
   ]
